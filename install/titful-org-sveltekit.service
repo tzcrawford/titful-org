@@ -1,0 +1,27 @@
+[Unit]
+Description=titful.org SvelteKit website
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+
+User=web
+Group=web
+
+WorkingDirectory=/home/web/titful-org
+
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+Environment=PROTOCOL_HEADER=x-forwarded-proto
+Environment=HOST_HEADER=x-forwarded-host
+
+ExecStart=/home/web/bin/node build
+
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
+
