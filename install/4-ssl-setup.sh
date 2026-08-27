@@ -18,7 +18,6 @@ fi
 
 apt install -y certbot python3-certbot-nginx
 
-certbot --nginx -d "$DOMAIN" -d www.$DOMAIN
 certbot --nginx --non-interactive --agree-tos --email "$YOUR_EMAIL" --redirect -d "$DOMAIN" -d "www.$DOMAIN"
 
 certbot renew --dry-run
