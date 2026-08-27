@@ -1,11 +1,12 @@
 #!/bin/bash
 set -euo pipefail
 
+export NVM_DIR="$HOME/.nvm"
+
 if [ ! -s "$NVM_DIR/nvm.sh" ]; then
     curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.7/install.sh | bash
 fi
 
-export NVM_DIR="$HOME/.nvm"
 source "$NVM_DIR/nvm.sh"
 
 nvm install 24
