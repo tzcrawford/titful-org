@@ -9,7 +9,7 @@
 
 </script>
 
-<div>
+<div class="my-4" >
     <Accordion.Root type="single" class="w-[70%] sm:max-w-[50%]" >
         <Accordion.Item value="TITFUL-acronym-1">
             <Accordion.Trigger>Transparency rules</Accordion.Trigger>

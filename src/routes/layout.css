@@ -222,7 +222,7 @@
     
     h1,h2,h3,h4,h5,h6 {
         /*color: var(--color-h1-fg);*/
-        font-variant: small-caps;
+        /*font-variant: small-caps;*/
         font-weight: 700;
         margin: 0.5em 0;
     }
@@ -238,6 +238,8 @@
 
     p {
         font-size: var(--text-base);
+        margin-top:    0.75em;
+        margin-bottom: 0.75em;
     }
     
     code,pre,*[style*='font-family: monospace'] {
@@ -261,6 +263,7 @@
         color: var(--color-hyperlink-hover);
         text-decoration: none;
     }
+
 
     /* Undo tailwind's default changes to lists */
     ul {
@@ -374,6 +377,10 @@
 
     .form-error-notification {
         @apply text-red-600 text-sm mt-1;
+    }
+
+    blockquote.article {
+       @apply my-6 border-l-2 border-border pl-4 text-base leading-relaxed italic text-muted-foreground
     }
 
 }
