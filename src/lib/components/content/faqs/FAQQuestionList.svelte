@@ -15,6 +15,20 @@
                 <IsThisSocialism />
             </Accordion.Content>
         </Accordion.Item>
+        <Accordion.Item value="IsThisCapitalism">
+            <Accordion.Trigger>Is this Capitalism?</Accordion.Trigger>
+            <Accordion.Content>
+                <!--<IsThisCapitalism />-->
+            </Accordion.Content>
+        </Accordion.Item>
+        <Accordion.Item value="WhoCouldImplementThisPolicy">
+            <Accordion.Trigger>Who could implement this policy?</Accordion.Trigger>
+            <Accordion.Content>
+                <p>Most likely the legislative branch. It may require constitutional amendments.</p>
+            </Accordion.Content>
+        </Accordion.Item>
+
+
     </Accordion.Root>
 </div>
 

@@ -1,4 +1,5 @@
 <script lang="ts">
+    import ShortSummary from "$lib/components/content/what-is/ShortSummary.svelte";
     import AcronymDetails from "$lib/components/content/what-is/AcronymDetails.svelte";
 </script>
 
@@ -6,9 +7,5 @@
     What is TITFUL
 </h2>
 
-<div>
-    TITFUL is a political platform for saving America.
-    It consists of six points.
-</div>
-
+<ShortSummary />
 <AcronymDetails />
