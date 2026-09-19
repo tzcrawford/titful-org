@@ -1,7 +1,7 @@
 <div>
     <h4>A need for change</h4>
     <p>
-        In the 2020s, people en masse, across the globe have shown grown dissatisfaction with government, and
+        In the 2020s, people en masse, across the globe have shown growing dissatisfaction with government, and
         <a href="https://www.sciencedirect.com/science/article/pii/S245195882400071X">
             in some cases online, even a general decline in society
         </a>
@@ -37,17 +37,17 @@
         <a href="https://www.nytimes.com/2025/02/28/world/americas/argentina-crypto-scandal-president.html">an alleged crypto scam</a>.
         While his austerity measures have drastically reduced government spending and inflation, the initial rebound has not materialized into the broad and consistently strong "V-shaped" recovery that was promised, with growth slowing and important sectors continuing to struggle,
         <a href="https://www.riotimesonline.com/argentinas-economy-contracts-again-in-may-exposing-uneven-recovery/">at least moving into the long term.</a>
-        And he's had to rely on continued financial assistance from the IMF and more recently from US in the form of loans and
+        And he's had to rely on continued financial assistance from the IMF and more recently from the US in the form of loans and
         <a href="https://www.pbs.org/newshour/show/why-trump-is-giving-argentina-a-20-billion-lifeline-to-help-its-flailing-economy">foreign currency injection to save the peso</a>.
     </p>
     <p>
         In eastern Europe, Orbán and Erdoğan have framed their platform as a struggle between <i>the people</i> and the political elites.
         But once in power, both oversaw constitutional changes that entrenched executive power and weakened institutional checks, while their governments also increased influence over the media and pushed legal pressure against political opponents.
-        Even the successful Giorgia Meloni of Italy has pragmatically moved away some of the initially strong euroskeptic platform she campaigned on.
+        Even the successful Giorgia Meloni of Italy has pragmatically moved away from some of the initially strong euroskeptic platform she campaigned on.
     </p>
     <p>
-        This is not a just a right wing ordeal.
-        The left wing outsider Stefanos Kasselakis took control of the Greek SYRIZA party in 2023 only to encounter intense internal resistence.
+        This is not a just a right-wing phenomenon.
+        The left-wing outsider Stefanos Kasselakis took control of the Greek SYRIZA party in 2023 only to encounter intense internal resistance.
         He became embroiled in conflicts over party institutions and ideological direction, and was ultimately removed by SYRIZA's Central Committee through a no-confidence motion less than a year later in September 2024.
         He subsequently
         <a href="https://apnews.com/article/greece-politics-syriza-stefanos-kasselakis-ded701ea2be9cb22b7dcea7c052f9a6b">
@@ -71,7 +71,7 @@
     <h4>A basis for real change</h4>
     <p>
         This is actually congruent with the American constitution; our country was designed around the premise that political power should be divided, enumerated, and constrained rather than entrusted without limit to whichever leaders happen to hold office.
-        The often-ignored tenth amendment makes some elements of this explicit.
+        The often-ignored Tenth Amendment makes some elements of this explicit.
     </p>
     <blockquote class="article">
         The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.
@@ -122,7 +122,7 @@
     <h4>Where TITFUL comes in</h4>
     <p>
         TITFUL is a political platform built around these concepts.
-        It's premise is that saving America will come from a set of predetermined structural changes to directly address systematic problems rather than stopping at replacing office holders and enforcement.
+        Its premise is that saving America will come from a set of predetermined structural changes to directly address systemic problems rather than stopping at replacing office holders and enforcement.
         It consists of six specific policy directions which all work together to implement a vision where:
     </p>
     <ol class="ml-6 list-decimal font-bold">
