@@ -1,5 +1,5 @@
 <div>
-    <h3>Background</h3>
+    <h4>A need for change</h4>
     <p>
         In the 2020s, people en masse, across the globe have shown grown dissatisfaction with government, and
         <a href="https://www.sciencedirect.com/science/article/pii/S245195882400071X">
@@ -11,7 +11,7 @@
         due to perceived underperformance in handling the biggest problems facing humanity.
         Pandemics, inflation, economic stagnation, income disparity, democratic backsliding, division over cultural issues, immigration, addiction, and anxiety over international conflict are some of the most cited reasons incumbents have been losing a foothold.
     </p>
-    <h3>The problem with populism</h3>
+    <h4>The problem with populism</h4>
     <p>
         Today we are seeing that simply replacing established leaders has not resolved these types of problems.
         Many populist governments and movements have in practice encountered significant electoral or governing difficulties.
@@ -68,7 +68,7 @@
         <b>They require better rules to guide government action.</b>
         Instead of having regulators constantly attempt to decide on discretionary policy but ultimately be influenced by the political class, we should limit the capabilities of the political class to exert undue influence.
     </p>
-    <h3>A basis for real change</h3>
+    <h4>A basis for real change</h4>
     <p>
         This is actually congruent with the American constitution; our country was designed around the premise that political power should be divided, enumerated, and constrained rather than entrusted without limit to whichever leaders happen to hold office.
         The often-ignored tenth amendment makes some elements of this explicit.
@@ -119,7 +119,7 @@
         But the more consequential a governmental power becomes, the stronger the case for defining its objectives, boundaries, procedures, and accountability in advance.
     </p>
 
-    <h3>Where TITFUL comes in</h3>
+    <h4>Where TITFUL comes in</h4>
     <p>
         TITFUL is a political platform built around these concepts.
         It's premise is that saving America will come from a set of predetermined structural changes to directly address systematic problems rather than stopping at replacing office holders and enforcement.
