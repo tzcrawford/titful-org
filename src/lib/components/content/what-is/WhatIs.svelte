@@ -1,5 +1,5 @@
 <script lang="ts">
-    import ShortSummary from "$lib/components/content/what-is/ShortSummary.svelte";
+    import Background from "$lib/components/content/what-is/Background.svelte";
     import AcronymDetails from "$lib/components/content/what-is/AcronymDetails.svelte";
 </script>
 
@@ -7,5 +7,5 @@
     What is TITFUL
 </h2>
 
-<ShortSummary />
+<Background />
 <AcronymDetails />
