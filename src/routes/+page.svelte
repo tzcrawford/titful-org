@@ -18,7 +18,7 @@
 <section id="site-title" class="border-b pb-6">
     <SiteTitle
         title="TITFUL.org"
-        description="A structural-policy framework built around transparency, competition, monetary rules, income support, and bargaining freedom."
+        description="An organization promoting a specific structural-policy framework built around transparency, competition, monetary rules, income support, and bargaining freedom."
     />
 </section>
 

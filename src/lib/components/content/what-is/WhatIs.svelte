@@ -14,7 +14,7 @@
 <section id="what-is" class="scroll-mt-24">
     <SectionHeader
         title="What is TITFUL?"
-        description="Start with the background, or expand each part of the acronym for the specific policy direction."
+        description="TITFUL is an acronym for a set of policies. Read the background or the sections about each of the six components."
     />
 
     <CollapsibleSection ariaLabel="Toggle Background">
@@ -31,7 +31,7 @@
     <div>
         <SubSectionHeader
             title="TITFUL in detail"
-            description="Each item expands independently so the page stays easy to scan."
+            description="Expand each part of the acronym to read more..."
         />
         <AcronymDetails />
     </div>
