@@ -1,38 +1,38 @@
 <script lang="ts">
-    import ChevronDownIcon from "@lucide/svelte/icons/chevron-down";
-    import * as Collapsible from "$lib/components/ui/collapsible/index.js";
-    import { buttonVariants } from "$lib/components/ui/button/index.js";
+    import ChevronDownIcon from '@lucide/svelte/icons/chevron-down';
+    import * as Collapsible from '$lib/components/ui/collapsible/index.js';
+    import { buttonVariants } from '$lib/components/ui/button/index.js';
 
-    import Background from "$lib/components/content/what-is/Background.svelte";
-    import AcronymDetails from "$lib/components/content/what-is/AcronymDetails.svelte";
+    import SectionHeader from "$lib/components/ui-custom/SectionHeader.svelte"
+    import SubSectionHeader from "$lib/components/ui-custom/SubSectionHeader.svelte"
+    import CollapsibleSection from "$lib/components/ui-custom/CollapsibleSection.svelte"
+
+    import Background from '$lib/components/content/what-is/Background.svelte';
+    import AcronymDetails from '$lib/components/content/what-is/AcronymDetails.svelte';
 </script>
 
-<h2 id="what-is" >
-    What is TITFUL
-</h2>
- 
-<Collapsible.Root class="group/collapsible w-full space-y-2">
-    <div class="flex items-center justify-between">
-        <h3>Background</h3>
+<section id="what-is" class="scroll-mt-24">
+    <SectionHeader
+        title="What is TITFUL?"
+        description="Start with the background, or expand each part of the acronym for the specific policy direction."
+    />
 
-        <Collapsible.Trigger
-            class={buttonVariants({
-                variant: "ghost",
-                size: "sm",
-                class: "h-9 w-9 p-0"
-            })}
-            aria-label="Toggle Background"
-        >
-            <ChevronDownIcon
-                class="size-4 transition-transform duration-200 group-data-[state=open]/collapsible:rotate-180"
+    <CollapsibleSection ariaLabel="Toggle Background">
+        {#snippet header()}
+            <SubSectionHeader
+                title="Background"
+                description="Why the framework focuses on institutional rules rather than individual office-holders."
             />
-        </Collapsible.Trigger>
-    </div>
-
-    <Collapsible.Content class="space-y-2">
+        {/snippet}
+    
         <Background />
-    </Collapsible.Content>
-</Collapsible.Root>
+    </CollapsibleSection>
 
-<h3>TITFUL in detail</h3>
-<AcronymDetails />
+    <div>
+        <SubSectionHeader
+            title="TITFUL in detail"
+            description="Each item expands independently so the page stays easy to scan."
+        />
+        <AcronymDetails />
+    </div>
+</section>

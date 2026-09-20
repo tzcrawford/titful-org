@@ -1,4 +1,4 @@
-<div>
+<section id="transparency-rules">
     <p>
         By this, we mean mandated transparency in a number of fields:
     </p>
@@ -11,4 +11,4 @@
         I think this is a very popular political position among most people, so it does not require as much argument here.
         But it is not in the interest of our politicians to implement such policy.
     </p>
-</div>
+</section>

@@ -1,52 +1,38 @@
 <script lang="ts">
-    import * as Accordion from "$lib/components/ui/accordion/index.js";
-    import TransparencyRules from "$lib/components/content/what-is/TransparencyRules.svelte";
-    import IntellectualPropertyAbolition from "$lib/components/content/what-is/IntellectualPropertyAbolition.svelte";
-    import TrustBusting from "$lib/components/content/what-is/TrustBusting.svelte";
-    import FullReserveBanking from "$lib/components/content/what-is/FullReserveBanking.svelte";
-    import UniversalBasicIncome from "$lib/components/content/what-is/UniversalBasicIncome.svelte";
-    import LaissezFaireBargaining from "$lib/components/content/what-is/LaissezFaireBargaining.svelte";
-
+    import * as Accordion from '$lib/components/ui/accordion/index.js';
+    import TransparencyRules from '$lib/components/content/what-is/TransparencyRules.svelte';
+    import IntellectualPropertyAbolition from '$lib/components/content/what-is/IntellectualPropertyAbolition.svelte';
+    import TrustBusting from '$lib/components/content/what-is/TrustBusting.svelte';
+    import FullReserveBanking from '$lib/components/content/what-is/FullReserveBanking.svelte';
+    import UniversalBasicIncome from '$lib/components/content/what-is/UniversalBasicIncome.svelte';
+    import LaissezFaireBargaining from '$lib/components/content/what-is/LaissezFaireBargaining.svelte';
 </script>
 
-<div class="my-4" >
-    <Accordion.Root type="single" class="w-[70%] sm:max-w-[50%]" >
+<div>
+    <Accordion.Root type="single" class="w-full">
         <Accordion.Item value="TITFUL-acronym-1">
-            <Accordion.Trigger>Transparency rules</Accordion.Trigger>
-            <Accordion.Content>
-                <TransparencyRules />
-            </Accordion.Content>
+            <Accordion.Trigger class="text-base">Transparency rules</Accordion.Trigger>
+            <Accordion.Content><div class="article-copy pb-2"><TransparencyRules /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-2">
-            <Accordion.Trigger>Intellectual property abolition</Accordion.Trigger>
-            <Accordion.Content>
-                <IntellectualPropertyAbolition />
-            </Accordion.Content>
+            <Accordion.Trigger class="text-base">Intellectual property abolition</Accordion.Trigger>
+            <Accordion.Content><div class="article-copy pb-2"><IntellectualPropertyAbolition /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-3">
-            <Accordion.Trigger>Trust busting</Accordion.Trigger>
-            <Accordion.Content>
-                <TrustBusting />
-            </Accordion.Content>
+            <Accordion.Trigger class="text-base">Trust busting</Accordion.Trigger>
+            <Accordion.Content><div class="article-copy pb-2"><TrustBusting /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-4">
-            <Accordion.Trigger>Full reserve banking</Accordion.Trigger>
-            <Accordion.Content>
-                <FullReserveBanking />
-            </Accordion.Content>
+            <Accordion.Trigger class="text-base">Full reserve banking</Accordion.Trigger>
+            <Accordion.Content><div class="article-copy pb-2"><FullReserveBanking /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-5">
-            <Accordion.Trigger>Universal basic income</Accordion.Trigger>
-            <Accordion.Content>
-                <UniversalBasicIncome />
-            </Accordion.Content>
+            <Accordion.Trigger class="text-base">Universal basic income</Accordion.Trigger>
+            <Accordion.Content><div class="article-copy pb-2"><UniversalBasicIncome /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-6">
-            <Accordion.Trigger>Laissez-faire (collective) bargaining</Accordion.Trigger>
-            <Accordion.Content>
-                <LaissezFaireBargaining />
-            </Accordion.Content>
+            <Accordion.Trigger class="text-base">Laissez-faire (collective) bargaining</Accordion.Trigger>
+            <Accordion.Content><div class="article-copy pb-2"><LaissezFaireBargaining /></div></Accordion.Content>
         </Accordion.Item>
     </Accordion.Root>
 </div>
-
