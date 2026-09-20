@@ -1,3 +1,3 @@
-<div>
+<section id="laissez-faire-bargaining">
     ???
-</div>
+</section>
