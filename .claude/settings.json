@@ -1,0 +1,6 @@
+{
+  "enabledPlugins": {
+    "svelte@svelte": true,
+    "github@anthropic-plugin-directory": true
+  }
+}
