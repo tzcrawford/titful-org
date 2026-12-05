@@ -1,6 +1,5 @@
 <section id="full-reserve-banking">
     <h4>What is full reserve banking?</h4>
-    <p>In short, <++></p>
     <h4>More detailed background</h4>
     <h5>Economic stability</h5>
     <p>
@@ -65,14 +64,8 @@
 
 
     </p>
-    <p><++></p>
-    <p><++></p>
-    <p><++></p>
 
 
 
-    <p><++></p>
-    <p><++></p>
-    <p><++></p>
         in concert
 </section>

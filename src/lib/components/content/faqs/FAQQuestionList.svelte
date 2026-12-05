@@ -22,7 +22,6 @@
                 <Accordion.Trigger class="text-base">Is this capitalism?</Accordion.Trigger>
                 <Accordion.Content>
                     <div>
-                        <p>Answer in progress.</p>
                     </div>
                 </Accordion.Content>
             </Accordion.Item>

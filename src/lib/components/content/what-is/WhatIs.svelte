@@ -1,8 +1,4 @@
 <script lang="ts">
-    import ChevronDownIcon from '@lucide/svelte/icons/chevron-down';
-    import * as Collapsible from '$lib/components/ui/collapsible/index.js';
-    import { buttonVariants } from '$lib/components/ui/button/index.js';
-
     import SectionHeader from "$lib/components/ui-custom/SectionHeader.svelte"
     import SubSectionHeader from "$lib/components/ui-custom/SubSectionHeader.svelte"
     import CollapsibleSection from "$lib/components/ui-custom/CollapsibleSection.svelte"

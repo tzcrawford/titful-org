@@ -1,6 +1,4 @@
 <script lang="ts">
-    import HeaderBar from "$lib/components/ui-custom/HeaderBar.svelte"
-    import FooterBar from "$lib/components/ui-custom/FooterBar.svelte"
     import SiteTitle from "$lib/components/ui-custom/SiteTitle.svelte"
 
     import WhatIs from '$lib/components/content/what-is/WhatIs.svelte';
