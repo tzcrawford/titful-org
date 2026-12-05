@@ -1,0 +1,55 @@
+// Plain data only (no components), so Playwright can import it. The components are in article-components.ts.
+export type Article = {
+	/** Public path, without a leading slash. Published URLs: never rename one. */
+	path: string;
+	/** The page's heading, and the start of its `<title>` and link-preview title. */
+	title: string;
+	/** One line, for the meta description and the link-preview description. */
+	description: string;
+};
+
+// Descriptions of articles that are still empty (see notWrittenYet in tests/article-routes.spec.ts) say only
+// what the part is; the article's own story replaces them. The titles match the accordion triggers in AcronymDetails.svelte, and each pillar's slug
+// is the id its component's <section> already carries.
+export const articles: Article[] = [
+	{
+		path: 'background',
+		title: 'Background',
+		description: 'Why the framework focuses on institutional rules rather than individual office-holders.'
+	},
+	{
+		path: 'pillars/transparency-rules',
+		title: 'Transparency rules',
+		description:
+			'Mandated transparency in government operations, in how public companies spend and invest, and in how data is sourced and used.'
+	},
+	{
+		path: 'pillars/ip-abolition',
+		title: 'Intellectual property abolition',
+		description: 'Why intellectual property is a relatively new invention, and not required for fruitful markets.'
+	},
+	{
+		path: 'pillars/trust-busting',
+		title: 'Trust busting',
+		description: 'Trust busting, one of the six parts of TITFUL.'
+	},
+	{
+		path: 'pillars/full-reserve-banking',
+		title: 'Full reserve banking',
+		description: 'What full reserve banking is, and why it matters for economic stability and the value of money.'
+	},
+	{
+		path: 'pillars/universal-basic-income',
+		title: 'Universal basic income',
+		description: 'Universal basic income, one of the six parts of TITFUL.'
+	},
+	{
+		path: 'pillars/laissez-faire-bargaining',
+		title: 'Laissez-faire (collective) bargaining',
+		description: 'Laissez-faire (collective) bargaining, one of the six parts of TITFUL.'
+	}
+];
+
+export function findArticle(path: string): Article | undefined {
+	return articles.find((article) => article.path === path);
+}
