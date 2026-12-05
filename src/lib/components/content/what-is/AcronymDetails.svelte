@@ -3,7 +3,7 @@
     import TransparencyRules from '$lib/components/content/what-is/pillars/TransparencyRules.svelte';
     import IntellectualPropertyAbolition from '$lib/components/content/what-is/pillars/IntellectualPropertyAbolition.svelte';
     import TrustBusting from '$lib/components/content/what-is/pillars/TrustBusting.svelte';
-    import FullReserveBanking from '$lib/components/content/what-is/pillars/FullReserveBanking.svelte';
+    import FullReserveBankingSummary from '$lib/components/content/what-is/pillars/summaries/FullReserveBankingSummary.svelte';
     import UniversalBasicIncome from '$lib/components/content/what-is/pillars/UniversalBasicIncome.svelte';
     import LaissezFaireBargaining from '$lib/components/content/what-is/pillars/LaissezFaireBargaining.svelte';
 </script>
@@ -24,7 +24,7 @@
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-4">
             <Accordion.Trigger class="text-base">Full reserve banking</Accordion.Trigger>
-            <Accordion.Content><div class="article-copy pb-2"><FullReserveBanking /></div></Accordion.Content>
+            <Accordion.Content><div class="article-copy pb-2"><FullReserveBankingSummary /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-5">
             <Accordion.Trigger class="text-base">Universal basic income</Accordion.Trigger>

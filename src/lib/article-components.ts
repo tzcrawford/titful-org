@@ -7,8 +7,9 @@ import FullReserveBanking from '$lib/components/content/what-is/pillars/FullRese
 import UniversalBasicIncome from '$lib/components/content/what-is/pillars/UniversalBasicIncome.svelte';
 import LaissezFaireBargaining from '$lib/components/content/what-is/pillars/LaissezFaireBargaining.svelte';
 
-// One component per article, keyed by the path in articles.ts. Each article is written once,
-// here and in the accordion, and rendered from this one component.
+// One component per article, keyed by the path in articles.ts. Each article is written once and
+// rendered from this one component. The home-page accordion shows the same component, or, for a
+// written pillar, its summary in pillars/summaries/.
 export const articleComponents: Record<string, Component> = {
 	background: Background,
 	'pillars/transparency-rules': TransparencyRules,

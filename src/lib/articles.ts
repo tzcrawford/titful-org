@@ -36,7 +36,8 @@ export const articles: Article[] = [
 	{
 		path: 'pillars/full-reserve-banking',
 		title: 'Full reserve banking',
-		description: 'What full reserve banking is, and why it matters for economic stability and the value of money.'
+		description:
+			'Why banks should keep every deposit on hand, who credit expansion hurts, and how the Fed could phase full reserve in.'
 	},
 	{
 		path: 'pillars/universal-basic-income',

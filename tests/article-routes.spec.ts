@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { articles, type Article } from '../src/lib/articles';
+import { openRoute } from './routes';
 
 // CAP-9: every article is plain HTML on its own route. The browser has JavaScript off, so
 // what passes here is what a reader, a crawler or a link preview gets.
@@ -17,6 +18,10 @@ const onHomePage = (page: Page, article: Article) =>
 // Articles whose components are still empty shells. Remove an article from this list in the story that
 // writes it: from then on its route must show text.
 const notWrittenYet = ['pillars/trust-busting', 'pillars/universal-basic-income', 'pillars/laissez-faire-bargaining'];
+
+// Written pillars whose home-page accordion shows a summary (pillars/summaries/) instead of the article.
+// Add a pillar here in the story that writes its article and summary.
+const summarizedOnHomePage = ['pillars/full-reserve-banking'];
 
 for (const article of articles) {
 	const route = `/${article.path}`;
@@ -49,17 +54,44 @@ for (const article of articles) {
 			expect(html, `<script> in the HTML of ${route}`).not.toMatch(/<script/i);
 		});
 
-		test('shows the same text as the home page', async ({ page }) => {
+		test('matches the home page: the same text, or a shorter summary that links here', async ({ page }) => {
 			await page.goto('/');
 			const home = onHomePage(page, article);
-			await expect(home, 'the article on the home page').toHaveCount(1);
+			await expect(home, 'the article or its summary on the home page').toHaveCount(1);
 			const homeText = squash(await home.textContent());
+			// Compare resolved paths: server rendering writes internal links relative to the page.
+			const linked = await home
+				.locator('a[href]')
+				.evaluateAll((links) => links.map((link) => new URL((link as HTMLAnchorElement).href).pathname));
 
 			await page.goto(route);
 			const routeText = squash(await page.locator('[data-testid="article"] .article-copy').textContent());
-			expect(routeText).toBe(homeText);
 			if (!notWrittenYet.includes(article.path)) expect(routeText.length, `text of ${route}`).toBeGreaterThan(200);
+
+			if (summarizedOnHomePage.includes(article.path)) {
+				expect(linked, `link to ${route} in the summary`).toContain(route);
+				expect(homeText.length, 'summary shorter than the article').toBeLessThan(routeText.length);
+			} else {
+				expect(routeText).toBe(homeText);
+			}
 		});
+
+		if (summarizedOnHomePage.includes(article.path)) {
+			test.describe('with JavaScript on', () => {
+				test.use({ javaScriptEnabled: true });
+
+				test('the summary link opens the article', async ({ page }) => {
+					await openRoute(page, '/');
+					await page.locator('#what-is').getByRole('button', { name: article.title, exact: true }).click();
+					await page
+						.locator(`section[id="${slugOf(article)}"]`)
+						.getByRole('link', { name: 'Read the full article' })
+						.click();
+					await expect(page).toHaveURL(new RegExp(`${route}$`));
+					await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.title);
+				});
+			});
+		}
 
 		test('every section link points at something that exists', async ({ page }) => {
 			await page.goto(route);
