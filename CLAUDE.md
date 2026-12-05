@@ -19,5 +19,7 @@ SvelteKit 2, Svelte 5, Tailwind CSS 4, shadcn-svelte, and TypeScript, built with
 - Use the Svelte plugin's MCP tools and skills for Svelte work. If they're missing, say so and check https://svelte.dev/docs rather than relying on recall.
 
 ## Checks
-- Run `npm install` in a new checkout or worktree.
-- Run `npm run check` after changing components. It's the only automated check; there's no test suite yet.
+- Run `npm install` in a new checkout or worktree. In a fresh clone, also run `npx playwright install chromium` once.
+- Run `npm run verify` before each commit. It runs `npm run check` (svelte-check, which also fails on Svelte 3/4 syntax), the production build, and the Playwright suite in `tests/`.
+- Add each new public route to `tests/routes.ts`, so the marker, asset and narrow-screen checks cover it.
+- CI (`.github/workflows/ci.yml`) runs the same command on Node 24 for every push.

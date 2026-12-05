@@ -24,3 +24,7 @@ vite.config.ts.timestamp-*
 
 # Vim files
 *.swp
+
+# Playwright
+/test-results
+/playwright-report
