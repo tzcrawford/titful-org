@@ -13,6 +13,7 @@
 		"test": "npm run build && playwright test --project=chromium",
 		"test:controls": "npm run build && playwright test --project=controls",
 		"test:update-script": "bash tests/install/run-in-container.sh",
+		"test:reinstall-https": "bash tests/install/run-in-container.sh reinstall-https.test.sh",
 		"verify": "npm run check && npm test"
 	},
 	"devDependencies": {
