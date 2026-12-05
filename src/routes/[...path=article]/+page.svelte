@@ -1,10 +1,16 @@
 <script lang="ts">
     import { articleComponents } from '$lib/article-components';
+    import { CitationList, setCitations } from '$lib/citations';
+    import References from '$lib/components/ui-custom/References.svelte';
 
     let { data } = $props();
 
     const article = $derived(data.article);
     const Article = $derived(articleComponents[article.path]);
+
+    // A fresh list per request (CAP-16): the article's Cite components number their sources into it,
+    // then References lists them. With csr = false this only ever runs on the server.
+    setCitations(new CitationList());
 </script>
 
 <svelte:head>
@@ -20,5 +26,6 @@
     <h1 class="text-balance">{article.title}</h1>
     <div class="article-copy mt-6 max-w-3xl">
         <Article />
+        <References />
     </div>
 </article>

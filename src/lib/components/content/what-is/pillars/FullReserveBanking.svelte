@@ -1,13 +1,17 @@
+<script lang="ts">
+    import Cite from '$lib/components/ui-custom/Cite.svelte';
+</script>
+
 <section id="full-reserve-banking">
     <h4>What full reserve banking is</h4>
     <p>
         Full reserve banking means a bank keeps every dollar you deposit on hand, so any money it tells you that you can withdraw at any time is actually there.
         That isn't how banking works today.
         As the Bank of England puts it,
-        <a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">"the majority of money in the modern economy is created by commercial banks making loans"</a>.
+        "the majority of money in the modern economy is created by commercial banks making loans".<Cite source="boe-2014-money-creation" />
         I call that credit expansion: new money that exists because someone borrowed it, not because someone saved it.
         In the US, the share of deposits a bank must hold in reserve has been
-        <a href="https://www.federalreserve.gov/monetarypolicy/reservereq.htm">0% since March 2020</a>,
+        0% since March 2020,<Cite source="fed-reserve-requirements" />
         as of November 2026.
         Full reserve banking would make it 100%.
     </p>
@@ -16,54 +20,54 @@
     <p>
         Here is my case in two sentences.
         Credit expansion and central bank rescues
-        <a href="https://www.brookings.edu/wp-content/uploads/2022/03/SP22_BPEA_Bartscher-et-al_conf-draft.pdf">shift wealth toward people who already hold financial assets</a>.
-        <a href="https://www.federalreserve.gov/releases/z1/dataviz/dfa/">Most of those assets belong to older and White households</a>,
-        so <a href="https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40">people who enter the market late</a>,
+        shift wealth toward people who already hold financial assets.<Cite source="bartscher-2022-bpea-draft" />
+        Most of those assets belong to older and White households,<Cite source="fed-distributional-financial-accounts" />
+        so people who enter the market late,<Cite source="nar-2025-first-time-buyers" />
         often young people and minorities, pay
-        <a href="https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2025.pdf">record prices</a>
+        record prices<Cite source="jchs-2025-state-of-housing" />
         for less.
     </p>
     <p>
         Look at who holds the stocks that easy money inflates.
         As of November 2026, the Fed's
-        <a href="https://www.federalreserve.gov/releases/z1/dataviz/dfa/">distributional accounts</a>
-        for the second quarter of 2026 show baby boomers holding 54.5% of directly held stocks and mutual funds, and millennials 9.3%.
+        distributional accounts
+        for the second quarter of 2026 show baby boomers holding 54.5% of directly held stocks and mutual funds, and millennials 9.3%.<Cite source="fed-distributional-financial-accounts" />
         White households held 86.8%, Black households 0.6% and Hispanic households 0.7%.
         Easy money
-        <a href="https://www.newyorkfed.org/research/staff_reports/sr959">widens the US racial wealth gap</a>
-        through those holdings.
+        widens the US racial wealth gap
+        through those holdings.<Cite source="bartscher-2022-nyfed-sr959" />
         In one study, after a one-point cut in interest rates, White households gained about $18,900 in capital gains over five years, against $3,300 for Black households, while the cut's boost to Black earnings came to
-        <a href="https://www.brookings.edu/wp-content/uploads/2022/03/SP22_BPEA_Bartscher-et-al_conf-draft.pdf">$134</a>.
+        $134.<Cite source="bartscher-2022-bpea-draft" />
     </p>
     <p>
         Rescues work through the same assets, and they are not small.
         The Fed's emergency lending
-        <a href="https://www.everycrsreport.com/reports/R44185.html">peaked at $710 billion in November 2008</a>,
+        peaked at $710 billion in November 2008,<Cite source="crs-2020-emergency-lending" />
         and after years of asset purchases its balance sheet
-        <a href="https://www.stlouisfed.org/on-the-economy/2023/aug/the-mechanics-of-fed-balance-sheet-normalization">peaked at $8.96 trillion in April 2022</a>.
+        peaked at $8.96 trillion in April 2022.<Cite source="stlfed-2023-balance-sheet" />
         The Bank of England found that its own asset purchases raised household wealth by just over £600 billion, with the gains going to people who held assets, though it also argues
-        <a href="https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2012/the-distributional-effects-of-asset-purchases.pdf">most people were better off with them than without</a>.
+        most people were better off with them than without.<Cite source="boe-2012-asset-purchases" />
     </p>
     <p>
         Then look at who is buying late.
         Expanding mortgage credit
-        <a href="https://econpapers.repec.org/RePEc:aea:aecrev:v:105:y:2015:i:3:p:958-92">raised house prices where housing supply is tight</a>.
+        raised house prices where housing supply is tight.<Cite source="favara-imbs-2015-credit-supply" />
         In 2024 the national home price was
-        <a href="https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2025.pdf">5.0 times the median household income</a>,
-        matching its record high.
+        5.0 times the median household income,
+        matching its record high.<Cite source="jchs-2025-state-of-housing" />
         It
-        <a href="https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2026.pdf">eased to 4.7 in 2025</a>.
+        eased to 4.7 in 2025.<Cite source="jchs-2026-state-of-housing" />
         In a November 2025 survey by the National Association of Realtors, a trade group, the median first-time buyer was a
-        <a href="https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40">record 40 years old</a>,
-        and first-time buyers made up a record-low 21% of purchases.
+        record 40 years old,
+        and first-time buyers made up a record-low 21% of purchases.<Cite source="nar-2025-first-time-buyers" />
     </p>
     <p>
         Two limits, in fairness.
         The main study behind the wealth shift covers
-        <a href="https://www.brookings.edu/wp-content/uploads/2022/03/SP22_BPEA_Bartscher-et-al_conf-draft.pdf">interest-rate cuts, not rescues</a>.
+        interest-rate cuts, not rescues.<Cite source="bartscher-2022-bpea-draft" />
         And people who got in early gained: by 2022, millennials who had already bought were
-        <a href="https://www.stlouisfed.org/on-the-economy/2024/feb/millennials-older-gen-zers-significant-wealth-gain-2022">about 37 to 39% above earlier generations' wealth at the same age</a>,
-        mostly through housing.
+        about 37 to 39% above earlier generations' wealth at the same age,
+        mostly through housing.<Cite source="stlfed-2024-millennials" />
     </p>
     <p>
         So I call credit expansion a driver of the gap, not the primary cause.
@@ -93,9 +97,9 @@
         Trouble starts when people can't meet their agreements: contracts, production, investment or loans.
         Natural shocks happen, but I'd argue the boom-bust cycle is greatly amplified by how we create money.
         Over the 20th century, mortgage lending
-        <a href="https://www.frbsf.org/research-and-insights/publications/working-papers/2014/09/the-great-mortgaging-housing-finance-crises-and-business-cycles/">roughly doubled as a share of bank balance sheets</a>,
+        roughly doubled as a share of bank balance sheets,<Cite source="jorda-2014-great-mortgaging" />
         and a Bank of England working paper finds that a credit boom before a downturn (one standard deviation above average) makes the rise in inequality afterward
-        <a href="https://www.bankofengland.co.uk/working-paper/2021/credit-crises-and-inequality">about 40% larger</a>.
+        about 40% larger.<Cite source="boe-2021-credit-crises-inequality" />
     </p>
     <h5>The value of money</h5>
     <p>
@@ -121,7 +125,7 @@
     <p>
         Here is where credit expansion comes in.
         Under fiat money, the state doesn't create most of the money; commercial banks do,
-        <a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">by making loans</a>.
+        by making loans.<Cite source="boe-2014-money-creation" />
         My argument is that this decides who gets new money first.
         It enters through loans and asset purchases, so it reaches people who already own assets or qualify for credit before it reaches anyone else.
     </p>
@@ -140,15 +144,15 @@
         The bank arranges the deal; it doesn't have to promise everyone their money back tomorrow.
         Proposals already look like this.
         Laurence Kotlikoff's Limited Purpose Banking turns checking accounts into cash mutual funds, which amounts to 100% reserves, and has a new federal authority
-        <a href="https://people.bu.edu/kotlikof/newweb/BacktoBasics51409.pdf">rate securities and verify borrowers</a>.
+        rate securities and verify borrowers.<Cite source="kotlikoff-goodman-2009-back-to-basics" />
         A version of it appeared in the
-        <a href="https://econpapers.repec.org/RePEc:aea:aecrev:v:102:y:2012:i:3:p:113-19"><i>American Economic Review</i> in 2012</a>.
+        <i>American Economic Review</i> in 2012.<Cite source="chamley-2012-limited-purpose-banking" />
     </p>
     <p>
         There is a real cost.
         Today a bank lets you withdraw at any time while it lends your money out for 30 years.
         Economists call that liquidity insurance, and in the standard model of bank runs,
-        <a href="https://www.minneapolisfed.org/research/quarterly-review/narrow-banking-meets-the-diamonddybvig-model">narrow banking removes it</a>.
+        narrow banking removes it.<Cite source="wallace-1996-narrow-banking" />
         Under full reserve, money you can pull at any time sits still, and money that earns a return is committed for a term.
         I think that trade is worth making, and it is honest about what a deposit is.
     </p>
@@ -156,31 +160,31 @@
     <h4>How it could phase in</h4>
     <p>
         The reserve requirement is an
-        <a href="https://www.federalreserve.gov/monetarypolicy/reservereq.htm">existing statutory tool</a>:
+        existing statutory tool<Cite source="fed-reserve-requirements" />:
         the share of deposits a bank must hold in reserve.
         Before 2020 it ran in three tranches, at 0%, 3% and 10%, and as of November 2026 it has been
-        <a href="https://www.federalreserve.gov/monetarypolicy/reservereq.htm">0% since March 2020</a>.
+        0% since March 2020.<Cite source="fed-reserve-requirements" />
         The Fed said that under its "ample reserves" framework, reserve requirements
-        <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315b.htm">"do not play a significant role"</a>.
+        "do not play a significant role".<Cite source="fed-2020-ample-reserves" />
         As of November 2026, the latest word is a May 2026 Fed proposal stating that reserve requirement ratios
-        <a href="https://www.federalregister.gov/documents/2026/05/26/2026-10377">"would remain zero"</a>.
+        "would remain zero".<Cite source="fed-2026-regulation-d-proposal" />
     </p>
     <p>
         So full reserve doesn't need a new institution to begin.
         I'd phase it in, either by requiring full reserves on new transactions while old loans run off, or by raising the requirement in stages, and let the market fill the gap.
         Either way, the gap between what banks hold and 100% never needs funding up front.
         Compare a one-shot switch: an IMF working paper modeling the 1930s Chicago Plan has banks
-        <a href="https://www.imf.org/external/pubs/ft/wp/2012/wp12202.pdf">borrow reserves equal to 184% of GDP from the treasury</a>
-        in a single period.
+        borrow reserves equal to 184% of GDP from the treasury
+        in a single period.<Cite source="imf-2012-chicago-plan-revisited" />
         Gradual designs exist too.
         Positive Money has banks
-        <a href="https://issuu.com/localmoney/docs/positive_money_-_the_positive_money">pay down a "Conversion Liability"</a>
-        as their loans are repaid, and Kotlikoff
-        <a href="https://people.bu.edu/kotlikof/newweb/BacktoBasics51409.pdf">winds legacy assets down gradually</a>.
+        pay down a "Conversion Liability"
+        as their loans are repaid,<Cite source="positive-money-2013-proposal" /> and Kotlikoff
+        winds legacy assets down gradually.<Cite source="kotlikoff-goodman-2009-back-to-basics" />
     </p>
     <p>
         Banks already hold large reserves under the
-        <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315b.htm">ample-reserves framework</a>,
+        ample-reserves framework,<Cite source="fed-2020-ample-reserves" />
         which I expect makes a gradual rise from zero easier, though I know of no study that has assessed it.
         And an independent Fed, as it stands today, is fine to start with.
     </p>
@@ -195,17 +199,17 @@
     <p>
         <b>Deposit-only full reserve</b> backs ordinary deposits 100%.
         It is the simpler change, and it is
-        <a href="https://en.wikipedia.org/wiki/2018_Swiss_sovereign-money_initiative">what the Swiss voted on in 2018</a>
+        what the Swiss voted on in 2018<Cite source="wikipedia-swiss-sovereign-money-initiative" />
         and
-        <a href="https://www.levyinstitute.org/publications/the-chicago-plan-and-new-deal-banking-reform">what the Chicago Plan proposed</a>.
+        what the Chicago Plan proposed.<Cite source="phillips-1992-chicago-plan" />
         Its weak spot: the 2008 runs
-        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6214262/">hit wholesale funding, not deposits</a>,
+        hit wholesale funding, not deposits,<Cite source="bacchetta-2018-sovereign-money" />
         and regulation tends to push activity to
-        <a href="https://www.nber.org/system/files/working_papers/w23930/revisions/w23930.rev0.pdf">less regulated shadow banks</a>.
+        less regulated shadow banks.<Cite source="farhi-tirole-2017-shadow-banking" />
     </p>
     <p>
         <b>Run-free banking</b>, John Cochrane's design, backs fixed-value debt 100% with Treasury or Fed securities and
-        <a href="https://www.johnhcochrane.com/s/run_free.pdf">taxes run-prone short-term debt wherever it's issued</a>.
+        taxes run-prone short-term debt wherever it's issued.<Cite source="cochrane-2014-run-free" />
         That answers the wholesale-run critique, because it covers more than bank deposits.
         The cost, as I see it, is a bigger change, with a tax that reaches beyond banks.
     </p>
@@ -228,56 +232,56 @@
             <tbody>
                 <tr class="border-b border-border align-top">
                     <td class="py-2 pr-4">
-                        <a href="https://en.wikipedia.org/wiki/A_Program_for_Monetary_Stability">Fixed growth</a>
-                        (Milton Friedman): the central bank adds money at a preset annual rate.
+                        Fixed growth
+                        (Milton Friedman)<Cite source="wikipedia-program-for-monetary-stability" />: the central bank adds money at a preset annual rate.
                     </td>
                     <td class="py-2 pr-4">The rule, once it is set.</td>
                     <td class="py-2">
                         The most rule-bound option.
                         Its weak spot is money substitutes that escape the reserve requirement, a worry Henry Simons
-                        <a href="https://www.imf.org/external/pubs/ft/wp/2012/wp12202.pdf">raised in the 1930s</a>.
+                        raised in the 1930s.<Cite source="imf-2012-chicago-plan-revisited" />
                     </td>
                 </tr>
                 <tr class="border-b border-border align-top">
                     <td class="py-2 pr-4">
-                        <a href="https://issuu.com/localmoney/docs/positive_money_-_the_positive_money">A committee with a published target</a>
-                        (Positive Money): a money creation committee meets monthly and targets inflation.
+                        A committee with a published target
+                        (Positive Money)<Cite source="positive-money-2013-proposal" />: a money creation committee meets monthly and targets inflation.
                     </td>
                     <td class="py-2 pr-4">
                         The committee sets the amount, and the government spends or distributes it.
                         Iceland's report split it the same way:
-                        <a href="https://www.stjornarradid.is/frettir/grein/2015-03-31-Report-Monetary-Reform-A-better-monetary-system-for-Iceland/">the central bank decides how much, and Parliament decides where it goes</a>.
+                        the central bank decides how much, and Parliament decides where it goes.<Cite source="sigurjonsson-2015-monetary-reform" />
                     </td>
                     <td class="py-2">
                         A public target limits discretion over the amount.
                         The Swiss National Bank warns that this
-                        <a href="https://www.snb.ch/de/mmr/speeches/id/ref_20180503_tjn/source/ref_20180503_tjn.de.pdf">politicizes the central bank and mixes monetary and fiscal policy</a>.
+                        politicizes the central bank and mixes monetary and fiscal policy.<Cite source="snb-2018-jordan-vollgeld" />
                     </td>
                 </tr>
                 <tr class="border-b border-border align-top">
                     <td class="py-2 pr-4">
-                        <a href="https://en.wikipedia.org/wiki/2018_Swiss_sovereign-money_initiative">Distribution to government or citizens</a>
-                        (Swiss Vollgeld): new money is paid out debt-free, or lent interest-free to banks.
+                        Distribution to government or citizens
+                        (Swiss Vollgeld)<Cite source="wikipedia-swiss-sovereign-money-initiative" />: new money is paid out debt-free, or lent interest-free to banks.
                     </td>
                     <td class="py-2 pr-4">The central bank sets the amount; it goes to the government, to citizens or to banks.</td>
                     <td class="py-2">
                         I'd argue new money reaches people directly instead of reaching asset holders first.
                         The Swiss National Bank says debt-free payouts are unsustainable:
-                        <a href="https://www.snb.ch/de/mmr/speeches/id/ref_20180503_tjn/source/ref_20180503_tjn.de.pdf">"the SNB does not become a golden goose"</a>.
+                        "the SNB does not become a golden goose".<Cite source="snb-2018-jordan-vollgeld" />
                     </td>
                 </tr>
                 <tr class="border-b border-border align-top">
                     <td class="py-2 pr-4">
-                        <a href="https://people.bu.edu/kotlikof/newweb/LimitedPurposeBanking1-27-09.pdf">Central bank discretion</a>
-                        (Kotlikoff): the Fed gains full control of the money supply and expands it by buying Treasuries.
+                        Central bank discretion
+                        (Kotlikoff)<Cite source="chamley-kotlikoff-2009-limited-purpose-banking" />: the Fed gains full control of the money supply and expands it by buying Treasuries.
                     </td>
                     <td class="py-2 pr-4">The Fed, with no numeric rule.</td>
                     <td class="py-2">The closest to today and the most flexible, but it keeps the discretion that rules are meant to limit.</td>
                 </tr>
                 <tr class="align-top">
                     <td class="py-2 pr-4">
-                        <a href="https://www.johnhcochrane.com/s/run_free.pdf">No separate rule</a>
-                        (Cochrane): the money supply follows Treasury issuance and the Fed's balance sheet.
+                        No separate rule
+                        (Cochrane)<Cite source="cochrane-2014-run-free" />: the money supply follows Treasury issuance and the Fed's balance sheet.
                     </td>
                     <td class="py-2 pr-4">The Treasury and the Fed, through what they issue and hold.</td>
                     <td class="py-2">The smallest change from today. As I read it, the amount is left to whoever sets federal borrowing and the Fed's holdings.</td>
@@ -288,30 +292,30 @@
 
     <h4>The strongest objection</h4>
     <p>
-        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6214262/">No modern economy has run full reserve at scale.</a>
+        No modern economy has run full reserve at scale.<Cite source="bacchetta-2018-sovereign-money" />
         When Switzerland voted on its
-        <a href="https://en.wikipedia.org/wiki/2018_Swiss_sovereign-money_initiative">sovereign money initiative</a>
-        in 2018, voters
-        <a href="https://www.business-standard.com/amp/article/reuters/radical-swiss-financial-reform-campaign-faces-defeat-118061000467_1.html">rejected it</a>
-        <a href="https://www.bloomberg.com/news/articles/2018-06-10/swiss-set-to-reject-sovereign-money-proposal-projection-shows">75.7% to 24.3%</a>.
+        sovereign money initiative
+        in 2018,<Cite source="wikipedia-swiss-sovereign-money-initiative" /> voters
+        rejected it
+        75.7% to 24.3%.<Cite source={['reuters-2018-swiss-vote', 'bloomberg-2018-swiss-vote']} />
         The Swiss National Bank called it
-        <a href="https://www.snb.ch/de/mmr/speeches/id/ref_20180503_tjn/source/ref_20180503_tjn.de.pdf">"an unnecessary and dangerous experiment"</a>.
+        "an unnecessary and dangerous experiment".<Cite source="snb-2018-jordan-vollgeld" />
         The sharpest academic critique, by Bacchetta in the
-        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6214262/"><i>Swiss Journal of Economics and Statistics</i></a>,
+        <i>Swiss Journal of Economics and Statistics</i>,<Cite source="bacchetta-2018-sovereign-money" />
         finds that money and credit are uncorrelated in Swiss data, that the 2008 runs hit wholesale funding, and that the plan would cost about 0.4% of GDP.
         That figure is a single author's lower bound, based on Swiss parameters.
         And activity may move to shadow banks, in a
-        <a href="https://www.minneapolisfed.org/-/media/files/publications/studies/endingtbtf/september-26-symposium-presentations/hanson_banking-regulation.pdf">game of whack-a-mole</a>
-        with regulators.
+        game of whack-a-mole
+        with regulators.<Cite source="hanson-2016-banking-regulation" />
     </p>
     <p>
         Here is my answer.
         Shadow banking is the gap a deposit-only design leaves open, and run-free banking closes it by
-        <a href="https://www.johnhcochrane.com/s/run_free.pdf">taxing run-prone debt wherever it's issued</a>.
+        taxing run-prone debt wherever it's issued.<Cite source="cochrane-2014-run-free" />
         Bacchetta himself concedes that full reserve ends deposit runs,
-        <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6214262/">"a major advantage"</a>.
+        "a major advantage".<Cite source="bacchetta-2018-sovereign-money" />
         And the US came close once: the 1930s Chicago Plan reached a bill in the Senate, and it was defeated by politics, not on technical grounds, or as Phillips puts it,
-        <a href="https://www.levyinstitute.org/publications/the-chicago-plan-and-new-deal-banking-reform">"pure political expediency"</a>.
+        "pure political expediency".<Cite source="phillips-1992-chicago-plan" />
         That no country has run full reserve yet is a reason to phase it in carefully, starting from a tool the Fed already has.
         It isn't a reason never to start.
     </p>
