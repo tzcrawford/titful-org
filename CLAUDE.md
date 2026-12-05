@@ -22,4 +22,5 @@ SvelteKit 2, Svelte 5, Tailwind CSS 4, shadcn-svelte, and TypeScript, built with
 - Run `npm install` in a new checkout or worktree. In a fresh clone, also run `npx playwright install chromium` once.
 - Run `npm run verify` before each commit. It runs `npm run check` (svelte-check, which also fails on Svelte 3/4 syntax), the production build, and the Playwright suite in `tests/`.
 - Add each new public route to `tests/routes.ts`, so the marker, asset and narrow-screen checks cover it.
-- CI (`.github/workflows/ci.yml`) runs the same command on Node 24 for every push.
+- `npm run test:controls` checks that keyboard focus is visible and pressed controls are readable (`tests/controls/`). It is report only: `verify` doesn't run it and CI doesn't fail on it. Report any failure to Zack; don't change the style to fix one unless he asks.
+- CI (`.github/workflows/ci.yml`) runs `npm run verify` on Node 24 for every push, then `npm run test:controls` without failing the run.

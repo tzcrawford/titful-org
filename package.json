@@ -10,7 +10,8 @@
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --compiler-warnings \"event_directive_deprecated:error,slot_element_deprecated:error\"",
 		"check:watch": "npm run check -- --watch",
-		"test": "npm run build && playwright test",
+		"test": "npm run build && playwright test --project=chromium",
+		"test:controls": "npm run build && playwright test --project=controls",
 		"verify": "npm run check && npm test"
 	},
 	"devDependencies": {

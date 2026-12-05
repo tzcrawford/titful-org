@@ -14,7 +14,12 @@ export default defineConfig({
 		baseURL: `http://127.0.0.1:${port}`,
 		trace: 'retain-on-failure'
 	},
-	projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
+	projects: [
+		// The blocking suite. `npm test` and `npm run verify` run only this project.
+		{ name: 'chromium', testIgnore: 'controls/**', use: { ...devices['Desktop Chrome'] } },
+		// CAP-11 control checks: reported to Zack, never blocking. `npm run test:controls`.
+		{ name: 'controls', testMatch: 'controls/**/*.spec.ts', use: { ...devices['Desktop Chrome'] } }
+	],
 	webServer: {
 		command: 'node build',
 		env: { HOST: '127.0.0.1', PORT: String(port) },
