@@ -12,6 +12,7 @@
 		"check:watch": "npm run check -- --watch",
 		"test": "npm run build && playwright test --project=chromium",
 		"test:controls": "npm run build && playwright test --project=controls",
+		"test:update-script": "bash tests/install/run-in-container.sh",
 		"verify": "npm run check && npm test"
 	},
 	"devDependencies": {
