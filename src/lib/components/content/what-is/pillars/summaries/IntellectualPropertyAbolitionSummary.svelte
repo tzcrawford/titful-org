@@ -23,7 +23,7 @@
     <p>
         The strongest objection is copyright:
         <a href="https://ideas.repec.org/a/ucp/jpolec/doi10.1086-710534.html">it raised the number and quality of Italian operas</a>.
-        But the same study found that longer terms added nothing, and funding up front can pay for large works, though big-budget films become harder to fund.
+        But the same study found that extending copyright beyond the composer's life added nothing, and funding up front can pay for large works, though big-budget films become harder to fund.
         Getting there is slow, because
         <a href="https://www.wto.org/english/docs_e/legal_e/27-trips_04c_e.htm">trade treaties require patents</a>
         and copyright, and every way out has a cost.

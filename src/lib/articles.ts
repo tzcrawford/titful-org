@@ -27,7 +27,7 @@ export const articles: Article[] = [
 		path: 'pillars/ip-abolition',
 		title: 'Intellectual property abolition',
 		description:
-			'Why patents and copyright should end, how public funding could carry medicine, and the legal paths out of TRIPS.'
+			'Why patents and copyright should end, how public funding could carry medicine, and the trade treaties in the way.'
 	},
 	{
 		path: 'pillars/trust-busting',

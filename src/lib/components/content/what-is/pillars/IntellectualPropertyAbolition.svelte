@@ -127,7 +127,7 @@
     <p>
         Public money already pays for much of the science underneath.
         Research funded by the National Institutes of Health (NIH) is linked to every one of the 210 new drugs approved from 2010 to 2016.
-        But 94% of the roughly $115 billion in linked funding paid for research on drug targets, and only $12.5 billion for research on the drugs themselves.<Cite
+        But about 89% of the roughly $115 billion in linked funding paid for research on drug targets, and only $12.5 billion for research on the drugs themselves.<Cite
             source="cleary-2018-nih-drug-approvals"
         />
         "Linked" means connected through publications, not that NIH paid for development.
@@ -226,7 +226,9 @@
                     <td class="py-2 pr-4">Abolish patents and copyright while staying in the WTO, and accept retaliation.</td>
                     <td class="py-2">
                         Retaliation could target US receipts for the use of IP, about $195 billion in 2025.<Cite source="fred-ip-receipts" />
-                        Past precedents ran about $1–830 million a year.
+                        Past precedents ran about $1–830 million a year.<Cite
+                            source={['wto-ds160-copyright-act', 'wto-ds285-gambling', 'crs-2011-upland-cotton']}
+                        />
                         Arbitrators valued the harm from a US copyright exemption at €1.22 million a year,<Cite source="wto-ds160-copyright-act" />
                         and the EU still expects the US to comply.<Cite source="ec-ds160-copyright-act" />
                         Antigua was authorized in 2013 to suspend up to $21 million a year of its IP obligations toward the US,<Cite source="wto-ds285-gambling" />
