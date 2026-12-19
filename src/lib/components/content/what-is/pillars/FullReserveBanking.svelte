@@ -70,7 +70,7 @@
         As of November 2026, the Fed's
         distributional accounts
         for the second quarter of 2026 show baby boomers holding 54.5% of directly held stocks and mutual funds, and millennials 9.3%.
-        White households held 86.8%, Black households 0.6% and Hispanic households 0.7%.<Cite source="fed-distributional-financial-accounts" />
+        White households held 86.8%, Black households 0.6%, and Hispanic households 0.7%.<Cite source="fed-distributional-financial-accounts" />
     </p>
     <p>
         Rescues work through the same assets, and they are not small.
@@ -114,18 +114,18 @@
         The biggest fear most people have about the economy is a recession.
         For most of modern history, markets have moved in a boom-bust cycle, and economists have argued about why for centuries.
         Some schools blame swings in demand (Keynesians) or real shocks like natural disasters and resource shortages (real business cycle theory).
-        New Keynesians say real shocks matter, but sticky prices, sticky wages and monetary policy decide how hard they hit.
+        New Keynesians say real shocks matter, but sticky prices, sticky wages, and monetary policy decide how hard they hit.
         Three schools put money and credit at the center:
     </p>
     <ul>
         <li><b>Monetarist</b>: unstable money and credit conditions, and monetary policy, amplify cycles.</li>
         <li><b>Austrian</b>: artificially cheap credit encourages investment that can't last and eventually has to be liquidated.</li>
-        <li><b>Financial-cycle and credit theories</b>: leverage, collateral and lenders turn ordinary shocks into bigger booms and busts.</li>
+        <li><b>Financial-cycle and credit theories</b>: leverage, collateral, and lenders turn ordinary shocks into bigger booms and busts.</li>
     </ul>
     <p>
         The case for full reserve rests on a simpler account.
-        An economy grows when people trade, invest well and stay productive.
-        Trouble starts when people can't meet their agreements: contracts, production, investment or loans.
+        An economy grows when people trade, invest well, and stay productive.
+        Trouble starts when people can't meet their agreements: contracts, production, investment, or loans.
         Natural shocks happen, but the argument here is that the way money is created greatly amplifies the boom-bust cycle.
         Over the 20th century, mortgage lending
         roughly doubled as a share of bank balance sheets,<Cite source="jorda-2014-great-mortgaging" />
@@ -140,7 +140,7 @@
     <h6>A material basis for money</h6>
     <p>
         For most of history, people pinned money to a material like gold or silver, either as coins or as notes that could be exchanged for the metal.
-        That builds trust, because the metal has always been valued for being scarce, durable, uniform and portable.
+        That builds trust, because the metal has always been valued for being scarce, durable, uniform, and portable.
         But it also ties the money supply to how much metal gets mined or traded away.
         With too little money in circulation, trade gets hard: people lack liquidity, the means of payment, while they still owe on their other obligations.
         With more money and no more output, prices rise.
@@ -202,7 +202,7 @@
         The reserve requirement is an
         existing statutory tool<Cite source="fed-reserve-requirements" />:
         the share of deposits a bank must hold in reserve.
-        Before 2020 it ran in three tranches, at 0%, 3% and 10%, and as of November 2026 it has been
+        Before 2020 it ran in three tranches, at 0%, 3%, and 10%, and as of November 2026 it has been
         0% since March 2020.<Cite source="fed-reserve-requirements" />
         The Fed said that under its "ample reserves" framework, reserve requirements
         "do not play a significant role".<Cite source="fed-2020-ample-reserves" />
@@ -303,7 +303,7 @@
                         Distribution to government or citizens
                         (Swiss Vollgeld)<Cite source="wikipedia-swiss-sovereign-money-initiative" />: increases in the money supply are paid out debt-free, or lent interest-free to banks.
                     </td>
-                    <td class="py-2 pr-4">The central bank sets the amount; it goes to the government, to citizens or to banks.</td>
+                    <td class="py-2 pr-4">The central bank sets the amount; it goes to the government, to citizens, or to banks.</td>
                     <td class="py-2">
                         The case for it is that new money reaches people directly instead of reaching asset holders first.
                         The Swiss National Bank says debt-free payouts are unsustainable:
