@@ -366,6 +366,382 @@ const sourceData = {
 		container: 'Moneycab',
 		year: 2018,
 		url: 'https://www.moneycab.com/schweiz/mehrheit-fuer-geldspielgesetz-vollgeld-initiative-ist-chancenlos/amp/'
+	},
+	// Intellectual property abolition.
+	'wikipedia-venetian-patent-statute': {
+		title: 'Venetian Patent Statute',
+		container: 'Wikipedia',
+		url: 'https://en.wikipedia.org/wiki/Venetian_Patent_Statute'
+	},
+	'moser-2005-patent-laws-worlds-fairs': {
+		authors: ['Moser, P.'],
+		title: "How Do Patent Laws Influence Innovation? Evidence from Nineteenth-Century World's Fairs",
+		container: 'American Economic Review',
+		year: 2005,
+		volume: '95',
+		pages: '1214–1236',
+		url: 'https://www.nber.org/papers/w9909'
+	},
+	'moser-2012-innovation-without-patents': {
+		authors: ['Moser, P.'],
+		title: "Innovation without Patents: Evidence from World's Fairs",
+		container: 'Journal of Law and Economics',
+		year: 2012,
+		volume: '55',
+		url: 'https://www.nber.org/papers/w13294'
+	},
+	'copyright-office-2016-chace-act': {
+		authors: ['Maloney, W. A.'],
+		title: 'First Foreign Copyright Registered 125 Years Ago',
+		container: 'U.S. Copyright Office, Copyright Notices',
+		year: 2016,
+		url: 'https://copyright.gov/history/lore/pdfs/201602%20CLore_February2016.pdf'
+	},
+	'conan-ip-clause': {
+		title: "Overview of Congress's Power Over Intellectual Property",
+		container: 'Constitution Annotated, Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/constitution-conan/article-1/section-8/clause-8/overview-of-congresss-power-over-intellectual-property'
+	},
+	'ipwatchdog-2018-constitution': {
+		title: 'Patents, Copyrights and the Constitution',
+		container: 'IPWatchdog',
+		year: 2018,
+		url: 'https://www.ipwatchdog.com/2018/02/19/patents-copyrights-constitution/'
+	},
+	'boldrin-levine-2013-case-against-patents': {
+		authors: ['Boldrin, M.', 'Levine, D. K.'],
+		title: 'The Case against Patents',
+		container: 'Journal of Economic Perspectives',
+		year: 2013,
+		volume: '27',
+		pages: '3–22',
+		url: 'https://www.aeaweb.org/articles?id=10.1257/jep.27.1.3'
+	},
+	'cohen-nelson-walsh-2000-protecting-assets': {
+		authors: ['Cohen, W. M.', 'Nelson, R. R.', 'Walsh, J. P.'],
+		title: 'Protecting Their Intellectual Assets: Appropriability Conditions and Why U.S. Manufacturing Firms Patent (or Not)',
+		container: 'National Bureau of Economic Research Working Paper 7552',
+		year: 2000,
+		url: 'https://www.nber.org/papers/w7552'
+	},
+	'levin-1987-appropriating-returns': {
+		authors: ['Levin, R. C.', 'Klevorick, A. K.', 'Nelson, R. R.', 'Winter, S. G.'],
+		title: 'Appropriating the Returns from Industrial Research and Development',
+		container: 'Brookings Papers on Economic Activity',
+		year: 1987,
+		volume: '1987 (3)',
+		pages: '783–832',
+		url: 'https://www.brookings.edu/wp-content/uploads/1987/12/1987c_bpea_levin_klevorick_nelson_winter_gilbert_griliches.pdf'
+	},
+	'sakakibara-branstetter-2001-japan-patents': {
+		authors: ['Sakakibara, M.', 'Branstetter, L.'],
+		title: 'Do Stronger Patents Induce More Innovation? Evidence from the 1988 Japanese Patent Law Reforms',
+		container: 'RAND Journal of Economics',
+		year: 2001,
+		volume: '32',
+		pages: '77–100',
+		url: 'https://www.nber.org/papers/w7066'
+	},
+	'lerner-2002-patent-protection-150-years': {
+		authors: ['Lerner, J.'],
+		title: 'Patent Protection and Innovation Over 150 Years',
+		container: 'National Bureau of Economic Research Working Paper 8977',
+		year: 2002,
+		url: 'https://www.nber.org/papers/w8977'
+	},
+	'galasso-schankerman-2015-cumulative-innovation': {
+		authors: ['Galasso, A.', 'Schankerman, M.'],
+		title: 'Patents and Cumulative Innovation: Causal Evidence from the Courts',
+		container: 'Quarterly Journal of Economics',
+		year: 2015,
+		volume: '130',
+		pages: '317–369',
+		url: 'https://sticerd.lse.ac.uk/_new/publications/abstract?index=4204'
+	},
+	'copyright-office-2025-ai-copyrightability': {
+		title: 'Copyright and Artificial Intelligence, Part 2: Copyrightability',
+		container: 'U.S. Copyright Office',
+		year: 2025,
+		url: 'https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf'
+	},
+	'budish-roin-williams-2015-long-term-research': {
+		authors: ['Budish, E.', 'Roin, B. N.', 'Williams, H.'],
+		title: 'Do Firms Underinvest in Long-Term Research? Evidence from Cancer Clinical Trials',
+		container: 'American Economic Review',
+		year: 2015,
+		volume: '105',
+		pages: '2044–2085',
+		url: 'https://www.aeaweb.org/articles?id=10.1257/aer.20131176'
+	},
+	'wouters-2020-rd-investment': {
+		// The corrected version (2022). The originally published figures are superseded.
+		authors: ['Wouters, O. J.', 'McKee, M.', 'Luyten, J.'],
+		title: 'Estimated Research and Development Investment Needed to Bring a New Medicine to Market, 2009–2018',
+		container: 'JAMA',
+		year: 2020,
+		volume: '323',
+		url: 'https://jamanetwork.com/journals/jama/fullarticle/2762311'
+	},
+	'sertkaya-2024-drug-development-costs': {
+		authors: ['Sertkaya, A.', 'Beleche, T.', 'Jessup, A.', 'Sommers, B. D.'],
+		title: 'Costs of Drug Development and Research and Development Intensity in the US, 2000–2018',
+		container: 'JAMA Network Open',
+		year: 2024,
+		volume: '7',
+		pages: 'e2415445',
+		url: 'https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2820562'
+	},
+	'mulcahy-2025-drug-development-costs': {
+		// Linked through RAND's release on the study.
+		authors: ['Mulcahy, A. W.', 'Rennane, S.', 'Schwam, D.', 'Dickerson, R.', 'Baker, L.', 'Shetty, K.'],
+		title: 'Use of Clinical Trial Characteristics to Estimate Costs of New Drug Development',
+		container: 'JAMA Network Open',
+		year: 2025,
+		volume: '8',
+		pages: 'e2453275',
+		url: 'https://www.eurekalert.org/news-releases/1069759'
+	},
+	'dimasi-2016-rd-costs': {
+		authors: ['DiMasi, J. A.', 'Grabowski, H. G.', 'Hansen, R. W.'],
+		title: 'Innovation in the Pharmaceutical Industry: New Estimates of R&D Costs',
+		container: 'Journal of Health Economics',
+		year: 2016,
+		volume: '47',
+		pages: '20–33',
+		url: 'https://ideas.repec.org/a/eee/jhecon/v47y2016icp20-33.html'
+	},
+	'iqvia-2026-returns-on-innovation': {
+		title: 'Measuring Returns on Investment in Biopharmaceutical Innovation',
+		container: 'IQVIA Institute',
+		year: 2026,
+		url: 'https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/measuring-returns-on-investment-in-biopharmaceutical-innovation'
+	},
+	'bls-2026-employment-by-sector': {
+		title: 'The Employment Situation, Table B-1: Employees on nonfarm payrolls by industry sector and selected industry detail',
+		container: 'U.S. Bureau of Labor Statistics',
+		year: 2026,
+		url: 'https://www.bls.gov/news.release/empsit.t17.htm'
+	},
+	'cms-nhe-fact-sheet': {
+		title: 'NHE Fact Sheet',
+		container: 'Centers for Medicare & Medicaid Services',
+		year: 2026,
+		url: 'https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/nhe-fact-sheet'
+	},
+	'fred-health-care-value-added': {
+		title: 'Value Added by Industry: Health Care and Social Assistance as a Percentage of GDP',
+		container: 'FRED, Federal Reserve Bank of St. Louis, from the U.S. Bureau of Economic Analysis',
+		year: 2026,
+		url: 'https://fred.stlouisfed.org/series/VAPGDPHCSA'
+	},
+	'fred-real-estate-value-added': {
+		title: 'Value Added by Industry: Real Estate and Rental and Leasing as a Percentage of GDP',
+		container: 'FRED, Federal Reserve Bank of St. Louis, from the U.S. Bureau of Economic Analysis',
+		year: 2026,
+		url: 'https://fred.stlouisfed.org/series/VAPGDPRL'
+	},
+	'fred-manufacturing-value-added': {
+		title: 'Value Added by Industry: Manufacturing as a Percentage of GDP',
+		container: 'FRED, Federal Reserve Bank of St. Louis, from the U.S. Bureau of Economic Analysis',
+		year: 2026,
+		url: 'https://fred.stlouisfed.org/series/VAPGDPMA'
+	},
+	'cleary-2018-nih-drug-approvals': {
+		authors: ['Cleary, E. G.', 'Beierlein, J. M.', 'Khanuja, N. S.', 'McNamee, L. M.', 'Ledley, F. D.'],
+		title: 'Contribution of NIH funding to new drug approvals 2010–2016',
+		container: 'Proceedings of the National Academy of Sciences',
+		year: 2018,
+		volume: '115',
+		url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5878010/'
+	},
+	'gov-uk-2020-recovery-trial': {
+		title: "World's largest trial of potential coronavirus treatments rolled out across the UK",
+		container: 'UK Government',
+		year: 2020,
+		url: 'https://www.gov.uk/government/news/worlds-largest-trial-of-potential-coronavirus-treatments-rolled-out-across-the-uk'
+	},
+	'pharmaphorum-2020-dexamethasone': {
+		title: 'Major breakthrough as cheap steroid cuts deaths in COVID-19 patients',
+		container: 'pharmaphorum',
+		year: 2020,
+		url: 'https://pharmaphorum.com/news/major-breakthrough-as-cheap-steroid-cuts-deaths-in-covid-19-patients'
+	},
+	'kremer-1998-patent-buyouts': {
+		authors: ['Kremer, M.'],
+		title: 'Patent Buyouts: A Mechanism for Encouraging Innovation',
+		container: 'Quarterly Journal of Economics',
+		year: 1998,
+		volume: '113',
+		pages: '1137–1167',
+		url: 'https://econpapers.repec.org/RePEc:oup:qjecon:v:113:y:1998:i:4:p:1137-1167'
+	},
+	'medical-innovation-prize-fund-act-2013': {
+		title: 'Medical Innovation Prize Fund Act, S. 627, 113th Congress',
+		container: 'U.S. Government Publishing Office',
+		year: 2013,
+		url: 'https://www.govinfo.gov/content/pkg/BILLS-113s627is/xml/BILLS-113s627is.xml'
+	},
+	'ballreich-2021-nih-allocation': {
+		authors: ['Ballreich, J. M.', 'Gross, C. P.', 'Powe, N. R.', 'Anderson, G. F.'],
+		title: 'Allocation of National Institutes of Health Funding by Disease Category in 2008 and 2019',
+		container: 'JAMA Network Open',
+		year: 2021,
+		volume: '4',
+		url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7841468'
+	},
+	'gillum-2011-nih-burden': {
+		authors: ['Gillum, L. A.', 'Gouveia, C.', 'Dorsey, E. R.', 'Pletcher, M.', 'Mathers, C. D.', 'McCulloch, C. E.', 'Johnston, S. C.'],
+		title: 'NIH Disease Funding Levels and Burden of Disease',
+		container: 'PLoS ONE',
+		year: 2011,
+		volume: '6',
+		pages: 'e16837',
+		url: 'https://doaj.org/article/af7c6e1420a440419ca5a87bffee5c25'
+	},
+	'best-2012-disease-politics': {
+		// Linked through the University of Michigan's release on the study.
+		authors: ['Best, R. K.'],
+		title: 'Disease Politics and Medical Research Funding: Three Ways Advocacy Shapes Policy',
+		container: 'American Sociological Review',
+		year: 2012,
+		volume: '77',
+		pages: '780–803',
+		url: 'https://news.umich.edu/?p=20816'
+	},
+	'png-2017-secrecy-and-patents': {
+		authors: ['Png, I. P. L.'],
+		title: 'Secrecy and Patents: Theory and Evidence from the Uniform Trade Secrets Act',
+		container: 'Strategy Science',
+		year: 2017,
+		volume: '2',
+		pages: '176–193',
+		url: 'https://pubsonline.informs.org/doi/full/10.1287/stsc.2017.0035'
+	},
+	'wto-trips-patents': {
+		title: 'Agreement on Trade-Related Aspects of Intellectual Property Rights, Part II, Section 5: Patents',
+		container: 'World Trade Organization',
+		year: 1994,
+		url: 'https://www.wto.org/english/docs_e/legal_e/27-trips_04c_e.htm'
+	},
+	'wto-trips-copyright': {
+		title: 'Agreement on Trade-Related Aspects of Intellectual Property Rights, Part II, Section 1: Copyright and Related Rights',
+		container: 'World Trade Organization',
+		year: 1994,
+		url: 'https://www.wto.org/english/docs_e/legal_e/27-trips_04_e.htm'
+	},
+	'wto-marrakesh-agreement': {
+		title: 'Marrakesh Agreement Establishing the World Trade Organization',
+		container: 'World Trade Organization',
+		year: 1994,
+		url: 'https://www.wto.org/english/docs_e/legal_e/04-wto_e.htm'
+	},
+	'fred-ip-receipts': {
+		title: 'Exports of Services: Charges for the Use of Intellectual Property n.i.e.',
+		container: 'FRED, Federal Reserve Bank of St. Louis, from the U.S. Bureau of Economic Analysis',
+		year: 2026,
+		url: 'https://fred.stlouisfed.org/data/IEAXSIPA'
+	},
+	'wto-ds285-gambling': {
+		title: 'DS285: United States — Measures Affecting the Cross-Border Supply of Gambling and Betting Services',
+		container: 'World Trade Organization',
+		year: 2020,
+		url: 'https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds285_e.htm'
+	},
+	'ip-watch-2014-antigua': {
+		authors: ['New, W.'],
+		title: 'Bark But No Bite? Antigua Talks Tough On WTO Gambling Case, But No TRIPS Remedy',
+		container: 'Intellectual Property Watch',
+		year: 2014,
+		url: 'https://www.ip-watch.org/2014/06/18/bark-but-no-bite-antigua-talks-tough-on-wto-gambling-case-but-no-trips-remedy/'
+	},
+	'wto-ds160-copyright-act': {
+		title: 'DS160: United States — Section 110(5) of US Copyright Act',
+		container: 'World Trade Organization',
+		year: 2010,
+		url: 'https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds160_e.htm'
+	},
+	'ec-ds160-copyright-act': {
+		title: 'WT/DS160 – United States – Section 110(5) of US Copyright Act',
+		container: 'European Commission, Directorate-General for Trade',
+		url: 'https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds160-united-states-section-1105-us-copyright-act_en'
+	},
+	'crs-2011-upland-cotton': {
+		title: "Brazil's WTO Case Against the U.S. Cotton Program",
+		container: 'Congressional Research Service, Report RL32571',
+		year: 2011,
+		url: 'https://www.everycrsreport.com/reports/RL32571.html'
+	},
+	'crs-2025-wto-membership': {
+		title: 'Congressional Review of U.S. Membership in the WTO',
+		container: 'Congressional Research Service, In Focus IF12997',
+		year: 2025,
+		url: 'https://www.everycrsreport.com/files/2025-05-12_IF12997_c84f8615e75968ab6ff3cbfa24c60b961030982d.html'
+	},
+	'wto-trips-amendment': {
+		title: 'Intellectual property (TRIPS) and public health: Members accepting amendment',
+		container: 'World Trade Organization',
+		year: 2026,
+		url: 'https://www.wto.org/english/tratop_e/trips_e/amendment_e.htm'
+	},
+	'wto-2022-mc12-trade-and-health': {
+		title: 'Trade and health: WTO response to the COVID-19 pandemic (MC12 briefing note)',
+		container: 'World Trade Organization',
+		year: 2022,
+		url: 'https://www.wto.org/english/thewto_e/minist_e/mc12_e/briefing_notes_e/bftrade_and_health_e.htm'
+	},
+	'cusma-chapter-20': {
+		title: 'Canada–United States–Mexico Agreement, Chapter 20: Intellectual Property Rights',
+		container: 'Global Affairs Canada',
+		year: 2020,
+		url: 'https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/text-texte/20.aspx?lang=eng'
+	},
+	'usmca-chapter-34': {
+		title: 'United States–Mexico–Canada Agreement, Chapter 34: Final Provisions',
+		container: 'Office of the United States Trade Representative',
+		year: 2020,
+		url: 'https://ustr.gov/sites/default/files/files/agreements/FTA/USMCA/Text/34_Final_Provisions.pdf'
+	},
+	'ustr-2026-usmca-joint-review': {
+		title: 'Ambassador Greer Issues Statement on the USMCA Joint Review',
+		container: 'Office of the United States Trade Representative',
+		year: 2026,
+		url: 'https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review'
+	},
+	'iisd-2026-usmca-annual-reviews': {
+		// Title from the article's URL; the page refused automated fetches (2026-12-19).
+		title: 'United States declines to renew USMCA at first joint review, triggering annual reviews',
+		container: 'International Institute for Sustainable Development, Investment Treaty News',
+		year: 2026,
+		url: 'https://www.iisd.org/itn/2026/09/09/united-states-declines-to-renew-usmca-at-first-joint-review-triggering-annual-reviews/'
+	},
+	'wipo-berne-convention': {
+		title: 'Berne Convention for the Protection of Literary and Artistic Works',
+		container: 'World Intellectual Property Organization',
+		year: 1979,
+		url: 'https://www.wipo.int/wipolex/en/text/283698'
+	},
+	'giorcelli-moser-2020-opera': {
+		authors: ['Giorcelli, M.', 'Moser, P.'],
+		title: 'Copyrights and Creativity: Evidence from Italian Opera in the Napoleonic Age',
+		container: 'Journal of Political Economy',
+		year: 2020,
+		volume: '128',
+		pages: '4163–4210',
+		url: 'https://ideas.repec.org/a/ucp/jpolec/doi10.1086-710534.html'
+	},
+	'telang-waldfogel-2014-bollywood': {
+		authors: ['Telang, R.', 'Waldfogel, J.'],
+		title: 'Piracy and New Product Creation: A Bollywood Story',
+		container: 'Carnegie Mellon University',
+		year: 2014,
+		url: 'https://www.cmu.edu/entertainment-analytics/documents/impact-of-piracy-on-sales-and-creativity/piracy-and-new-product-creation.pdf'
+	},
+	'born2invest-2026-star-citizen': {
+		authors: ['Sigerson, J. F.'],
+		title: 'Star Citizen Surpasses $1 Billion in Crowdfunding Amid Ongoing 14-Year Development',
+		container: 'Born2Invest',
+		year: 2026,
+		url: 'https://born2invest.com/articles/star-citizen-1b-crowdfunding/'
 	}
 } satisfies Record<string, Source>;
 

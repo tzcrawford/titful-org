@@ -21,7 +21,7 @@ const notWrittenYet = ['pillars/trust-busting', 'pillars/universal-basic-income'
 
 // Written pillars whose home-page accordion shows a summary (pillars/summaries/) instead of the article.
 // Add a pillar here in the story that writes its article and summary.
-const summarizedOnHomePage = ['pillars/full-reserve-banking'];
+const summarizedOnHomePage = ['pillars/ip-abolition', 'pillars/full-reserve-banking'];
 
 for (const article of articles) {
 	const route = `/${article.path}`;

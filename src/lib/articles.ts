@@ -26,7 +26,8 @@ export const articles: Article[] = [
 	{
 		path: 'pillars/ip-abolition',
 		title: 'Intellectual property abolition',
-		description: 'Why intellectual property is a relatively new invention, and not required for fruitful markets.'
+		description:
+			'Why patents and copyright should end, how public funding could carry medicine, and the legal paths out of TRIPS.'
 	},
 	{
 		path: 'pillars/trust-busting',
