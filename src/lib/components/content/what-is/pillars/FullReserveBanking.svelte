@@ -33,7 +33,10 @@
         and in 1936 he summarized its main advantages as better control of credit cycles, an end to bank runs, and large cuts in both public and private debt.<Cite source="imf-2012-chicago-plan-revisited" />
     </p>
     <p>
-        In his history of the plan, which the IMF paper draws on, Ronnie Phillips concludes that it "lost as a matter of pure political expediency" and "did not lose because the principles of the plan were rejected".
+        Ronnie Phillips wrote the history of the plan that later work draws on, including the 2012 IMF working paper "The Chicago Plan Revisited".<Cite
+            source={['phillips-1992-chicago-plan', 'imf-2012-chicago-plan-revisited']}
+        />
+        He concludes that the plan "lost as a matter of pure political expediency" and "did not lose because the principles of the plan were rejected".<Cite source="phillips-1992-chicago-plan" />
         Deposit insurance had already restored confidence in banks, Senator Carter Glass and the banks opposed the plan, and the administration's own drafter compromised.<Cite
             source={['phillips-1992-chicago-plan', 'imf-2012-chicago-plan-revisited']}
         />
@@ -211,7 +214,7 @@
         It can phase in by requiring full reserves on new deposits while existing loans run off, or by raising the requirement in stages, and letting the market fill the gap.
         Either way, the shortfall between the reserves banks hold today and 100% is never funded all at once.
         It closes step by step, as the requirement rises or as old loans are repaid.
-        Compare a one-shot switch: an IMF working paper modeling the Chicago Plan (see "Where the idea comes from") has banks
+        Compare a one-shot switch: the IMF working paper that models the Chicago Plan (see "Where the idea comes from") has banks
         borrow reserves equal to 184% of GDP from the treasury
         in a single period.<Cite source="imf-2012-chicago-plan-revisited" />
         Gradual designs exist too.
