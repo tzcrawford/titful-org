@@ -7,12 +7,14 @@
     <p>
         Full reserve banking means a bank keeps every dollar you deposit on hand.
         Today
-        <a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">most money is created by commercial banks making loans</a>,
-        and I call that credit expansion.
+        <a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">most money is created by commercial banks making loans</a>:
+        <a href="https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23">credit expansion, in Ludwig von Mises's sense</a>.
     </p>
     <p>
         Credit expansion and central bank rescues
-        <a href="https://www.brookings.edu/wp-content/uploads/2022/03/SP22_BPEA_Bartscher-et-al_conf-draft.pdf">shift wealth toward people who already hold financial assets</a>.
+        <a href="https://www.bankofengland.co.uk/-/media/boe/files/quarterly-bulletin/2012/the-distributional-effects-of-asset-purchases.pdf">shift wealth toward people who already hold financial assets</a>,
+        because
+        <a href="https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=25">whoever receives new money first gains before prices adjust</a>.
         <a href="https://www.federalreserve.gov/releases/z1/dataviz/dfa/">Most of those assets belong to older and White households</a>,
         so <a href="https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40">people who enter the market late</a>,
         often young people and minorities, pay

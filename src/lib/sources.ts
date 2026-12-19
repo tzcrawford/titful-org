@@ -28,13 +28,6 @@ const sourceData = {
 		year: 2025,
 		url: 'https://www.federalreserve.gov/monetarypolicy/reservereq.htm'
 	},
-	'bartscher-2022-bpea-draft': {
-		authors: ['Bartscher, A. K.', 'Kuhn, M.', 'Schularick, M.', 'Wachtel, P.'],
-		title: 'Monetary Policy and Racial Inequality',
-		container: 'BPEA Conference Drafts, Brookings Institution',
-		year: 2022,
-		url: 'https://www.brookings.edu/wp-content/uploads/2022/03/SP22_BPEA_Bartscher-et-al_conf-draft.pdf'
-	},
 	'fed-distributional-financial-accounts': {
 		title: 'Distributional Financial Accounts',
 		container: 'Board of Governors of the Federal Reserve System',
@@ -52,13 +45,6 @@ const sourceData = {
 		container: 'Joint Center for Housing Studies of Harvard University',
 		year: 2025,
 		url: 'https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_The_State_of_the_Nations_Housing_2025.pdf'
-	},
-	'bartscher-2022-nyfed-sr959': {
-		authors: ['Bartscher, A. K.', 'Kuhn, M.', 'Schularick, M.', 'Wachtel, P.'],
-		title: 'Monetary Policy and Racial Inequality',
-		container: 'Federal Reserve Bank of New York Staff Reports, No. 959',
-		year: 2022,
-		url: 'https://www.newyorkfed.org/research/staff_reports/sr959'
 	},
 	'crs-2020-emergency-lending': {
 		authors: ['Labonte, M.'],
@@ -248,6 +234,138 @@ const sourceData = {
 		container: 'Federal Reserve Bank of Minneapolis',
 		year: 2016,
 		url: 'https://www.minneapolisfed.org/-/media/files/publications/studies/endingtbtf/september-26-symposium-presentations/hanson_banking-regulation.pdf'
+	},
+	'mises-1949-human-action': {
+		authors: ['Mises, L. von'],
+		title: 'Human Action: A Treatise on Economics, ch. XX',
+		container: 'Yale University Press; Liberty Fund (Econlib)',
+		year: 1949,
+		url: 'https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23'
+	},
+	'mises-1912-theory-of-money-and-credit': {
+		authors: ['Mises, L. von'],
+		title: 'The Theory of Money and Credit; Batson, H. E., trans.',
+		container: 'Ludwig von Mises Institute',
+		year: 1912,
+		url: 'https://cdn.mises.org/The%20Theory%20of%20Money%20and%20Credit_3.pdf'
+	},
+	'cantillon-1755-essai': {
+		authors: ['Cantillon, R.'],
+		title: 'Essai sur la Nature du Commerce en Général, Part II, ch. VI; Higgs, H., trans.',
+		container: 'Liberty Fund (Econlib)',
+		year: 1755,
+		url: 'https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html?chapter_num=25'
+	},
+	'coibion-2017-innocent-bystanders': {
+		// The research files give surnames only.
+		authors: ['Coibion', 'Gorodnichenko', 'Kueng', 'Silvia'],
+		title: 'Innocent Bystanders? Monetary Policy and Inequality',
+		container: 'Journal of Monetary Economics',
+		year: 2017,
+		url: 'https://www.kellogg.northwestern.edu/faculty/research/detail/2017/innocent-bystanders-monetary-policy-and-inequality/'
+	},
+	'friedman-1968-role-of-monetary-policy': {
+		authors: ['Friedman, M.'],
+		title: 'The Role of Monetary Policy',
+		container: 'American Economic Review',
+		year: 1968,
+		volume: '58',
+		pages: '1–17',
+		url: 'https://www.aeaweb.org/aer/top20/58.1.1-17.pdf'
+	},
+	'anderson-2014-japan-aging': {
+		// The research files give surnames only.
+		authors: ['Anderson', 'Botman', 'Hunt'],
+		title: "Is Japan's Population Aging Deflationary?",
+		container: 'International Monetary Fund Working Paper 14/139',
+		year: 2014,
+		url: 'https://www.imf.org/en/publications/wp/issues/2016/12/31/is-japans-population-aging-deflationary-41812'
+	},
+	'juselius-takats-2018-demography-inflation': {
+		// The research files give surnames only.
+		authors: ['Juselius', 'Takáts'],
+		title: 'The enduring link between demography and inflation',
+		container: 'Bank for International Settlements Working Paper 722',
+		year: 2018,
+		url: 'https://www.bis.org/publ/work722.htm'
+	},
+	'katagiri-2020-aging-deflation': {
+		// The research files give surnames only.
+		authors: ['Katagiri', 'Konishi', 'Ueda'],
+		title: 'Aging and Deflation from a Fiscal Perspective',
+		container: 'Journal of Monetary Economics',
+		year: 2020,
+		volume: '111',
+		pages: '1–15',
+		url: 'https://econpapers.repec.org/RePEc:eee:moneco:v:111:y:2020:i:c:p:1-15'
+	},
+	'bullard-singh-2017-ngdp-targeting': {
+		// The research files give surnames only.
+		authors: ['Bullard', 'Singh'],
+		title: 'Nominal GDP Targeting with Heterogeneous Labor Supply',
+		container: 'Federal Reserve Bank of St. Louis Working Paper 2017-016',
+		year: 2017,
+		url: 'https://files.stlouisfed.org/files/htdocs/wp/2017/2017-016.pdf'
+	},
+	'fisher-1933-debt-deflation': {
+		authors: ['Fisher, I.'],
+		title: 'The Debt-Deflation Theory of Great Depressions',
+		container: 'Econometrica',
+		year: 1933,
+		volume: '1',
+		url: 'https://fraser.stlouisfed.org/files/docs/meltzer/fisdeb33.pdf'
+	},
+	'atkeson-kehoe-2004-deflation-depression': {
+		// The research files give surnames only.
+		authors: ['Atkeson', 'Kehoe'],
+		title: 'Deflation and Depression: Is There an Empirical Link?',
+		container: 'American Economic Review',
+		year: 2004,
+		volume: '94',
+		pages: '99–103',
+		url: 'https://www.nber.org/papers/w10268'
+	},
+	'borio-2015-costs-of-deflations': {
+		// The research files give surnames only.
+		authors: ['Borio', 'Erdem', 'Filardo', 'Hofmann'],
+		title: 'The costs of deflations: a historical perspective',
+		container: 'BIS Quarterly Review',
+		year: 2015,
+		url: 'https://www.bis.org/publ/qtrpdf/r_qt1503e.htm'
+	},
+	'bordo-filardo-2004-deflation': {
+		// The research files give surnames only.
+		authors: ['Bordo', 'Filardo'],
+		title: 'Deflation and Monetary Policy in a Historical Perspective',
+		container: 'National Bureau of Economic Research Working Paper 10833',
+		year: 2004,
+		url: 'https://www.nber.org/papers/w10833.pdf'
+	},
+	'voto-2018-vollgeld': {
+		authors: ['Milic, T.', 'Reiss, T.', 'Kübler, D.', 'Tresch, A.', 'Scaperrotta, L.', 'Lauener, L.'],
+		title: 'VOTO-Studie zur eidgenössischen Volksabstimmung vom 10. Juni 2018',
+		container: 'VOTO',
+		year: 2018,
+		url: 'https://swissvotes.ch/vote/618.00/nachbefragung-de.pdf'
+	},
+	'swiss-federal-council-2016-vollgeld': {
+		title: 'Federal Council adopts dispatch on Vollgeld initiative',
+		container: 'Swiss Federal Council',
+		year: 2016,
+		url: 'https://admin.ch/gov/en/start/documentation/media-releases.msg-id-64444.html'
+	},
+	'swissinfo-2018-vollgeld-poll': {
+		// Title checked against the page's headline (2026-12-19).
+		title: 'Die Vollgeld-Initiative hat kaum eine Chance',
+		container: 'swissinfo.ch',
+		year: 2018,
+		url: 'https://www.swissinfo.ch/ger/politik/abstimmung-vom-10-juni-2018_die-vollgeld-initiative-hat-kaum-eine-chance/44093708'
+	},
+	'moneycab-2018-vollgeld-poll': {
+		title: 'Mehrheit für Geldspielgesetz – Vollgeld-Initiative ist chancenlos',
+		container: 'Moneycab',
+		year: 2018,
+		url: 'https://www.moneycab.com/schweiz/mehrheit-fuer-geldspielgesetz-vollgeld-initiative-ist-chancenlos/amp/'
 	}
 } satisfies Record<string, Source>;
 
