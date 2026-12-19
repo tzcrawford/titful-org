@@ -19,11 +19,12 @@
 </script>
 
 {#if entries.length > 0}
-    <h4 id="references">References</h4>
+    <!-- scroll-mt-24 keeps a linked entry clear of the sticky header, as on the home page's sections. -->
+    <h4 id="references" class="scroll-mt-24">References</h4>
     <!-- Long URLs wrap instead of pushing narrow screens sideways. The number is text, not a list marker. -->
     <ol class="[overflow-wrap:anywhere]">
         {#each entries as { n, source } (n)}
-            <li id="ref-{n}">
+            <li id="ref-{n}" class="scroll-mt-24">
                 {n}.
                 {#if source.authors?.length}{sentence(source.authors.join('; '))}{/if}
                 {sentence(source.title)}

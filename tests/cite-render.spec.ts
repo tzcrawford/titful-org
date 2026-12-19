@@ -81,8 +81,8 @@ test('References: entry n is the source cited as n, in ACS form', () => {
 	list.cite(['cochrane-2014-run-free', 'favara-imbs-2015-credit-supply']);
 	const body = html(render(References, { context: new Map([[citationsKey, list]]) }).body);
 
-	expect(body).toContain('<h4 id="references">References</h4>');
-	const entries = [...body.matchAll(/<li id="ref-(\d+)">([^]*?)<\/li>/g)];
+	expect(body).toContain('<h4 id="references" class="scroll-mt-24">References</h4>');
+	const entries = [...body.matchAll(/<li id="ref-(\d+)" class="scroll-mt-24">([^]*?)<\/li>/g)];
 	expect(entries.map(([, n]) => Number(n))).toEqual([1, 2, 3]);
 	entries.forEach(([, n, entry]) => {
 		const { url } = sources[list.ids[Number(n) - 1]];

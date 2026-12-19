@@ -62,6 +62,26 @@ test('the full reserve article cites the Bank of England first', async ({ page }
 	await expect(page.locator('li[id="ref-1"] a')).toHaveAttribute('href', sources['boe-2014-money-creation'].url);
 });
 
+test('a followed citation lands below the sticky header, not behind it', async ({ page }) => {
+	await page.goto('/pillars/full-reserve-banking');
+	// The first entry: far enough from the page's end that the browser scrolls it to the top.
+	const first = page.locator('sup a[href="#ref-1"]').first();
+	const target = (await first.getAttribute('href'))!;
+	await first.click();
+	await expect(page).toHaveURL(new RegExp(`${target}$`));
+	// The site scrolls smoothly: wait until the scroll has settled before measuring.
+	await expect
+		.poll(async () => {
+			const before = await page.evaluate(() => scrollY);
+			await page.waitForTimeout(150);
+			return (await page.evaluate(() => scrollY)) === before && before > 0;
+		})
+		.toBe(true);
+	const header = (await page.locator('header').first().boundingBox())!;
+	const entry = (await page.locator(target).boundingBox())!;
+	expect(entry.y, `${target} starts under the header`).toBeGreaterThanOrEqual(header.y + header.height);
+});
+
 test('the home page cites inline: no superscripts and no References', async ({ page }) => {
 	await page.goto('/');
 	await expect(page.locator('sup a[href^="#ref-"]')).toHaveCount(0);
