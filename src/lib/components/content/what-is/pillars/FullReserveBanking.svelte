@@ -360,24 +360,20 @@
     <h4>The strongest objection</h4>
     <p>
         No modern economy has run full reserve at scale.<Cite source="bacchetta-2018-sovereign-money" />
-        When Switzerland voted on its
-        sovereign money initiative
-        in 2018,<Cite source="wikipedia-swiss-sovereign-money-initiative" /> voters
-        rejected it
+        Switzerland put a version of it to a vote in 2018, and voters turned down its
+        sovereign money initiative<Cite source="wikipedia-swiss-sovereign-money-initiative" />
         75.7% to 24.3%.<Cite source={['reuters-2018-swiss-vote', 'bloomberg-2018-swiss-vote']} />
-        Parliament had rejected it 169 to 9 in the National Council and 42 to 0 in the Council of States,<Cite source="voto-2018-vollgeld" />
+        Both chambers of parliament had voted against it, 169 to 9 and 42 to 0,<Cite source="voto-2018-vollgeld" />
         the Federal Council recommended a no vote,<Cite source="swiss-federal-council-2016-vollgeld" />
         and the Swiss National Bank called it
         "an unnecessary and dangerous experiment".<Cite source="snb-2018-jordan-vollgeld" />
     </p>
     <p>
-        Voters saw it mainly as an untested experiment.
+        The lack of a track record was the leading reason for voting no.
         In VOTO's post-vote survey, 36% of no voters gave risk and uncertainty as their first reason, and three-quarters of all voters agreed that no country had ever tried such a system.
         58% found the proposal hard to understand, 21% of no voters followed a recommendation, mostly the Federal Council's, and only 1% gave harder access to credit as their main reason.<Cite source="voto-2018-vollgeld" />
-        The campaign hardened the no vote:
-        the gfs.bern polls found 35% in favor in early May 2018<Cite source="swissinfo-2018-vollgeld-poll" />
-        and 34% later that month,<Cite source="moneycab-2018-vollgeld-poll" />
-        before the 24.3% result.
+        Support was already low a month before the vote: the gfs.bern polls put it at 35% in early May<Cite source="swissinfo-2018-vollgeld-poll" />
+        and 34% later that month.<Cite source="moneycab-2018-vollgeld-poll" />
     </p>
     <p>
         Would it have helped or hurt the Swiss?
@@ -389,25 +385,20 @@
         On deposit runs, he grants that avoiding them is "in theory, a major advantage", but argues that runs "may not be avoided", because they come from liabilities other than deposits, such as wholesale funding, as at Northern Rock in 2007 and in Iceland in 2008.<Cite source="bacchetta-2018-sovereign-money" />
     </p>
     <p>
-        Several of his reasons are Swiss.
-        Switzerland is a small open economy whose interest rates follow foreign rates, and its banks can easily shift positions with non-residents.
-        Swiss banks already offered euro accounts that would keep paying interest, so deposits could leak there.
-        And when he wrote, banks' reserves at the Swiss National Bank already exceeded 90% of the deposits in M1.<Cite source="bacchetta-2018-sovereign-money" />
+        Several of his reasons are specific to Switzerland: a small open economy whose interest rates follow foreign rates, banks that can easily shift positions with non-residents, euro accounts that would keep paying interest and could draw deposits away, and, when he wrote, bank reserves at the Swiss National Bank already above 90% of the deposits in M1.<Cite source="bacchetta-2018-sovereign-money" />
         The US is a large, relatively closed economy that issues the main reserve currency, so the case here is that his estimate doesn't carry over to it directly.
-        A second objection applies anywhere: activity may move to shadow banks, in a
+        One risk applies anywhere: activity may move to shadow banks, in a
         game of whack-a-mole
         with regulators.<Cite source="hanson-2016-banking-regulation" />
     </p>
     <p>
-        The answer starts with what the objection is.
-        It isn't that full reserve has been tried and failed; it is that no country has tried it, plus Bacchetta's cost and run critique.
-        Shadow banking, and runs on liabilities other than deposits, are the gap a deposit-only design leaves open, and run-free banking closes it by
+        None of this shows that full reserve fails.
+        It shows that full reserve is untried and has real costs.
+        Bacchetta's own concession points to the answer on runs: his doubt is about runs on liabilities other than deposits, which is also the shadow-banking gap, and run-free banking reaches both by
         taxing run-prone debt wherever it's issued.<Cite source="cochrane-2014-run-free" />
-        And even Bacchetta grants that avoiding deposit runs is "in theory, a major advantage".<Cite source="bacchetta-2018-sovereign-money" />
-        Every precedent so far failed politically, not on its technical merits.
+        Nor did either precedent fail on its merits.
         The Chicago Plan lost to political expediency, as "Where the idea comes from" describes,<Cite source="phillips-1992-chicago-plan" />
-        and Swiss voters rejected an untested experiment, not a failed one.<Cite source="voto-2018-vollgeld" />
-        That no country has run full reserve yet is a reason to phase it in carefully, starting from a tool the Fed already has.
-        It isn't a reason never to start.
+        and Swiss voters turned down a system they saw as untried.<Cite source="voto-2018-vollgeld" />
+        Missing precedent is a reason to phase full reserve in carefully, starting from a tool the Fed already has, not a reason never to start.
     </p>
 </section>
