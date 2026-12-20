@@ -318,12 +318,25 @@
     <h4>The strongest objection</h4>
     <p>
         The strongest objection is about copyright, not patents.
-        When Napoleon's conquests brought copyright to parts of Italy, both the number and the quality of new operas rose, in a study of 2,598 operas from 1770 to 1900.<Cite
+        Its evidence comes from Italian opera and Indian film.
+    </p>
+    <p>
+        Italy was then a set of separate states, and Napoleon's conquests divided their copyright histories.
+        States that came under French control before the Civil Code of 1804 adopted copyright, including Lombardy and Venetia, while states that came under it later didn't.<Cite source="nyu-stern-moser-copyright-creativity" />
+        Copyright let composers earn from repeat performances, which rewarded writing operas that would be staged again.<Cite source="nyu-stern-moser-copyright-creativity" />
+        In a study of 2,598 operas from 1770 to 1900, both the number and the quality of new operas rose where copyright arrived.<Cite
             source="giorcelli-moser-2020-opera"
         />
-        In India, piracy cut film revenue by a third to a half from 1985 to 2000 and reduced the number of new films.
-        Output recovered after enforcement and new revenue sources arrived.<Cite source="telang-waldfogel-2014-bollywood" />
-        Copyright can raise creative output, and taking it away can lower it.
+    </p>
+    <p>
+        India's film industry flourished from the 1940s to the 1980s, and before the 1980s almost all its revenue came from theaters.<Cite source="telang-waldfogel-2014-bollywood" />
+        Then video cassette recorders, and later cable television, made copying easy: video parlors showed pirated tapes of new releases, and cable operators broadcast films without the rights.<Cite source="telang-waldfogel-2014-bollywood" />
+        The law was on the producers' side, as a 1989 court ruling on cable confirmed, but enforcement was incomplete, and in 1997 the Tamil and Hindi film industries shut down in protest.<Cite source="telang-waldfogel-2014-bollywood" />
+        From 1985 to 2000, film revenue fell by a third to a half, and fewer new films were made.<Cite source="telang-waldfogel-2014-bollywood" />
+        Output recovered after enforcement and new revenue sources, such as multiplex theaters and exports, arrived.<Cite source="telang-waldfogel-2014-bollywood" />
+    </p>
+    <p>
+        Copyright can raise creative output, and losing its protection can lower it.
     </p>
     <p>
         The answer has two parts.
@@ -335,8 +348,15 @@
         so output can come back by more than one route.
     </p>
     <p>
+        Big budgets also aren't the only route to great films.
+        The studio A24's "Moonlight," made for about $1.5–4 million, won the Academy Award for Best Picture,<Cite source="wikipedia-moonlight" />
+        and its "Everything Everywhere All at Once," made for about $14–25 million, won the same award and grossed about $143 million.<Cite source="wikipedia-everything-everywhere" />
+        "Anora," an independent film made for about $6 million, won it too.<Cite source="wikipedia-anora" />
+        All three were released under copyright, so they show what modest budgets can achieve, not how such films would earn without it.
+    </p>
+    <p>
         The case for abolition accepts the cost that remains: big-budget films become harder to fund.
         Funding before a work exists can replace some of what copyright pays afterward, but not all of it, and the most expensive works are the hardest to fund that way.
-        The case is that this cost is worth paying to end the ownership of ideas.
+        The case is that this cost is worth paying to end the ownership of ideas, and that film doesn't depend on the biggest budgets to be good.
     </p>
 </section>

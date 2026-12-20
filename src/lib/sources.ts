@@ -705,6 +705,26 @@ const sourceData = {
 		pages: '4163–4210',
 		url: 'https://ideas.repec.org/a/ucp/jpolec/doi10.1086-710534.html'
 	},
+	'nyu-stern-moser-copyright-creativity': {
+		title: 'Copyright Law as the Muse of Creativity',
+		container: 'NYU Stern School of Business',
+		url: 'https://www.stern.nyu.edu/experience-stern/faculty-research/moser-copyright-law-creativity'
+	},
+	'wikipedia-moonlight': {
+		title: 'Moonlight (2016 film)',
+		container: 'Wikipedia',
+		url: 'https://en.wikipedia.org/wiki/Moonlight_(2016_film)'
+	},
+	'wikipedia-everything-everywhere': {
+		title: 'Everything Everywhere All at Once',
+		container: 'Wikipedia',
+		url: 'https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once'
+	},
+	'wikipedia-anora': {
+		title: 'Anora',
+		container: 'Wikipedia',
+		url: 'https://en.wikipedia.org/wiki/Anora'
+	},
 	'telang-waldfogel-2014-bollywood': {
 		authors: ['Telang, R.', 'Waldfogel, J.'],
 		title: 'Piracy and New Product Creation: A Bollywood Story',
