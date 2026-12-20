@@ -635,41 +635,17 @@ const sourceData = {
 		year: 1994,
 		url: 'https://www.wto.org/english/docs_e/legal_e/04-wto_e.htm'
 	},
+	'wto-dsu': {
+		title: 'Understanding on Rules and Procedures Governing the Settlement of Disputes, Article 22',
+		container: 'World Trade Organization',
+		year: 1994,
+		url: 'https://www.wto.org/english/docs_e/legal_e/28-dsu_e.htm'
+	},
 	'fred-ip-receipts': {
 		title: 'Exports of Services: Charges for the Use of Intellectual Property n.i.e.',
 		container: 'FRED, Federal Reserve Bank of St. Louis, from the U.S. Bureau of Economic Analysis',
 		year: 2026,
 		url: 'https://fred.stlouisfed.org/data/IEAXSIPA'
-	},
-	'wto-ds285-gambling': {
-		title: 'DS285: United States — Measures Affecting the Cross-Border Supply of Gambling and Betting Services',
-		container: 'World Trade Organization',
-		year: 2020,
-		url: 'https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds285_e.htm'
-	},
-	'ip-watch-2014-antigua': {
-		authors: ['New, W.'],
-		title: 'Bark But No Bite? Antigua Talks Tough On WTO Gambling Case, But No TRIPS Remedy',
-		container: 'Intellectual Property Watch',
-		year: 2014,
-		url: 'https://www.ip-watch.org/2014/06/18/bark-but-no-bite-antigua-talks-tough-on-wto-gambling-case-but-no-trips-remedy/'
-	},
-	'wto-ds160-copyright-act': {
-		title: 'DS160: United States — Section 110(5) of US Copyright Act',
-		container: 'World Trade Organization',
-		year: 2010,
-		url: 'https://www.wto.org/english/tratop_e/dispu_e/cases_e/ds160_e.htm'
-	},
-	'ec-ds160-copyright-act': {
-		title: 'WT/DS160 – United States – Section 110(5) of US Copyright Act',
-		container: 'European Commission, Directorate-General for Trade',
-		url: 'https://policy.trade.ec.europa.eu/enforcement-and-protection/dispute-settlement/wto-dispute-settlement/wto-disputes-cases-involving-eu/wtds160-united-states-section-1105-us-copyright-act_en'
-	},
-	'crs-2011-upland-cotton': {
-		title: "Brazil's WTO Case Against the U.S. Cotton Program",
-		container: 'Congressional Research Service, Report RL32571',
-		year: 2011,
-		url: 'https://www.everycrsreport.com/reports/RL32571.html'
 	},
 	'crs-2025-wto-membership': {
 		title: 'Congressional Review of U.S. Membership in the WTO',

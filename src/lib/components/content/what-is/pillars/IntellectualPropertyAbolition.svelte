@@ -224,18 +224,10 @@
                     <td class="py-2 pr-4">Abolish patents and copyright while staying in the WTO, and accept retaliation.</td>
                     <td class="py-2">
                         Retaliation could target US receipts for the use of IP, about $195 billion in 2025.<Cite source="fred-ip-receipts" />
-                        Past precedents ran about $1–830 million a year.<Cite
-                            source={['wto-ds160-copyright-act', 'wto-ds285-gambling', 'crs-2011-upland-cotton']}
-                        />
-                        Arbitrators valued the harm from a US copyright exemption at €1.22 million a year,<Cite source="wto-ds160-copyright-act" />
-                        and the EU still expects the US to comply.<Cite source="ec-ds160-copyright-act" />
-                        Antigua was authorized in 2013 to suspend up to $21 million a year of its IP obligations toward the US,<Cite source="wto-ds285-gambling" />
-                        and as of 2014 it hadn't used the authorization.<Cite source="ip-watch-2014-antigua" />
-                        Brazil won authority for up to $829.3 million in the cotton dispute, which settled with a $147.3 million-a-year fund for Brazilian cotton growers.<Cite
-                            source="crs-2011-upland-cotton"
-                        />
+                        That is the income at stake, not an estimate of the cost.
+                        Under WTO rules, authorized retaliation must be equivalent to the harm a breach causes the complaining member.<Cite source="wto-dsu" />
+                        Abolishing patents and copyright would harm other members far more than the narrow measures in past disputes did, so their claims would likely be far larger; that is an inference, and no source sizes it.
                         Enforcement is weak: the WTO's Appellate Body has been unable to hear appeals since December 2019.<Cite source="crs-2025-wto-membership" />
-                        The precedents involved targeted measures, so full abolition would likely invite far larger claims; that is an inference, and no source sizes it.
                     </td>
                 </tr>
                 <tr class="border-b border-border align-top">
