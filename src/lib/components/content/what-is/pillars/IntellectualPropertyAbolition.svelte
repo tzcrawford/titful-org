@@ -284,13 +284,23 @@
     </p>
     <h5>The funding criteria</h5>
     <p>
-        Published criteria have to say what public money for research and trials is weighed against: disease burden, scientific promise, testing existing drugs or developing new ones, and who sets the weights.
-        Criteria weighted toward burden answer the evidence that NIH funding tracks burden weakly,<Cite source={['gillum-2011-nih-burden', 'ballreich-2021-nih-allocation']} />
-        but they can underfund research where the science is ready and the burden is small.
-        Leaving more to scientists' judgment keeps flexibility, but without published criteria allocation tends to follow past funding and advocacy.<Cite
+        Public money for research and trials needs published criteria, and there are two broad ways to write them.
+    </p>
+    <p>
+        The first gives disease burden, meaning how much death and illness a condition causes, a set and heavy weight.
+        It answers the evidence that NIH funding tracks burden weakly.<Cite source={['gillum-2011-nih-burden', 'ballreich-2021-nih-allocation']} />
+        Its risk is that a condition with a small burden gets little, even when the science there is ready for a breakthrough.
+    </p>
+    <p>
+        The second publishes broad goals and leaves the choice of projects to scientists' judgment.
+        It can follow promising science wherever it leads.
+        Its risk is repeating today's pattern, in which money follows past funding and advocacy.<Cite
             source={['ballreich-2021-nih-allocation', 'best-2012-disease-politics']}
         />
-        Whatever the criteria, publishing them and the decisions made under them is what makes either choice checkable.
+    </p>
+    <p>
+        Either way, the criteria also have to say who sets the weights and how to split money between testing existing drugs and developing new ones.
+        Publishing the criteria and the decisions made under them lets anyone check whether they were followed.
     </p>
     <h5>A short copyright term as a fallback</h5>
     <p>
