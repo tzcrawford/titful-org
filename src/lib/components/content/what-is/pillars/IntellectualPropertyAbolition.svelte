@@ -304,10 +304,8 @@
     </p>
     <h5>A short copyright term as a fallback</h5>
     <p>
-        For copyright, how long protection lasts matters more than whether it exists.
-        In Italian opera, copyright raised output and quality, but extending it beyond the composer's life added nothing.<Cite source="giorcelli-moser-2020-opera" />
         One design option is to keep copyright for a short term instead of abolishing it.
-        It would keep the incentive where copyright has been shown to raise output, and it would soften the change for the most expensive works, such as big-budget films.
+        It would keep the incentive that copyright has been shown to provide, as the opera evidence below describes, and it would soften the change for the most expensive works, such as big-budget films.
         But it still lets someone own a work and collect rent on it, if for less time, and it still breaches the treaties: Berne requires at least life plus 50 years,<Cite
             source="wipo-berne-convention"
         />
@@ -330,7 +328,6 @@
     <p>
         The answer has two parts.
         First, length: the same opera study found that extending copyright beyond the composer's life added nothing.<Cite source="giorcelli-moser-2020-opera" />
-        The benefit came from having protection, not from terms that outlast the author.
         Second, funding up front can pay for large works.
         Star Citizen, a video game, passed $1 billion in crowdfunding in May 2026.<Cite source="born2invest-2026-star-citizen" />
         That total is self-reported, and the game is still copyrighted, so it shows that pre-funding can pay for big projects, not that they can be made without copyright.
