@@ -14,7 +14,7 @@
         Trade secrets are protected only by contracts and nondisclosure agreements, so a firm can still bind its employees and partners, but not the rest of the world.
     </p>
     <p>
-        The objection is to owning an idea and collecting rent on it forever.
+        The objection is to owning an idea and collecting rent on it in perpetuity.
         Getting there is slow.
         It reaches into medicine, into trade treaties, and into industries built around today's rules, and each needs its own path, set out below.
     </p>
@@ -36,11 +36,9 @@
         Before 1891, foreign authors were commonly pirated in the United States, and the International Copyright Act of 1891, known as the Chace Act, protected them only under certain conditions.<Cite
             source="copyright-office-2016-chace-act"
         />
-        The Constitution lets Congress grant patents and copyright but doesn't require it.
-        The Constitution Annotated calls the clause
-        "both a grant of power and a limitation"<Cite source="conan-ip-clause" />;
-        within those limits, Congress may choose the policy that it judges best promotes progress,<Cite source="conan-ip-clause" />
-        and commentators read the grant as left to Congress's discretion.<Cite source="ipwatchdog-2018-constitution" />
+        The Constitution lets Congress grant patents and copyright but doesn't require it.<Cite
+            source={['conan-ip-clause', 'ipwatchdog-2018-constitution']}
+        />
     </p>
     <p>
         This history doesn't show that weaker IP would make the US grow faster: countries without patents innovated in different industries, not more.

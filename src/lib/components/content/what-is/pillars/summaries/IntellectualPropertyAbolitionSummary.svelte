@@ -6,7 +6,7 @@
 <section id="ip-abolition">
     <p>
         Intellectual property abolition means ending patents and copyright.
-        The objection is to owning an idea and collecting rent on it forever.
+        The objection is to owning an idea and collecting rent on it in perpetuity.
         Trademarks stay, to prevent fraud, as expirable agreements with the government rather than property,
         and trade secrets are protected only by contracts and nondisclosure agreements.
     </p>
