@@ -758,6 +758,15 @@ const sourceData = {
 		year: 2025,
 		url: 'https://www.degruyterbrill.com/document/doi/10.1515/bis-2025-0024/pdf'
 	},
+	'moffitt-2003-negative-income-tax': {
+		authors: ['Moffitt, R. A.'],
+		title: 'The Negative Income Tax and the Evolution of U.S. Welfare Policy',
+		container: 'Journal of Economic Perspectives',
+		year: 2003,
+		volume: '17',
+		pages: '119–140',
+		url: 'https://cpi.stanford.edu/_media/pdf/Reference%20Media/Moffitt_2003_Policy.pdf'
+	},
 	'hoynes-rothstein-2019-ubi': {
 		authors: ['Hoynes, H. W.', 'Rothstein, J.'],
 		title: 'Universal Basic Income in the US and Advanced Countries',

@@ -7,7 +7,7 @@
     <h4>What universal basic income is</h4>
     <p>
         Universal basic income (UBI) is a regular check from the government to every adult, and proposals for it differ.
-        The version argued for here is that every adult gets the same check, and the tax system takes it back on a scale that rises with income.
+        The version argued for here is that every adult gets the same check, and a progressive income tax takes it back as income rises.
         Someone with no income keeps the whole check.
         As income rises, more of it is taxed back, until past a break-even point a person pays in more than the check brings.
         The check reaches everyone; the tax decides who keeps it.
@@ -15,7 +15,19 @@
     <p>
         That design is a negative income tax made universal.
         Other proposals set the check, the tax, or what it replaces differently, and supporters of UBI can reasonably disagree with this one.
-        Milton Friedman famously supported a negative income tax, and a negative income tax is equivalent, in an accounting sense, to a UBI with a flat tax.<Cite
+        A negative income tax guarantees an income to someone who earns nothing and withdraws it as earnings rise.
+        Milton Friedman proposed one in 1962,<Cite source="moffitt-2003-negative-income-tax" />
+        and later suggested a guarantee of $3,600 a year for a family of four, in 1978 dollars, withdrawn at 50%: each dollar earned cut the benefit by 50 cents, until it reached zero at $7,200.<Cite
+            source="moffitt-2003-negative-income-tax"
+        />
+        In its simplest form, a negative income tax keeps that one rate on every dollar of income, even after the benefit is gone.
+        That makes it equivalent, in an accounting sense, to a UBI paid for with a flat tax: the same percentage of every dollar of income, for everyone.<Cite
+            source="hoynes-rothstein-2019-ubi"
+        />
+    </p>
+    <p>
+        The version argued for here uses a progressive income tax instead, with rates that rise with income.
+        A more progressive tax raises the income at which a person stops coming out ahead and puts higher taxes on the highest incomes.<Cite
             source="hoynes-rothstein-2019-ubi"
         />
         The check goes to everyone, not only to people below an income line, and the clawback runs through the tax system.
@@ -305,7 +317,7 @@
     </p>
     <h5>Collecting the clawback</h5>
     <p>
-        The principle is fixed: the check is taxed back on a scale that rises with income.
+        The principle is fixed: the check is taxed back through a progressive income tax as income rises.
         How to collect it is open, and the US has a record with both main options.
         One is withholding during the year.
         The US once let workers receive the EITC in advance through their paychecks; few eligible people used it, noncompliance was high, and it was repealed after 2010.<Cite

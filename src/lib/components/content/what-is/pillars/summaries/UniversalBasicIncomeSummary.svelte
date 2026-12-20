@@ -6,7 +6,7 @@
 <section id="universal-basic-income">
     <p>
         Universal basic income (UBI) is a regular check from the government to every adult, and proposals for it differ in how large the check is, how it is taxed, and what it replaces.
-        The version argued for here is that every adult gets the same check, and the tax system takes it back on a scale that rises with income:
+        The version argued for here is that every adult gets the same check, and a progressive income tax takes it back as income rises:
         <a href="https://www.nber.org/papers/w25538">a negative income tax</a>
         made universal.
         Supporters of UBI can reasonably disagree with this version.
