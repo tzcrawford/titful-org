@@ -43,7 +43,8 @@ export const articles: Article[] = [
 	{
 		path: 'pillars/universal-basic-income',
 		title: 'Universal basic income',
-		description: 'Universal basic income, one of the six parts of TITFUL.'
+		description:
+			'Why every adult should get a check taxed back as income rises, what it costs, and how a balanced budget could pay for it.'
 	},
 	{
 		path: 'pillars/laissez-faire-bargaining',

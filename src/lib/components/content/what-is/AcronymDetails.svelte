@@ -4,7 +4,7 @@
     import IntellectualPropertyAbolitionSummary from '$lib/components/content/what-is/pillars/summaries/IntellectualPropertyAbolitionSummary.svelte';
     import TrustBusting from '$lib/components/content/what-is/pillars/TrustBusting.svelte';
     import FullReserveBankingSummary from '$lib/components/content/what-is/pillars/summaries/FullReserveBankingSummary.svelte';
-    import UniversalBasicIncome from '$lib/components/content/what-is/pillars/UniversalBasicIncome.svelte';
+    import UniversalBasicIncomeSummary from '$lib/components/content/what-is/pillars/summaries/UniversalBasicIncomeSummary.svelte';
     import LaissezFaireBargaining from '$lib/components/content/what-is/pillars/LaissezFaireBargaining.svelte';
 </script>
 
@@ -28,7 +28,7 @@
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-5">
             <Accordion.Trigger class="text-base">Universal basic income</Accordion.Trigger>
-            <Accordion.Content><div class="article-copy pb-2"><UniversalBasicIncome /></div></Accordion.Content>
+            <Accordion.Content><div class="article-copy pb-2"><UniversalBasicIncomeSummary /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-6">
             <Accordion.Trigger class="text-base">Laissez-faire (collective) bargaining</Accordion.Trigger>

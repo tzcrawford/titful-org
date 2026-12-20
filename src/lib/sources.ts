@@ -738,6 +738,195 @@ const sourceData = {
 		container: 'Born2Invest',
 		year: 2026,
 		url: 'https://born2invest.com/articles/star-citizen-1b-crowdfunding/'
+	},
+	'aaf-2025-fy2025-deficit': {
+		title: 'CBO: FY 2025 Budget Deficit Totaled $1.8 Trillion',
+		container: 'American Action Forum',
+		year: 2025,
+		url: 'https://www.americanactionforum.org/insight/cbo-fy-2025-budget-deficit-totaled-1-8-trillion/'
+	},
+	'census-2026-national-population': {
+		title: 'National Population by Characteristics: 2020-2025',
+		container: 'US Census Bureau',
+		year: 2026,
+		url: 'https://www.census.gov/data/tables/time-series/demo/popest/2020s-national-detail.html'
+	},
+	'rossbach-widerquist-2025-falling-cost': {
+		authors: ['Rossbach', 'Widerquist, K.'],
+		title: 'The Falling Cost of Basic Income in the United States, 1967–2024',
+		container: 'Basic Income Studies',
+		year: 2025,
+		url: 'https://www.degruyterbrill.com/document/doi/10.1515/bis-2025-0024/pdf'
+	},
+	'hoynes-rothstein-2019-ubi': {
+		authors: ['Hoynes, H. W.', 'Rothstein, J.'],
+		title: 'Universal Basic Income in the US and Advanced Countries',
+		container: 'National Bureau of Economic Research, Working Paper 25538',
+		year: 2019,
+		url: 'https://www.nber.org/papers/w25538'
+	},
+	'usda-ers-2026-food-assistance-fy2025': {
+		title: 'The Food and Nutrition Assistance Landscape: Fiscal Year 2025 Annual Report',
+		container: 'USDA Economic Research Service, EIB-304',
+		year: 2026,
+		url: 'https://ers.usda.gov/media/29245/eib-304.pdf'
+	},
+	'ssa-2026-ssi-annual-report': {
+		title: 'SSI Annual Report 2026: Executive Summary',
+		container: 'Social Security Administration',
+		year: 2026,
+		url: 'https://www.ssa.gov/OACT/ssir/SSI26/C_exec_sum.html'
+	},
+	'liheap-clearinghouse-2025-ocs-resources': {
+		title: 'OCS Announces Resources to Address Wildfire and Extreme Heat Conditions',
+		container: 'The LIHEAP Clearinghouse',
+		year: 2025,
+		url: 'https://liheapch.ncat.org/node/2864'
+	},
+	'nyosc-2025-tanf': {
+		title: 'Temporary Assistance for Needy Families',
+		container: 'Office of the New York State Comptroller',
+		year: 2025,
+		url: 'https://www.osc.ny.gov/reports/budget/fed-funding-ny/temporary-assistance-needy-families'
+	},
+	'pgpf-2025-refundable-tax-credits': {
+		title: 'What Are Refundable Tax Credits?',
+		container: 'Peter G. Peterson Foundation',
+		year: 2025,
+		url: 'https://www.pgpf.org/article/what-are-refundable-tax-credits/'
+	},
+	'pgpf-2025-housing-support': {
+		title: 'How Much Does the Federal Government Spend on Housing Support?',
+		container: 'Peter G. Peterson Foundation',
+		year: 2025,
+		url: 'https://www.pgpf.org/article/how-does-the-federal-government-support-housing-for-low-income-households/'
+	},
+	'crs-2025-snap-pl-119-21': {
+		title: 'SNAP and Related Nutrition Programs in P.L. 119-21: An Overview',
+		container: 'Congressional Research Service, Report R48552',
+		year: 2025,
+		url: 'https://www.congress.gov/crs_external_products/R/PDF/R48552/R48552.7.pdf'
+	},
+	'georgetown-ccf-2025-cbo-coverage': {
+		title: 'New CBO Health Coverage Estimates of Budget Reconciliation Law',
+		container: 'Georgetown University Center for Children and Families',
+		year: 2025,
+		url: 'https://ccf.georgetown.edu/2025/08/14/new-cbo-health-coverage-estimates-of-budget-reconciliation-law/'
+	},
+	'kff-2026-marketplace-subsidy-changes': {
+		title: 'Frequently Asked Questions about the ACA’s Health Insurance Marketplace',
+		container: 'KFF',
+		year: 2026,
+		url: 'https://www.kff.org/faqs/faqs-health-insurance-marketplace-and-the-aca/what-kind-of-recent-changes-to-the-marketplace-premium-subsidies-have-happened-that-i-should-know-about/'
+	},
+	'cbo-2026-budget-outlook-testimony': {
+		title: 'Testimony on The Budget and Economic Outlook: 2026 to 2036',
+		container: 'Congressional Budget Office',
+		year: 2026,
+		url: 'https://www.cbo.gov/publication/62207'
+	},
+	'vivalt-2024-guaranteed-income-employment': {
+		authors: ['Vivalt, E.', 'Rhodes, E.', 'Bartik, A. W.', 'Broockman, D. E.', 'Krause, P.', 'Miller, S.'],
+		title: 'The Employment Effects of a Guaranteed Income: Experimental Evidence from Two U.S. States',
+		container: 'National Bureau of Economic Research, Working Paper 32719',
+		year: 2024,
+		url: 'https://www.nber.org/papers/w32719'
+	},
+	'bartik-2024-cash-transfers-balance-sheets': {
+		authors: ['Bartik, A. W.', 'Rhodes, E.', 'Broockman, D. E.', 'Krause, P.', 'Miller, S.', 'Vivalt, E.'],
+		title: 'The Impact of Unconditional Cash Transfers on Consumption and Household Balance Sheets: Experimental Evidence from Two US States',
+		container: 'National Bureau of Economic Research, Working Paper 32784',
+		year: 2024,
+		url: 'https://ideas.repec.org/p/nbr/nberwo/32784.html'
+	},
+	'verho-2021-removing-welfare-traps': {
+		authors: ['Verho, J.', 'Hämäläinen, K.', 'Kanninen, O.'],
+		title: 'Removing Welfare Traps: Employment Responses in the Finnish Basic Income Experiment',
+		container: 'VATT Institute for Economic Research, Working Paper 142',
+		year: 2021,
+		url: 'https://www.doria.fi/bitstream/10024/180639/1/vatt-working-papers-142-removing-welfare-traps--employment-responses-in-the-finnish-basic-income-experiment.pdf'
+	},
+	'jones-marinescu-2022-alaska': {
+		authors: ['Jones, D.', 'Marinescu, I.'],
+		title: 'The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund',
+		container: 'American Economic Journal: Economic Policy',
+		year: 2022,
+		volume: '14',
+		pages: '315–340',
+		url: 'https://econpapers.repec.org/RePEc:aea:aejpol:v:14:y:2022:i:2:p:315-40'
+	},
+	'widerquist-nit-experiments': {
+		authors: ['Widerquist, K.'],
+		title: 'The Negative Income Tax Experiments of the 1970s',
+		year: 2005,
+		url: 'https://widerquist.com/wp-content/uploads/2024/03/The-Negative-Income-Tax-experiments-of-the-1970s-103.pdf'
+	},
+	'burtless-1986-work-response': {
+		authors: ['Burtless, G.'],
+		title: 'The Work Response to a Guaranteed Income: A Survey of Experimental Evidence',
+		container: 'Federal Reserve Bank of Boston, Conference Series 30',
+		year: 1986,
+		url: 'https://www.bostonfed.org/economic/conf/conf30/conf30b.pdf'
+	},
+	'kff-2026-employer-family-premiums': {
+		title: 'Workers Now Pay $7,471 on Average Annually for Family Health Coverage, Up 9% or $621 from 2025, Benchmark Employer Health Benefits Survey Finds',
+		container: 'KFF',
+		year: 2026,
+		url: 'https://www.kff.org/other-health/workers-now-pay-7471-on-average-annually-for-family-health-coverage-up-9-or-621-from-2025-benchmark-employer-health-benefits-survey-finds/'
+	},
+	'fierce-2026-employer-premiums': {
+		title: 'KFF: Employer family premiums up 5% to $28K in 2026',
+		container: 'Fierce Healthcare',
+		year: 2026,
+		url: 'https://www.fiercehealthcare.com/payers/kff-employer-family-premiums-5-28k-2026'
+	},
+	'kff-2026-aca-2027-open-enrollment': {
+		title: '9 Things to Watch for the 2027 ACA Open Enrollment Period',
+		container: 'KFF',
+		year: 2026,
+		url: 'https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/'
+	},
+	'finkelstein-hendren-shepard-2019-massachusetts': {
+		authors: ['Finkelstein, A.', 'Hendren, N.', 'Shepard, M.'],
+		title: 'Subsidizing Health Insurance for Low-Income Adults: Evidence from Massachusetts',
+		container: 'American Economic Review',
+		year: 2019,
+		volume: '109',
+		pages: '1530–1567',
+		url: 'https://economics.mit.edu/sites/default/files/2023-07/aer.20171455.pdf'
+	},
+	'finkelstein-hendren-luttmer-2019-value-of-medicaid': {
+		authors: ['Finkelstein, A.', 'Hendren, N.', 'Luttmer, E. F. P.'],
+		title: 'The Value of Medicaid: Interpreting Results from the Oregon Health Insurance Experiment',
+		container: 'Journal of Political Economy',
+		year: 2019,
+		volume: '127',
+		pages: '2836–2874',
+		url: 'https://hendren.scholars.harvard.edu/publications/value-medicaid-interpreting-results-oregon-health-insurance-experiment'
+	},
+	'kff-2025-medicaid-spending-per-enrollee': {
+		title: 'A Look at Variation in Medicaid Spending Per Enrollee by Group and Across States',
+		container: 'KFF',
+		year: 2025,
+		url: 'https://www.kff.org/medicaid/a-look-at-variation-in-medicaid-spending-per-enrollee-by-group-and-across-states/'
+	},
+	'gao-2007-advance-eitc': {
+		title: "Advance Earned Income Tax Credit: Low Use and Small Dollars Paid Impede IRS's Efforts to Reduce High Noncompliance",
+		container: 'U.S. Government Accountability Office, GAO-07-1110',
+		year: 2007,
+		url: 'https://www.gao.gov/products/GAO-07-1110'
+	},
+	'tax-foundation-2010-advance-eitc': {
+		title: 'Obama Proposes Elimination of Advance Earned Income Tax Credit',
+		container: 'Tax Foundation',
+		year: 2010,
+		url: 'https://taxfoundation.org/blog/obama-proposes-elimination-advance-earned-income-tax-credit/'
+	},
+	'irs-2026-ptc-repayment-caps': {
+		title: 'Repayment caps eliminated for excess advance payments of the Premium Tax Credit',
+		container: 'Internal Revenue Service',
+		year: 2026,
+		url: 'https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit'
 	}
 } satisfies Record<string, Source>;
 

@@ -17,11 +17,11 @@ const onHomePage = (page: Page, article: Article) =>
 
 // Articles whose components are still empty shells. Remove an article from this list in the story that
 // writes it: from then on its route must show text.
-const notWrittenYet = ['pillars/trust-busting', 'pillars/universal-basic-income', 'pillars/laissez-faire-bargaining'];
+const notWrittenYet = ['pillars/trust-busting', 'pillars/laissez-faire-bargaining'];
 
 // Written pillars whose home-page accordion shows a summary (pillars/summaries/) instead of the article.
 // Add a pillar here in the story that writes its article and summary.
-const summarizedOnHomePage = ['pillars/ip-abolition', 'pillars/full-reserve-banking'];
+const summarizedOnHomePage = ['pillars/ip-abolition', 'pillars/full-reserve-banking', 'pillars/universal-basic-income'];
 
 for (const article of articles) {
 	const route = `/${article.path}`;
