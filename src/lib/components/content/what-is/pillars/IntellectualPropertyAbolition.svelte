@@ -67,8 +67,8 @@
     </p>
     <p>
         Patents also work as weapons.
-        Firms report patenting to block rivals' substitutes and to gain leverage in negotiations,<Cite source="cohen-nelson-walsh-2000-protecting-assets" />
-        and in computers, electronics, and medical instruments, a court striking down a patent raises later citations to it, a measure of research that builds on it, by about 50%.<Cite
+        Firms report patenting to block rivals' substitutes and to gain leverage in negotiations.<Cite source="cohen-nelson-walsh-2000-protecting-assets" />
+        In computers, electronics, and medical instruments, a court striking down a patent raises later citations to it, a measure of research that builds on it, by about 50%.<Cite
             source="galasso-schankerman-2015-cumulative-innovation"
         />
         The economists Michele Boldrin and David Levine argue that patent systems invite lobbying, so their harms grow over time, and they favor abolishing patents entirely.<Cite
