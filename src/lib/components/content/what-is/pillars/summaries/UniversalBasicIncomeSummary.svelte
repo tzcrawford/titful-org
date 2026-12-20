@@ -5,11 +5,12 @@
 <!-- The home-page accordion's summary of UniversalBasicIncome.svelte. Every claim here is in the article. -->
 <section id="universal-basic-income">
     <p>
-        Universal basic income means every adult gets the same check, and the tax system takes it back on a scale that rises with income:
+        The version of universal basic income argued for here is that every adult gets the same check, and the tax system takes it back on a scale that rises with income:
         <a href="https://www.nber.org/papers/w25538">a negative income tax</a>
         made universal.
+        Other proposals differ, and supporters of UBI can reasonably disagree with this one.
         It isn't meant to be enough to live on without working.
-        The case for it is that it redistributes wealth without distorting prices, unlike targeted subsidies, and that it levels the field somewhat between people who can afford to fail and people who can't.
+        The case for this version is that it redistributes wealth without distorting prices, unlike targeted subsidies, and that it levels the field somewhat between people who can afford to fail and people who can't.
     </p>
     <p>
         It is paid for with a balanced budget: tax increases plus replacing targeted programs, not borrowing, because a deficit-funded UBI would be

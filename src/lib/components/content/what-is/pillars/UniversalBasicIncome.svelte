@@ -6,17 +6,19 @@
 <section id="universal-basic-income">
     <h4>What universal basic income is</h4>
     <p>
-        Universal basic income (UBI) means every adult gets the same check from the government, and the tax system takes it back on a scale that rises with income.
+        Universal basic income (UBI) is a regular check from the government to every adult, and proposals for it differ.
+        The version argued for here is that every adult gets the same check, and the tax system takes it back on a scale that rises with income.
         Someone with no income keeps the whole check.
         As income rises, more of it is taxed back, until past a break-even point a person pays in more than the check brings.
         The check reaches everyone; the tax decides who keeps it.
     </p>
     <p>
         That design is a negative income tax made universal.
+        Other proposals set the check, the tax, or what it replaces differently, and supporters of UBI can reasonably disagree with this one.
         Milton Friedman famously supported a negative income tax, and a negative income tax is equivalent, in an accounting sense, to a UBI with a flat tax.<Cite
             source="hoynes-rothstein-2019-ubi"
         />
-        The version argued for here is the universal one: the check goes to everyone, not only to people below an income line, and the clawback runs through the tax system.
+        The check goes to everyone, not only to people below an income line, and the clawback runs through the tax system.
     </p>
     <p>
         The check isn't meant to be enough to live on without working.
@@ -27,7 +29,7 @@
 
     <h4>Why it matters</h4>
     <p>
-        The case for UBI is that it redistributes wealth without distorting prices.
+        The case for this version of UBI is that it redistributes wealth without distorting prices.
         A check that can be spent on anything doesn't tell the market what to make or what to charge.
     </p>
     <p>
