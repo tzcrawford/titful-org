@@ -5,7 +5,7 @@
     import TrustBusting from '$lib/components/content/what-is/pillars/TrustBusting.svelte';
     import FullReserveBankingSummary from '$lib/components/content/what-is/pillars/summaries/FullReserveBankingSummary.svelte';
     import UniversalBasicIncomeSummary from '$lib/components/content/what-is/pillars/summaries/UniversalBasicIncomeSummary.svelte';
-    import LaissezFaireBargaining from '$lib/components/content/what-is/pillars/LaissezFaireBargaining.svelte';
+    import LaissezFaireBargainingSummary from '$lib/components/content/what-is/pillars/summaries/LaissezFaireBargainingSummary.svelte';
 </script>
 
 <div>
@@ -32,7 +32,7 @@
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-6">
             <Accordion.Trigger class="text-base">Laissez-faire (collective) bargaining</Accordion.Trigger>
-            <Accordion.Content><div class="article-copy pb-2"><LaissezFaireBargaining /></div></Accordion.Content>
+            <Accordion.Content><div class="article-copy pb-2"><LaissezFaireBargainingSummary /></div></Accordion.Content>
         </Accordion.Item>
     </Accordion.Root>
 </div>

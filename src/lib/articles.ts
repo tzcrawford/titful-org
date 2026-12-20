@@ -49,7 +49,8 @@ export const articles: Article[] = [
 	{
 		path: 'pillars/laissez-faire-bargaining',
 		title: 'Laissez-faire (collective) bargaining',
-		description: 'Laissez-faire (collective) bargaining, one of the six parts of TITFUL.'
+		description:
+			'Why workers and employers should bargain with no government restrictions on either side, the rules that block each side today, and the strongest objection.'
 	}
 ];
 

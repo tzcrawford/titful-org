@@ -936,6 +936,214 @@ const sourceData = {
 		container: 'Internal Revenue Service',
 		year: 2026,
 		url: 'https://www.irs.gov/tax-professionals/eitc-central/repayment-caps-eliminated-for-excess-advance-payments-of-the-premium-tax-credit'
+	},
+	'crs-2022-rail-strike-legislation': {
+		title: 'Legislation to Avert Railroad Strike Advances',
+		container: 'Congressional Research Service, Insight IN11966',
+		year: 2022,
+		url: 'https://www.everycrsreport.com/reports/IN11966.html'
+	},
+	'freking-funk-2022-senate-rail-strike': {
+		authors: ['Freking, K.', 'Funk, J.'],
+		title: 'Senate votes to avert freight rail strike amid economic concern',
+		container: 'PBS NewsHour (Associated Press)',
+		year: 2022,
+		url: 'https://www.pbs.org/newshour/politics/congress-votes-to-avert-rail-strike-amid-dire-warnings'
+	},
+	'crs-2023-railway-labor-act': {
+		title: 'The Railway Labor Act and Congressional Action',
+		container: 'Congressional Research Service, Legal Sidebar LSB10861',
+		year: 2023,
+		url: 'https://www.everycrsreport.com/files/2023-03-30_LSB10861_5057191ad466b887d44494a9c86c943c9f558b79.pdf'
+	},
+	'union-pacific-2023-sick-leave': {
+		title: 'Union Pacific Railroad Reaches Paid Sick Leave Agreements with Eight Labor Unions',
+		container: 'Union Pacific (PR Newswire)',
+		year: 2023,
+		url: 'https://prnewswire.com/news-releases/union-pacific-railroad-reaches-paid-sick-leave-agreements-with-eight-labor-unions-301778740.html'
+	},
+	'cnn-2023-csx-sick-days': {
+		title: 'Rail unions reach deal with CSX railroad for paid sick time',
+		container: 'ABC17 News (CNN)',
+		year: 2023,
+		url: 'https://abc17news.com/money/cnn-business-consumer/2023/02/07/two-rail-unions-reach-deal-with-csx-railroad-for-paid-sick-time/'
+	},
+	'progressive-railroading-2023-bnsf-sick-leave': {
+		title: 'BNSF, BRC agree on sick-leave benefits',
+		container: 'Progressive Railroading',
+		year: 2023,
+		url: 'https://progressiverailroading.com/bnsf_railway/news/BNSF-BRC-agree-on-sick-leave-benefits--69057'
+	},
+	'ksat-2022-rail-strike-cost': {
+		title: 'As deadline looms, railroads say strike would cost $2B a day',
+		container: 'KSAT (Associated Press)',
+		year: 2022,
+		url: 'https://www.ksat.com/news/politics/2022/09/08/as-deadline-looms-railroads-say-strike-would-cost-2b-a-day/'
+	},
+	'crs-2023-taft-hartley-emergency': {
+		title: "The UPS-Teamsters Labor Dispute and Taft-Hartley's National Emergency Provisions",
+		container: 'Congressional Research Service, In Focus IF12474',
+		year: 2023,
+		url: 'https://www.everycrsreport.com/files/2023-08-16_IF12474_d0d87717ec6401e445305051bd8b17a1ce78b399.pdf'
+	},
+	'hall-2004-port-lockout': {
+		authors: ['Hall, P. V.'],
+		title: '"We\'d Have to Sink the Ships": Impact Studies and the 2002 West Coast Port Lockout',
+		container: 'Economic Development Quarterly',
+		year: 2004,
+		volume: '18',
+		pages: '354–367',
+		url: 'https://econpapers.repec.org/RePEc:sae:ecdequ:v:18:y:2004:i:4:p:354-367'
+	},
+	'lii-18-usc-1918': {
+		title: '18 U.S. Code § 1918: Disloyalty and asserting the right to strike against the Government',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/uscode/text/18/1918'
+	},
+	'aba-journal-2012-patco': {
+		title: 'August 5, 1981: Reagan fires air traffic controllers',
+		container: 'ABA Journal',
+		year: 2012,
+		url: 'https://www.abajournal.com/magazine/article/august_5_1981_reagan_fires_air_traffic_controllers'
+	},
+	'nlrb-right-to-strike': {
+		title: 'The Right to Strike',
+		container: 'National Labor Relations Board',
+		url: 'https://www.nlrb.gov/strikes'
+	},
+	'american-ship-building-1965': {
+		title: 'American Ship Building Co. v. National Labor Relations Board, 380 U.S. 300',
+		container: 'Legal Information Institute, Cornell Law School',
+		year: 1965,
+		url: 'https://www.law.cornell.edu/supremecourt/text/380/300'
+	},
+	'bls-2026-union-members': {
+		title: 'Union Members — 2025',
+		container: 'U.S. Bureau of Labor Statistics',
+		year: 2026,
+		url: 'https://www.bls.gov/news.release/union2.nr0.htm'
+	},
+	'farber-western-2000-union-decline': {
+		authors: ['Farber, H. S.', 'Western, B.'],
+		title: 'Round Up the Usual Suspects: The Decline of Unions in the Private Sector, 1973–1998',
+		container: 'Princeton University, Industrial Relations Section, Working Paper 437',
+		year: 2000,
+		url: 'https://ideas.repec.org/p/pri/indrel/437.html'
+	},
+	'pierce-schott-2014-manufacturing-decline': {
+		authors: ['Pierce, J. R.', 'Schott, P. K.'],
+		title: 'The Surprisingly Swift Decline of U.S. Manufacturing Employment',
+		container: 'Board of Governors of the Federal Reserve System, Finance and Economics Discussion Series 2014-04',
+		year: 2014,
+		url: 'https://www.federalreserve.gov/pubs/feds/2014/201404/index.html'
+	},
+	'autor-dorn-hanson-2016-china-shock': {
+		authors: ['Autor, D. H.', 'Dorn, D.', 'Hanson, G. H.'],
+		title: 'The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade',
+		container: 'Annual Review of Economics',
+		year: 2016,
+		volume: '8',
+		pages: '205–240',
+		url: 'https://ideas.repec.org/a/anr/reveco/v8y2016p205-240.html'
+	},
+	'acemoglu-restrepo-2020-robots': {
+		authors: ['Acemoglu, D.', 'Restrepo, P.'],
+		title: 'Robots and Jobs: Evidence from US Labor Markets',
+		container: 'Journal of Political Economy',
+		year: 2020,
+		volume: '128',
+		pages: '2188–2244',
+		url: 'https://econpapers.repec.org/RePEc:ucp:jpolec:doi:10.1086/705716'
+	},
+	'munch-olney-2024-offshoring-unions': {
+		authors: ['Munch, J. R.', 'Olney, W. W.'],
+		title: 'Offshoring and the Decline of Unions',
+		container: 'IZA Institute of Labor Economics, Discussion Paper 17116',
+		year: 2024,
+		url: 'https://docs.iza.org/dp17116.pdf'
+	},
+	'fallick-hassett-1999-union-certification': {
+		authors: ['Fallick, B. C.', 'Hassett, K. A.'],
+		title: 'Investment and Union Certification',
+		container: 'Journal of Labor Economics',
+		year: 1999,
+		volume: '17',
+		pages: '570–589',
+		url: 'https://www.federalreserve.gov/econres/feds/investment-and-union-certification.htm'
+	},
+	'bradley-kim-tian-2017-unions-innovation': {
+		authors: ['Bradley, D.', 'Kim, I.', 'Tian, X.'],
+		title: 'Do Unions Affect Innovation?',
+		container: 'Management Science',
+		year: 2017,
+		volume: '63',
+		pages: '2251–2271',
+		url: 'https://pubsonline.informs.org/doi/references/10.1287/mnsc.2015.2414'
+	},
+	'wolfers-zitzewitz-2004-prediction-markets': {
+		authors: ['Wolfers, J.', 'Zitzewitz, E.'],
+		title: 'Prediction Markets',
+		container: 'National Bureau of Economic Research, Working Paper 10504',
+		year: 2004,
+		url: 'https://www.nber.org/system/files/working_papers/w10504/w10504.pdf'
+	},
+	'berg-nelson-rietz-2008-prediction-markets': {
+		authors: ['Berg, J. E.', 'Nelson, F. D.', 'Rietz, T. A.'],
+		title: 'Prediction Market Accuracy in the Long Run',
+		container: 'International Journal of Forecasting',
+		year: 2008,
+		volume: '24',
+		pages: '285–300',
+		url: 'https://econpapers.repec.org/RePEc:eee:intfor:v:24:y:2008:i:2:p:285-300'
+	},
+	'sirolly-2025-wash-trading': {
+		authors: ['Sirolly, A.', 'Ma, H.', 'Kanoria, Y.', 'Sethi, R.'],
+		title: 'Network-Based Detection of Wash Trading',
+		year: 2025,
+		url: 'https://gamblingharm.org/wp-content/uploads/2025/11/Polymarket-Wash-Trading-Study.pdf'
+	},
+	'covers-2026-polymarket-ios': {
+		title: 'Polymarket Removes Waitlist, Launches for American iOS Users',
+		container: 'Covers',
+		year: 2026,
+		url: 'https://covers.com/industry/polymarket-removes-waitlist-launches-for-american-ios-users-may-12-2026'
+	},
+	'scotus-2026-flaherty-kalshiex': {
+		title: 'Docket for 26-299: Flaherty v. KalshiEX',
+		container: 'Supreme Court of the United States',
+		year: 2026,
+		url: 'https://www.supremecourt.gov/docket/docketfiles/html/public/26-299.html'
+	},
+	'scotus-2026-robinhood-dreitzer': {
+		title: 'Docket for 26-338: Robinhood Derivatives v. Dreitzer',
+		container: 'Supreme Court of the United States',
+		year: 2026,
+		url: 'https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26-338.html'
+	},
+	'azar-marinescu-steinbaum-2022-concentration': {
+		authors: ['Azar, J.', 'Marinescu, I.', 'Steinbaum, M.'],
+		title: 'Labor Market Concentration',
+		container: 'Journal of Human Resources',
+		year: 2022,
+		volume: '57',
+		pages: 'S167–S199',
+		url: 'https://jhr.uwpress.org/content/57/s/s167.full.pdf'
+	},
+	'manning-2021-monopsony': {
+		authors: ['Manning, A.'],
+		title: 'Monopsony in Labor Markets: A Review',
+		container: 'ILR Review',
+		year: 2021,
+		volume: '74',
+		pages: '3–26',
+		url: 'https://ideas.repec.org/a/sae/ilrrev/v74y2021i1p3-26.html'
+	},
+	'hannon-2010-pullman': {
+		authors: ['Hannon, M.'],
+		title: 'The Pullman Strike of 1894',
+		container: 'University of Minnesota Law Library',
+		year: 2010,
+		url: 'https://librarycollections.law.umn.edu/documents/darrow/trialpdfs/Pullman_Strike.pdf'
 	}
 } satisfies Record<string, Source>;
 
