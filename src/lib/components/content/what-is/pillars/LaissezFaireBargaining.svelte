@@ -61,14 +61,14 @@
     <h5>Federal workers</h5>
     <p>
         Some workers can't strike at all.
-        As of November 2026, anyone who strikes against the federal government can't hold a federal job, and striking is a crime punishable by up to a year and a day in prison.<Cite
+        Anyone who strikes against the federal government can't hold a federal job, and striking is a crime punishable by up to a year and a day in prison.<Cite
             source="lii-18-usc-1918"
         />
         When air traffic controllers struck in August 1981, President Reagan fired 11,345 of them.<Cite source="aba-journal-2012-patco" />
     </p>
     <h5>Rules on each side</h5>
     <p>
-        As of November 2026, the National Labor Relations Act (NLRA) limits both sides in the private sector.
+        The National Labor Relations Act (NLRA) limits both sides in the private sector.
         Workers may not run secondary boycotts, strikes meant to make one employer stop doing business with another.
         Either side must give notice before ending or changing a contract, and workers must give 10 days' notice before striking at a health care facility.<Cite
             source="nlrb-right-to-strike"
