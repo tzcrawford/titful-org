@@ -18,9 +18,18 @@
     </p>
 
     <h4>Rules that block an advantage</h4>
+    <p>
+        When a dispute threatens an industry the government considers critical, federal law gives it two ways to override the bargaining.
+        Under the Railway Labor Act, cooling-off periods bar rail and airline strikes while a mediation process runs, and Congress has legislated to settle rail disputes, as it did in 1970 when it imposed an agreement a union had rejected.<Cite
+            source="crs-2022-rail-strike-legislation"
+        />
+        In other industries, the Taft-Hartley Act lets the President seek an 80-day injunction against a strike or lockout that would "imperil the national health or safety".<Cite
+            source="crs-2023-taft-hartley-emergency"
+        />
+        The two cases below are recent uses of each tool, and they show it blocking each side: the 2022 rail dispute went against workers, and the most recent Taft-Hartley injunction went against employers.
+    </p>
     <h5>The 2022 rail dispute</h5>
     <p>
-        Under the Railway Labor Act, cooling-off periods bar rail strikes while a mediation process runs.<Cite source="crs-2022-rail-strike-legislation" />
         In 2022, four of the twelve rail unions rejected the tentative agreement.
         Congress imposed it anyway, with raises of 24% over five years and no paid sick days.<Cite source="freking-funk-2022-senate-rail-strike" />
         An amendment adding seven paid sick days won a majority in the Senate, 52 votes to 43, but it needed 60, and it failed.<Cite
@@ -33,11 +42,7 @@
     </p>
     <h5>The 2002 port lockout</h5>
     <p>
-        The rules bind employers too.
-        Under the Taft-Hartley Act, if a strike or lockout would "imperil the national health or safety", the President can seek an 80-day injunction.<Cite
-            source="crs-2023-taft-hartley-emergency"
-        />
-        Its most recent use, in 2002, was against employers: 29 West Coast ports had locked out their dock workers, and the injunction ended the lockout.<Cite
+        The most recent Taft-Hartley injunction, in 2002, was against employers: 29 West Coast ports had locked out their dock workers, and the injunction ended the lockout.<Cite
             source="crs-2023-taft-hartley-emergency"
         />
     </p>
