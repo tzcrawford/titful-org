@@ -7,7 +7,7 @@
     <h4>What laissez-faire bargaining is</h4>
     <p>
         Laissez-faire bargaining means that workers and employers bargain, and workers unionize, with no government restrictions on either side and no mandated procedure.
-        No one is barred from striking, no cooling-off period has to run out first, and no government body steps in to settle the dispute.
+        No one is barred from striking, no cooling-off period has to run out first, and no government body is required to step in to settle the dispute.
         Workers may strike and stay out as long as they choose.
         Employers may lock workers out, and they may fire strikers and hire replacements.
     </p>
@@ -20,30 +20,21 @@
     <h4>Rules that block an advantage</h4>
     <h5>The 2022 rail dispute</h5>
     <p>
-        The Railway Labor Act routes rail and airline disputes through the National Mediation Board and, if needed, a Presidential Emergency Board, whose recommendations aren't binding.
-        Cooling-off periods bar strikes while the process runs.<Cite source="crs-2022-rail-strike-legislation" />
-        In the freight rail dispute, talks began in November 2019 and reached a tentative agreement on September 15, 2022.
-        Eight of the twelve unions ratified it and four rejected it, and the last cooling-off period was due to end on December 9, 2022.<Cite
-            source="crs-2022-rail-strike-legislation"
+        Under the Railway Labor Act, cooling-off periods bar rail strikes while a mediation process runs.<Cite source="crs-2022-rail-strike-legislation" />
+        In 2022, four of the twelve rail unions rejected the tentative agreement.
+        Congress imposed it anyway, with raises of 24% over five years and no paid sick days.<Cite source="freking-funk-2022-senate-rail-strike" />
+        An amendment adding seven paid sick days won a majority in the Senate, 52 votes to 43, but it needed 60, and it failed.<Cite
+            source="freking-funk-2022-senate-rail-strike"
         />
-    </p>
-    <p>
-        Congress then imposed the agreement the four unions had rejected.
-        The Senate passed it 80 to 15, with raises of 24% over five years and no paid sick days.<Cite source="freking-funk-2022-senate-rail-strike" />
-        An amendment adding seven paid sick days won 52 votes to 43, but it needed 60, and it failed.<Cite source="freking-funk-2022-senate-rail-strike" />
-        President Biden signed the resolution on December 2, 2022.<Cite source="crs-2023-railway-labor-act" />
-    </p>
-    <p>
-        During 2023, the railroads granted paid sick days anyway, union by union.
-        CSX reached deals with two unions in February,<Cite source="cnn-2023-csx-sick-days" />
-        Union Pacific agreed to up to seven paid sick days with eight unions in March,<Cite source="union-pacific-2023-sick-leave" />
-        and BNSF followed.<Cite source="progressive-railroading-2023-bnsf-sick-leave" />
+        During 2023, major railroads such as CSX and Union Pacific granted paid sick days anyway, union by union.<Cite
+            source={['cnn-2023-csx-sick-days', 'union-pacific-2023-sick-leave']}
+        />
         The case for laissez-faire bargaining reads this as a rule hiding a price: the workers' leverage was blocked in December, and within months the market moved toward what they had asked for.
     </p>
     <h5>The 2002 port lockout</h5>
     <p>
         The rules bind employers too.
-        Under the Taft-Hartley Act, if a strike or lockout would "imperil the national health or safety", the President can appoint a board of inquiry and seek an 80-day injunction, and as of 2023, Presidents had used that power 37 times.<Cite
+        Under the Taft-Hartley Act, if a strike or lockout would "imperil the national health or safety", the President can seek an 80-day injunction.<Cite
             source="crs-2023-taft-hartley-emergency"
         />
         Its most recent use, in 2002, was against employers: 29 West Coast ports had locked out their dock workers, and the injunction ended the lockout.<Cite

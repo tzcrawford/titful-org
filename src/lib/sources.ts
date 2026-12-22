@@ -950,12 +950,6 @@ const sourceData = {
 		year: 2022,
 		url: 'https://www.pbs.org/newshour/politics/congress-votes-to-avert-rail-strike-amid-dire-warnings'
 	},
-	'crs-2023-railway-labor-act': {
-		title: 'The Railway Labor Act and Congressional Action',
-		container: 'Congressional Research Service, Legal Sidebar LSB10861',
-		year: 2023,
-		url: 'https://www.everycrsreport.com/files/2023-03-30_LSB10861_5057191ad466b887d44494a9c86c943c9f558b79.pdf'
-	},
 	'union-pacific-2023-sick-leave': {
 		title: 'Union Pacific Railroad Reaches Paid Sick Leave Agreements with Eight Labor Unions',
 		container: 'Union Pacific (PR Newswire)',
@@ -967,12 +961,6 @@ const sourceData = {
 		container: 'ABC17 News (CNN)',
 		year: 2023,
 		url: 'https://abc17news.com/money/cnn-business-consumer/2023/02/07/two-rail-unions-reach-deal-with-csx-railroad-for-paid-sick-time/'
-	},
-	'progressive-railroading-2023-bnsf-sick-leave': {
-		title: 'BNSF, BRC agree on sick-leave benefits',
-		container: 'Progressive Railroading',
-		year: 2023,
-		url: 'https://progressiverailroading.com/bnsf_railway/news/BNSF-BRC-agree-on-sick-leave-benefits--69057'
 	},
 	'ksat-2022-rail-strike-cost': {
 		title: 'As deadline looms, railroads say strike would cost $2B a day',
