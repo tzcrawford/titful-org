@@ -10,21 +10,15 @@
         The argument is symmetric, not pro-union, and it promises nothing about which way wages move.
     </p>
     <p>
-        Today's rules block both sides.
-        In 2022, Congress imposed a rail contract that four of twelve unions had rejected,
-        <a href="https://www.pbs.org/newshour/politics/congress-votes-to-avert-rail-strike-amid-dire-warnings">with no paid sick days</a>,
-        and in 2002 <a href="https://www.everycrsreport.com/files/2023-08-16_IF12474_d0d87717ec6401e445305051bd8b17a1ce78b399.pdf">a Taft-Hartley injunction ended an employer lockout</a>
-        of 29 West Coast ports.
+        Today's rules, such as strike bans, cooling-off periods, and limits on lockouts, block both sides.
         The case for removing the rules is that they hide costs: they keep each side's leverage from being tested, so the price of labor is never found.
-        The research for the article found no US study tying bargaining rules to offshoring, so that link is presented as argument.
     </p>
     <p>
         The strongest objection is that in concentrated labor markets,
         <a href="https://jhr.uwpress.org/content/57/s/s167.full.pdf">where posted wages run lower</a>,
-        employers may gain more.
-        The answer pairs it with <a href={resolve('/pillars/trust-busting')}>Trust busting</a>
-        and removes the rules that favor employers along with those that bind them.
-        Which further rules to remove is left open.
+        employers hold wage-setting power.
+        The remedy for concentrated employers is <a href={resolve('/pillars/trust-busting')}>Trust busting</a>, and laissez-faire bargaining is meant to work alongside it.
+        It also removes the machinery on both sides, the rules that favor employers as well as those that bind them, so leverage reflects real market power.
     </p>
     <p>
         <a href={resolve('/pillars/laissez-faire-bargaining')}>Read the full article</a>
