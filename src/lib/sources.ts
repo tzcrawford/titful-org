@@ -1126,6 +1126,16 @@ const sourceData = {
 		pages: '3–26',
 		url: 'https://ideas.repec.org/a/sae/ilrrev/v74y2021i1p3-26.html'
 	},
+	'lii-29-usc-159': {
+		title: '29 U.S. Code § 159: Representatives and elections',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/uscode/text/29/159'
+	},
+	'nlrb-employer-union-obligations': {
+		title: 'Employer/Union Rights and Obligations',
+		container: 'National Labor Relations Board',
+		url: 'https://www.nlrb.gov/about-nlrb/rights-we-protect/your-rights/employer-union-rights-and-obligations'
+	},
 	'hannon-2010-pullman': {
 		authors: ['Hannon, M.'],
 		title: 'The Pullman Strike of 1894',

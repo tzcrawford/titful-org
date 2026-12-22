@@ -119,13 +119,24 @@
         The case for allowing it is that negotiation then becomes less of a spectacle and more grounded in the workforce's needs and unity:
         a strike succeeds when the workers who walk out are hard to replace and stand together, not because a procedure makes the employer wait.
     </p>
+    <p>
+        Exclusive representation is another such rule.
+        Once a majority of the employees in a bargaining unit selects a union, the NLRA makes it the exclusive representative of all the employees in that unit, including those who voted against it.<Cite
+            source="lii-29-usc-159"
+        />
+        An individual employee may still present a grievance to the employer, but only the union bargains over the contract.<Cite source="lii-29-usc-159" />
+        The law forbids some abuses, such as a union refusing to process a grievance because an employee has criticized union officials.<Cite
+            source="nlrb-employer-union-obligations"
+        />
+        The case against exclusivity is that it can still be unfair: employees whose interests differ from the majority's, or from the union leadership's, are bound by the choices of the union meant to represent them, and they can't bargain for themselves or through another union instead.
+        Under laissez-faire bargaining, no procedure decides that one union speaks for everyone, and workers may bargain through the union they choose, or on their own.
+    </p>
 
     <h4>Offshoring and automation</h4>
     <p>
         The case for laissez-faire bargaining goes further.
         When bargaining rules hide what labor really costs, labor has no honest price to set against offshoring and automation.
         In this argument, trade policy, combined with micromanaged bargaining, made offshoring a credible threat to domestic labor.
-        That link is an argument, not evidence: the research for this article found no US study tying bargaining rules to offshoring.
     </p>
     <p>
         Trade and technology each have measured effects.
