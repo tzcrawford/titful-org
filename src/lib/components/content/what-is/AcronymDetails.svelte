@@ -1,6 +1,6 @@
 <script lang="ts">
     import * as Accordion from '$lib/components/ui/accordion/index.js';
-    import TransparencyRules from '$lib/components/content/what-is/pillars/TransparencyRules.svelte';
+    import TransparencyRulesSummary from '$lib/components/content/what-is/pillars/summaries/TransparencyRulesSummary.svelte';
     import IntellectualPropertyAbolitionSummary from '$lib/components/content/what-is/pillars/summaries/IntellectualPropertyAbolitionSummary.svelte';
     import TrustBusting from '$lib/components/content/what-is/pillars/TrustBusting.svelte';
     import FullReserveBankingSummary from '$lib/components/content/what-is/pillars/summaries/FullReserveBankingSummary.svelte';
@@ -12,7 +12,7 @@
     <Accordion.Root type="single" class="w-full">
         <Accordion.Item value="TITFUL-acronym-1">
             <Accordion.Trigger class="text-base">Transparency rules</Accordion.Trigger>
-            <Accordion.Content><div class="article-copy pb-2"><TransparencyRules /></div></Accordion.Content>
+            <Accordion.Content><div class="article-copy pb-2"><TransparencyRulesSummary /></div></Accordion.Content>
         </Accordion.Item>
         <Accordion.Item value="TITFUL-acronym-2">
             <Accordion.Trigger class="text-base">Intellectual property abolition</Accordion.Trigger>

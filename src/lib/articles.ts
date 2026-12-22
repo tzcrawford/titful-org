@@ -21,7 +21,7 @@ export const articles: Article[] = [
 		path: 'pillars/transparency-rules',
 		title: 'Transparency rules',
 		description:
-			'Mandated transparency in government operations, in how public companies spend and invest, and in how data is sourced and used.'
+			'Why disclosure should scale with power and risk while private people keep their privacy, from AI circular investment to political money, and the strongest objection.'
 	},
 	{
 		path: 'pillars/ip-abolition',

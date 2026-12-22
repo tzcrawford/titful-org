@@ -1142,6 +1142,319 @@ const sourceData = {
 		container: 'University of Minnesota Law Library',
 		year: 2010,
 		url: 'https://librarycollections.law.umn.edu/documents/darrow/trialpdfs/Pullman_Strike.pdf'
+	},
+	'fpf-2025-sb-53': {
+		authors: ['Gluck, J.'],
+		title: "California's SB 53: The First Frontier AI Law, Explained",
+		container: 'Future of Privacy Forum',
+		year: 2025,
+		url: 'https://fpf.org/blog/californias-sb-53-the-first-frontier-ai-law-explained/'
+	},
+	'ca-bpc-22757-15': {
+		title: 'California Business and Professions Code § 22757.15',
+		container: 'California Public Law',
+		url: 'https://california.public.law/codes/business_and_professions_code_section_22757.15'
+	},
+	'sec-2020-accelerated-filer': {
+		title: 'Accelerated Filer and Large Accelerated Filer Definitions',
+		container: 'U.S. Securities and Exchange Commission',
+		year: 2020,
+		url: 'https://www.sec.gov/rules-regulations/2020/03/accelerated-filer-large-accelerated-filer-definitions'
+	},
+	'berry-khan-rezende-2020-gsib': {
+		authors: ['Berry, J.', 'Khan, A.', 'Rezende, M.'],
+		title: 'How Do U.S. Global Systemically Important Banks Lower Their Capital Surcharges?',
+		container: 'FEDS Notes, Board of Governors of the Federal Reserve System',
+		year: 2020,
+		url: 'https://www.federalreserve.gov/econres/notes/feds-notes/how-do-us-global-systemically-important-banks-lower-their-capital-surcharges-20200131.html'
+	},
+	'fischer-christ-2019-dark-money': {
+		authors: ['Fischer, B.', 'Christ, M.'],
+		title:
+			'New Reports Show Why the FEC Needs to Clarify Disclosure Requirements for Dark Money Groups—and Why Congress Should Go Even Further',
+		container: 'Campaign Legal Center',
+		year: 2019,
+		url: 'https://campaignlegal.org/update/new-reports-show-why-fec-needs-clarify-disclosure-requirements-dark-money-groups-and-why'
+	},
+	'bowman-2026-capital-rules': {
+		authors: ['Bowman, M. W.'],
+		title: 'Capital Rules for the Real Economy',
+		container: 'Board of Governors of the Federal Reserve System',
+		year: 2026,
+		url: 'https://www.federalreserve.gov/newsevents/speech/bowman20260312a.htm'
+	},
+	'dharmapala-2023-bunching': {
+		authors: ['Dharmapala, D.'],
+		title: "Estimating Firms' Responses to Securities Regulation Using a Bunching Approach",
+		container: 'European Corporate Governance Institute, Finance Working Paper 867/2023',
+		year: 2023,
+		url: 'https://www.ecgi.global/sites/default/files/2026-10/fin-867-2023_estimating_firms_responses_to_securities_regulation_using_a.pdf'
+	},
+	'fec-recording-receipts': {
+		title: 'Recording receipts',
+		container: 'Federal Election Commission',
+		url: 'https://www.fec.gov/help-candidates-and-committees/keeping-records/recording-receipts/'
+	},
+	'ars-16-971': {
+		title: 'Arizona Revised Statutes 16-971',
+		container: 'Arizona State Legislature',
+		url: 'https://www.azleg.gov/ars/16/00971.htm'
+	},
+	'ars-16-972': {
+		title:
+			'Arizona Revised Statutes 16-972: Campaign media spending; transfer records; written notice; donor opt-out; disclosure of previous records',
+		container: 'Arizona State Legislature',
+		url: 'https://www.azleg.gov/ars/16/00972.htm'
+	},
+	'azcourts-2026-prop-211': {
+		title: "Arizona Supreme Court Upholds Voters' Right to Know Act",
+		container: 'Arizona Supreme Court',
+		year: 2026,
+		url: 'https://www.azcourts.gov/Portals/0/NewsReleaseArizonaSupremeCourtUpholdsVotersRighttoKnowAct.pdf'
+	},
+	'fed-2026-financial-stability-report': {
+		title: 'Financial Stability Report, November 2026',
+		container: 'Board of Governors of the Federal Reserve System',
+		year: 2026,
+		url: 'https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf'
+	},
+	'bis-2026-circular-ai': {
+		authors: ['Frost, J.', 'Kansal, R.', 'Rishabh, K.', 'Shreeti, V.', 'Zhang, L. S. Y.'],
+		title: 'Circular relationships among AI firms',
+		container: 'Bank for International Settlements, BIS Bulletin 137',
+		year: 2026,
+		url: 'https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms.pdf'
+	},
+	'boe-2026-financial-stability-report': {
+		title: 'Financial Stability Report, November 2026',
+		container: 'Bank of England',
+		year: 2026,
+		url: 'https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026'
+	},
+	'oracle-2026-10q': {
+		title: 'Oracle Corporation, Form 10-Q for the quarter ended August 31, 2026',
+		container: 'U.S. Securities and Exchange Commission, EDGAR',
+		year: 2026,
+		url: 'https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm'
+	},
+	'crs-2026-circular-finance': {
+		title: 'The Role of Circular Finance in Funding AI Investment',
+		container: 'Congressional Research Service, In Focus IF13349',
+		year: 2026,
+		url: 'https://www.everycrsreport.com/reports/IF13349.html'
+	},
+	'meta-2026-10q': {
+		title: 'Meta Platforms, Inc., Form 10-Q for the quarter ended September 30, 2026',
+		container: 'U.S. Securities and Exchange Commission, EDGAR',
+		year: 2026,
+		url: 'https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm'
+	},
+	'nvidia-2026-10q': {
+		title: 'NVIDIA Corporation, Form 10-Q for the quarter ended July 26, 2026',
+		container: 'U.S. Securities and Exchange Commission, EDGAR',
+		year: 2026,
+		url: 'https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm'
+	},
+	'snider-2026-nvidia-guarantee': {
+		authors: ['Snider, S.'],
+		title: "Nvidia Backs OpenAI's Ohio Data Center Buildout With $105B Guarantee",
+		container: 'Data Center Knowledge',
+		year: 2026,
+		url: 'https://www.datacenterknowledge.com/data-center-construction/nvidia-backs-openai-s-ohio-data-center-buildout-with-105b-guarantee'
+	},
+	'toms-hardware-2026-openai-round': {
+		title: 'OpenAI raises $110 billion in largest-ever private tech funding round, Nvidia throws in $30 billion',
+		container: "Tom's Hardware",
+		year: 2026,
+		url: 'https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-raises-110-billion-in-largest-ever-private-tech-funding-round'
+	},
+	'fed-2023-svb-review': {
+		title: "Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank",
+		container: 'Board of Governors of the Federal Reserve System',
+		year: 2023,
+		url: 'https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf'
+	},
+	'gao-2011-fed-emergency-assistance': {
+		title:
+			'Federal Reserve System: Opportunities Exist to Strengthen Policies and Processes for Managing Emergency Assistance',
+		container: 'U.S. Government Accountability Office, GAO-11-696',
+		year: 2011,
+		url: 'https://www.gao.gov/products/gao-11-696'
+	},
+	'hansen-mcmahon-prat-2018-fomc': {
+		authors: ['Hansen, S.', 'McMahon, M.', 'Prat, A.'],
+		title: 'Transparency and Deliberation Within the FOMC: A Computational Linguistics Approach',
+		container: 'Quarterly Journal of Economics',
+		year: 2018,
+		volume: '133',
+		pages: '801–870',
+		url: 'https://academic.oup.com/qje/article/133/2/801/4582916'
+	},
+	'gardner-woolley-2017-fomc': {
+		authors: ['Gardner, J.', 'Woolley, J. T.'],
+		title: "Enhancing the Fed's transparency didn't hurt its deliberations",
+		container: 'LSE USAPP blog',
+		year: 2017,
+		url: 'https://blogs.lse.ac.uk/usappblog/2017/02/20/enhancing-the-feds-transparency-didnt-hurt-its-deliberations'
+	},
+	'howe-2026-trump-v-cook': {
+		authors: ['Howe, A.'],
+		title: 'Court prevents Trump from firing Fed governor',
+		container: 'SCOTUSblog',
+		year: 2026,
+		url: 'https://www.scotusblog.com/2026/06/court-prevents-trump-from-firing-fed-governor/'
+	},
+	'boston-globe-2026-cook': {
+		title: 'Trump administration moves ahead with efforts to fire Federal Reserve governor Lisa Cook',
+		container: 'Boston Globe',
+		year: 2026,
+		url: 'https://www.bostonglobe.com/2026/08/07/business/trump-federal-reserve-lisa-cook-fire/'
+	},
+	'howe-2026-cook-committee': {
+		authors: ['Howe, A.'],
+		title: 'Trump announces committee investigation of Fed Governor Lisa Cook',
+		container: 'SCOTUSblog',
+		year: 2026,
+		url: 'https://www.scotusblog.com/2026/10/trump-announces-committee-investigation-of-fed-governor-lisa-cook/'
+	},
+	'buckley-1976': {
+		title: 'Buckley v. Valeo, 424 U.S. 1',
+		container: 'Supreme Court of the United States, via Legal Information Institute',
+		year: 1976,
+		url: 'https://www.law.cornell.edu/supremecourt/text/424/1'
+	},
+	'brown-socialist-workers-1982': {
+		title: "Brown v. Socialist Workers '74 Campaign Committee, 459 U.S. 87",
+		container: 'Supreme Court of the United States, via Legal Information Institute',
+		year: 1982,
+		url: 'https://www.law.cornell.edu/supremecourt/text/459/87'
+	},
+	'citizens-united-2010': {
+		title: 'Citizens United v. Federal Election Commission, syllabus',
+		container: 'Supreme Court of the United States, via Legal Information Institute',
+		year: 2010,
+		url: 'https://www.law.cornell.edu/supct/html/08-205.ZS.html'
+	},
+	'afpf-v-bonta-2021': {
+		title: 'Americans for Prosperity Foundation v. Bonta',
+		container: 'Supreme Court of the United States',
+		year: 2021,
+		url: 'https://www.supremecourt.gov/opinions/20pdf/19-251_p86b.pdf'
+	},
+	'weiner-2025-dark-money': {
+		authors: ['Weiner, D. I.'],
+		title: 'New Study Shows Runaway Influence of Dark Money in Politics',
+		container: 'Brennan Center for Justice',
+		year: 2025,
+		url: 'https://www.brennancenter.org/our-work/analysis-opinion/new-study-shows-runaway-influence-dark-money-politics'
+	},
+	'ifs-2025-braseth-report': {
+		title: 'OpenSecrets Campaign Finance Data',
+		container: 'Institute for Free Speech',
+		year: 2025,
+		url: 'https://ifs.org/wp-content/uploads/2025/02/045-5-Braseth-Report.pdf'
+	},
+	'vandewalker-2026-disclosure': {
+		authors: ['Vandewalker, I.'],
+		title: 'A Better Balance for Campaign Finance Disclosure',
+		container: 'Brennan Center for Justice',
+		year: 2026,
+		url: 'https://www.brennancenter.org/media/15728/download/2026_05_fec-disclosure_insight_final.pdf'
+	},
+	'ec-2026-ai-act-enforcement': {
+		title: 'Commission starts enforcing AI Act rules and new transparency requirements on 2 August',
+		container: 'European Commission',
+		year: 2026,
+		url: 'https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_1714/IP_26_1714_EN.pdf'
+	},
+	'caidp-ab-2013': {
+		title: 'Training Data Transparency (AB 2013)',
+		container: 'Center for AI and Digital Policy',
+		url: 'https://www.caidp.org/cases/training-data-transparency/'
+	},
+	'knight-2026-xai-v-bonta': {
+		title: 'X.AI v. Bonta',
+		container: 'Knight First Amendment Institute at Columbia University',
+		year: 2026,
+		url: 'https://knightcolumbia.org/cases/xai-v-bonta'
+	},
+	'edpb-2024-consent-or-pay': {
+		title:
+			'Opinion 08/2024 on Valid Consent in the Context of Consent or Pay Models Implemented by Large Online Platforms',
+		container: 'European Data Protection Board',
+		year: 2024,
+		url: 'https://www.edpb.europa.eu/system/files/2024-04/edpb_opinion_202408_consentorpay_en.pdf'
+	},
+	'ec-2025-dma-apple-meta': {
+		title: 'Commission finds Apple and Meta in breach of the Digital Markets Act',
+		container: 'European Commission',
+		year: 2025,
+		url: 'https://digital-strategy.ec.europa.eu/en/news/commission-finds-apple-and-meta-breach-digital-markets-act'
+	},
+	'mlex-2025-meta-dma-challenge': {
+		title: 'Meta contests EU fine for breaching DMA at court',
+		container: 'MLex',
+		year: 2025,
+		url: 'https://www.mlex.com/mlex/articles/2396130/meta-contests-eu-fine-for-breaching-dma-at-court'
+	},
+	'nouwens-2020-dark-patterns': {
+		authors: ['Nouwens, M.', 'Liccardi, I.', 'Veale, M.', 'Karger, D.', 'Kagal, L.'],
+		title: 'Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence',
+		container: 'CHI Conference on Human Factors in Computing Systems',
+		year: 2020,
+		url: 'https://arxiv.org/abs/2001.02479'
+	},
+	'calprivacy-2026-drop': {
+		title: 'DROP Data Broker Deletions, How Do They Work?',
+		container: 'California Privacy Protection Agency',
+		year: 2026,
+		url: 'https://privacy.ca.gov/2026/07/drop-data-broker-deletions-how-do-they-work/'
+	},
+	'rosengren-comati-svb': {
+		authors: ['Rosengren, E.', 'Comati, N.'],
+		title: 'Failure of SVB Oversight: Reacting to Incurred Losses Versus Risks Taken',
+		container: 'Golub Center for Finance and Policy, MIT',
+		url: 'https://mitsloan.mit.edu/sites/default/files/inline-files/Rosengren%20%26%20Comati%20-%20Failure%20of%20SVB%20Oversight.pdf'
+	},
+	'albaek-1997-concrete': {
+		authors: ['Albæk, S.', 'Møllgaard, P.', 'Overgaard, P. B.'],
+		title: 'Government-Assisted Oligopoly Coordination? A Concrete Case',
+		container: 'Journal of Industrial Economics',
+		year: 1997,
+		volume: '45',
+		pages: '429–443',
+		url: 'https://ideas.repec.org/a/bla/jindec/v45y1997i4p429-443.html'
+	},
+	'cain-loewenstein-moore-2005-conflicts': {
+		authors: ['Cain, D. M.', 'Loewenstein, G.', 'Moore, D. A.'],
+		title: 'The Dirt on Coming Clean: Perverse Effects of Disclosing Conflicts of Interest',
+		container: 'Journal of Legal Studies',
+		year: 2005,
+		volume: '34',
+		pages: '1–25',
+		url: 'https://ideas.repec.org/a/ucp/jlstud/v34y2005p1-25.html'
+	},
+	'jin-leslie-2003-grade-cards': {
+		authors: ['Jin, G. Z.', 'Leslie, P.'],
+		title: 'The Effects of Information on Product Quality: Evidence from Restaurant Hygiene Grade Cards',
+		container: 'Quarterly Journal of Economics',
+		year: 2003,
+		volume: '118',
+		pages: '409–451',
+		url: 'https://econ.umd.edu/publication/effects-information-product-quality-evidence-restaurant-hygiene-grade-cards'
+	},
+	'rand-2006-sarbanes-oxley': {
+		title: 'RAND Study Shows Sarbanes-Oxley Act Had Short-Lived Effect on Small Businesses',
+		container: 'RAND Corporation',
+		year: 2006,
+		url: 'https://www.rand.org/news/press/2006/05/08.html'
+	},
+	'davidoff-rose-2014-small-ipo': {
+		authors: ['Davidoff Solomon, S.', 'Rose, P.'],
+		title: 'Disappearing Small IPOs and Lifecycle of Small Firms',
+		container: 'Harvard Law School Forum on Corporate Governance',
+		year: 2014,
+		url: 'https://corpgov.law.harvard.edu/2014/03/06/disappearing-small-ipo-and-lifecycle-of-small-firm/'
 	}
 } satisfies Record<string, Source>;
 

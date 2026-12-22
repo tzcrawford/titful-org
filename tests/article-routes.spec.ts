@@ -22,6 +22,7 @@ const notWrittenYet = ['pillars/trust-busting'];
 // Written pillars whose home-page accordion shows a summary (pillars/summaries/) instead of the article.
 // Add a pillar here in the story that writes its article and summary.
 const summarizedOnHomePage = [
+	'pillars/transparency-rules',
 	'pillars/ip-abolition',
 	'pillars/full-reserve-banking',
 	'pillars/universal-basic-income',
@@ -118,6 +119,25 @@ for (const article of articles) {
 			if (article.path.startsWith('pillars/')) {
 				await page.goto(`${route}#${slugOf(article)}`);
 				await expect(page.locator(`section[id="${slugOf(article)}"]`)).toHaveCount(1);
+			}
+		});
+
+		test('every link to another page of the site opens', async ({ page, request }) => {
+			// The article's cross-links, and those in its summary on the home page.
+			const paths = new Set<string>();
+			for (const [path, copy] of [
+				[route, page.locator('[data-testid="article"] .article-copy')],
+				['/', onHomePage(page, article)]
+			] as const) {
+				await page.goto(path);
+				const { origin } = new URL(page.url());
+				const hrefs = await copy
+					.locator('a[href]')
+					.evaluateAll((links) => links.map((link) => (link as HTMLAnchorElement).href));
+				for (const url of hrefs.map((href) => new URL(href))) if (url.origin === origin) paths.add(url.pathname);
+			}
+			for (const path of paths) {
+				expect((await request.get(path)).status(), `${path}, linked from ${route} or its summary`).toBe(200);
 			}
 		});
 
