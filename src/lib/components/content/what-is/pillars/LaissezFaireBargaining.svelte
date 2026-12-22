@@ -83,6 +83,7 @@
     </p>
 
     <h4>Why remove them</h4>
+    <h5>Hidden costs</h5>
     <p>
         The case for laissez-faire bargaining is that these rules hide costs.
         A strike ban, a required timeline, or required effort on set bargaining tasks doesn't make either side's leverage go away.
@@ -90,6 +91,26 @@
         Mandated procedure is also often inefficient: the rail talks above ran for three years before Congress settled them.
         And strike bans exist where they do because workers in critical industries hold real leverage; a ban on a strike nobody could win would be unnecessary.
     </p>
+    <h5>Replacing strikers</h5>
+    <p>
+        Under laissez-faire bargaining, employers may fire strikers and hire replacements.
+        The case for allowing it is that negotiation then becomes less of a spectacle and more grounded in the workforce's needs and unity:
+        a strike succeeds when the workers who walk out are hard to replace and stand together, not because a procedure makes the employer wait.
+    </p>
+    <h5>One union for everyone</h5>
+    <p>
+        Another rule binds workers to a single union.
+        Once a majority of the employees in a bargaining unit selects a union, the NLRA makes it the exclusive representative of all the employees in that unit, including those who voted against it.<Cite
+            source="lii-29-usc-159"
+        />
+        An individual employee may still present a grievance to the employer, but only the union bargains over the contract.<Cite source="lii-29-usc-159" />
+        The law forbids some abuses, such as a union refusing to process a grievance because an employee has criticized union officials.<Cite
+            source="nlrb-employer-union-obligations"
+        />
+        The case against exclusivity is that it can still be unfair: employees whose interests differ from the majority's, or from the union leadership's, are bound by the choices of the union meant to represent them, and they can't bargain for themselves or through another union instead.
+        Under laissez-faire bargaining, no procedure decides that one union speaks for everyone, and workers may bargain through the union they choose, or on their own.
+    </p>
+    <h5>How markets find prices</h5>
     <p>
         The argument draws on how markets find prices elsewhere.
         Prediction markets, where traders bet on outcomes, are typically fairly accurate and beat most moderately sophisticated forecasting benchmarks.<Cite
@@ -112,24 +133,6 @@
         The point for bargaining is the mechanism, the argument goes.
         When people with something at stake can act on what they know, prices tend to reflect it.
         A strike or a lockout is that action, and a rule that forbids it, delays it, or settles it from outside keeps the price of labor from being found.
-    </p>
-    <p>
-        Replacement belongs to the same argument.
-        Under laissez-faire bargaining, employers may fire strikers and hire replacements.
-        The case for allowing it is that negotiation then becomes less of a spectacle and more grounded in the workforce's needs and unity:
-        a strike succeeds when the workers who walk out are hard to replace and stand together, not because a procedure makes the employer wait.
-    </p>
-    <p>
-        Exclusive representation is another such rule.
-        Once a majority of the employees in a bargaining unit selects a union, the NLRA makes it the exclusive representative of all the employees in that unit, including those who voted against it.<Cite
-            source="lii-29-usc-159"
-        />
-        An individual employee may still present a grievance to the employer, but only the union bargains over the contract.<Cite source="lii-29-usc-159" />
-        The law forbids some abuses, such as a union refusing to process a grievance because an employee has criticized union officials.<Cite
-            source="nlrb-employer-union-obligations"
-        />
-        The case against exclusivity is that it can still be unfair: employees whose interests differ from the majority's, or from the union leadership's, are bound by the choices of the union meant to represent them, and they can't bargain for themselves or through another union instead.
-        Under laissez-faire bargaining, no procedure decides that one union speaks for everyone, and workers may bargain through the union they choose, or on their own.
     </p>
 
     <h4>Offshoring and automation</h4>
