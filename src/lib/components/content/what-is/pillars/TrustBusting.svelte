@@ -11,8 +11,21 @@
         The two halves depend on each other: a breakup makes room for rivals, and the rivals have to be allowed in.
     </p>
     <p>
-        The principle behind the breakup is one company, one job.
-        A company should be good at one function, instead of growing by absorbing its rivals or by expanding into one business after another.
+        The principle behind the breakup is one company, one job: a company should be good at one function.
+        Companies outgrow that in two main directions.
+    </p>
+    <ul class="list-disc">
+        <li>
+            <strong>Horizontal expansion</strong> is growth within the same business, by buying rivals or crowding them out, as when one company owns airports that would otherwise compete.
+            It leaves customers with nowhere else to go.
+        </li>
+        <li>
+            <strong>Vertical expansion</strong> is growth up or down the supply chain, as when a railroad owns the coal that it carries.
+            It gives a company control over something that its competitors need.
+        </li>
+    </ul>
+    <p>
+        A company can also branch out into businesses that have little to do with each other, and become a conglomerate.
         Amazon, for example, runs a marketplace, a cloud computing business called Amazon Web Services (AWS), and an artificial intelligence (AI) division.
         Under trust busting, those would be separate companies with separate leadership.
     </p>
@@ -63,7 +76,7 @@
     <h4>One company, one job</h4>
     <h5>When the owner competes with its customers</h5>
     <p>
-        The kitchen-tool seller's problem is older than the internet.
+        The kitchen-tool seller's problem comes from vertical expansion, and it is older than the internet.
         By 1900, a handful of railroads had captured the market for anthracite coal, controlling both the tracks and the coal.
         Independent coal companies had to ship on their rivals' trains, and found that the railroads wouldn't give them enough cars to get their coal to market.<Cite
             source="khan-2019-separation"
@@ -130,6 +143,7 @@
         That is why one company, one job calls for separate leadership and not only separate names.
     </p>
     <p>
+        Horizontal expansion calls for a different cut.
         A monopoly with only one job has no other business to separate, so it is split within its job.
         The Bell System's local telephone service became seven regional companies,<Cite source="crandall-2001-structural-remedies" />
         and three UK airports were split off from the company that owned seven.<Cite source="cma-2016-baa-evaluation" />
