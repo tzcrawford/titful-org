@@ -82,20 +82,18 @@ for (const article of articles) {
 			}
 		});
 
-		if (article.path.startsWith('pillars/')) {
-			test('its accordion row has a one-click button to the article once it is written', async ({ page }) => {
-				await page.goto('/');
-				const button = page.locator('#what-is').getByRole('link', { name: `Read article: ${article.title}`, exact: true });
-				if (notWrittenYet.includes(article.path)) {
-					await expect(button).toHaveCount(0);
-					return;
-				}
-				// The row is closed: nothing has to be opened first.
-				await button.click();
-				await expect(page).toHaveURL(new RegExp(`${route}$`));
-				await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.title);
-			});
-		}
+		test('the home page has a one-click button to the article once it is written', async ({ page }) => {
+			await page.goto('/');
+			const button = page.locator('#what-is').getByRole('link', { name: `Read article: ${article.title}`, exact: true });
+			if (notWrittenYet.includes(article.path)) {
+				await expect(button).toHaveCount(0);
+				return;
+			}
+			// Everything is closed: nothing has to be opened first.
+			await button.click();
+			await expect(page).toHaveURL(new RegExp(`${route}$`));
+			await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.title);
+		});
 
 		if (summarizedOnHomePage.includes(article.path)) {
 			test.describe('with JavaScript on', () => {

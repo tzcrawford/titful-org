@@ -1,4 +1,6 @@
 <script lang="ts">
+    import { resolve } from '$app/paths';
+    import ArticleButton from "$lib/components/ui-custom/ArticleButton.svelte"
     import SectionHeader from "$lib/components/ui-custom/SectionHeader.svelte"
     import SubSectionHeader from "$lib/components/ui-custom/SubSectionHeader.svelte"
     import CollapsibleSection from "$lib/components/ui-custom/CollapsibleSection.svelte"
@@ -20,7 +22,10 @@
                 description="Why the framework focuses on institutional rules rather than individual office-holders."
             />
         {/snippet}
-    
+        {#snippet action()}
+            <ArticleButton href={resolve('/background')} aria-label="Read article: Background">Read article</ArticleButton>
+        {/snippet}
+
         <Background />
     </CollapsibleSection>
 
