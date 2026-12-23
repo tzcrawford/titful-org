@@ -15,15 +15,16 @@ const onHomePage = (page: Page, article: Article) =>
 		? page.locator('[data-slot="collapsible-content"] .article-copy')
 		: page.locator(`section[id="${slugOf(article)}"]`);
 
-// Articles whose components are still empty shells. Remove an article from this list in the story that
+// Empty now that every article is written. An article added before its text goes here until the story that
 // writes it: from then on its route must show text.
-const notWrittenYet = ['pillars/trust-busting'];
+const notWrittenYet: string[] = [];
 
 // Written pillars whose home-page accordion shows a summary (pillars/summaries/) instead of the article.
 // Add a pillar here in the story that writes its article and summary.
 const summarizedOnHomePage = [
 	'pillars/transparency-rules',
 	'pillars/ip-abolition',
+	'pillars/trust-busting',
 	'pillars/full-reserve-banking',
 	'pillars/universal-basic-income',
 	'pillars/laissez-faire-bargaining'
@@ -69,6 +70,8 @@ for (const article of articles) {
 			const linked = await home
 				.locator('a[href]')
 				.evaluateAll((links) => links.map((link) => new URL((link as HTMLAnchorElement).href).pathname));
+			const hrefsOf = (links: Element[]) => links.map((link) => (link as HTMLAnchorElement).href);
+			const homeSources = await home.locator('a[href^="http"]').evaluateAll(hrefsOf);
 
 			await page.goto(route);
 			const routeText = squash(await page.locator('[data-testid="article"] .article-copy').textContent());
@@ -77,6 +80,8 @@ for (const article of articles) {
 			if (summarizedOnHomePage.includes(article.path)) {
 				expect(linked, `link to ${route} in the summary`).toContain(route);
 				expect(homeText.length, 'summary shorter than the article').toBeLessThan(routeText.length);
+				const references = await page.locator('li[id^="ref-"] a[href^="http"]').evaluateAll(hrefsOf);
+				for (const href of homeSources) expect(references, `source of the summary in References on ${route}`).toContain(href);
 			} else {
 				expect(routeText).toBe(homeText);
 			}

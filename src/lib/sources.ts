@@ -1568,6 +1568,345 @@ const sourceData = {
 		container: 'Harvard Law School Forum on Corporate Governance',
 		year: 2014,
 		url: 'https://corpgov.law.harvard.edu/2014/03/06/disappearing-small-ipo-and-lifecycle-of-small-firm/'
+	},
+	'kwon-ma-zimmermann-2024-concentration': {
+		authors: ['Kwon, S. Y.', 'Ma, Y.', 'Zimmermann, K.'],
+		title: '100 Years of Rising Corporate Concentration',
+		container: 'American Economic Review',
+		year: 2024,
+		volume: '114',
+		pages: '2111–2140',
+		url: 'https://www.aeaweb.org/doi/10.1257/aer.20220621'
+	},
+	'bfi-2023-rising-concentration': {
+		title: 'Economic Finding: 100 Years of Rising Corporate Concentration',
+		container: 'Becker Friedman Institute for Economics, University of Chicago',
+		year: 2023,
+		url: 'https://bfi.uchicago.edu/wp-content/uploads/2023/04/100-Years-of-Rising-Corporate-Concentrationv2.pdf'
+	},
+	'jacobs-2022-rising-concentration': {
+		authors: ['Jacobs, R.'],
+		title: 'Rising Corporate Concentration Continues a 100-Year Trend',
+		container: 'Chicago Booth Review',
+		year: 2022,
+		url: 'https://www.chicagobooth.edu/review/rising-corporate-concentration-continues-100-year-trend'
+	},
+	'grullon-larkin-michaely-2019-concentration': {
+		authors: ['Grullon, G.', 'Larkin, Y.', 'Michaely, R.'],
+		title: 'Are US Industries Becoming More Concentrated?',
+		container: 'Review of Finance',
+		year: 2019,
+		volume: '23',
+		pages: '697–743',
+		url: 'https://econpapers.repec.org/RePEc:oup:revfin:v:23:y:2019:i:4:p:697-743.'
+	},
+	'autor-patterson-van-reenen-2023-local-concentration': {
+		authors: ['Autor, D.', 'Patterson, C.', 'Van Reenen, J.'],
+		title: 'Local and National Concentration Trends in Jobs and Sales: The Role of Structural Transformation',
+		container: 'National Bureau of Economic Research, Working Paper 31130',
+		year: 2023,
+		url: 'https://www.nber.org/papers/w31130'
+	},
+	'rinz-2022-local-concentration': {
+		authors: ['Rinz, K.'],
+		title: 'Labor Market Concentration, Earnings, and Inequality',
+		container: 'Journal of Human Resources',
+		year: 2022,
+		volume: '57',
+		pages: 'S251–S283',
+		url: 'https://ideas.repec.org/a/uwp/jhriss/v57y2022isps251-s283.html'
+	},
+	'de-loecker-eeckhout-unger-2020-markups': {
+		authors: ['De Loecker, J.', 'Eeckhout, J.', 'Unger, G.'],
+		title: 'The Rise of Market Power and the Macroeconomic Implications',
+		container: 'Quarterly Journal of Economics',
+		year: 2020,
+		volume: '135',
+		pages: '561–644',
+		url: 'https://econpapers.repec.org/RePEc:oup:qjecon:v:135:y:2020:i:2:p:561-644'
+	},
+	'benkard-miller-yurukoglu-2026-markups': {
+		authors: ['Benkard, C. L.', 'Miller, N.', 'Yurukoglu, A.'],
+		title: 'The Rise of Market Power and the Macroeconomic Implications: Comment',
+		container: 'Stanford Graduate School of Business',
+		year: 2026,
+		url: 'https://web.stanford.edu/~lanierb/research/Compustat_Markups_2026_02.pdf'
+	},
+	'farronato-fradkin-mackay-2023-self-preferencing': {
+		authors: ['Farronato, C.', 'Fradkin, A.', 'MacKay, A.'],
+		title: 'Self-Preferencing at Amazon: Evidence from Search Rankings',
+		container: 'National Bureau of Economic Research, Working Paper 30894',
+		year: 2023,
+		url: 'https://www.nber.org/system/files/working_papers/w30894/w30894.pdf'
+	},
+	'zhu-liu-2018-competing-with-complementors': {
+		authors: ['Zhu, F.', 'Liu, Q.'],
+		title: 'Competing with Complementors: An Empirical Look at Amazon.com',
+		container: 'Strategic Management Journal',
+		year: 2018,
+		volume: '39',
+		pages: '2618–2642',
+		url: 'https://econpapers.repec.org/RePEc:bla:stratm:v:39:y:2018:i:10:p:2618-2642'
+	},
+	'lee-musolff-2026-platform-guided-search': {
+		authors: ['Lee, K. H.', 'Musolff, L.'],
+		title: 'Two-Sided Markets Shaped by Platform-Guided Search',
+		container: 'Econometrica',
+		year: 2026,
+		volume: '94',
+		pages: '2081–2115',
+		url: 'https://www.econometricsociety.org/publications/econometrica/2026/11/01/Two-Sided-Markets-Shaped-by-Platform-Guided-Search'
+	},
+	'cjeu-2024-google-shopping': {
+		title: 'Judgment of the Court in Case C-48/22 P, Google and Alphabet v Commission (Google Shopping)',
+		container: 'Court of Justice of the European Union, Press Release No 135/24',
+		year: 2024,
+		url: 'https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240135en.pdf'
+	},
+	'ec-2026-google-dma-fine': {
+		title: 'Commission fines Google €890 million for breaches of the Digital Markets Act',
+		container: 'European Commission',
+		year: 2026,
+		url: 'https://digital-strategy.ec.europa.eu/en/news/commission-fines-google-eu890-million-breaches-digital-markets-act'
+	},
+	'evans-kessides-1994-golden-rule': {
+		authors: ['Evans, W. N.', 'Kessides, I. N.'],
+		title: 'Living by the "Golden Rule": Multimarket Contact in the U.S. Airline Industry',
+		container: 'Quarterly Journal of Economics',
+		year: 1994,
+		volume: '109',
+		pages: '341–366',
+		url: 'https://ideas.repec.org/a/oup/qjecon/v109y1994i2p341-366..html'
+	},
+	'khan-2019-separation': {
+		authors: ['Khan, L. M.'],
+		title: 'The Separation of Platforms and Commerce',
+		container: 'Columbia Law Review',
+		year: 2019,
+		volume: '119',
+		url: 'https://columbialawreview.org/content/the-separation-of-platforms-and-commerce/'
+	},
+	'fed-bank-holding-company-act': {
+		title: 'Bank Holding Company Act of 1956',
+		container: 'Board of Governors of the Federal Reserve System',
+		url: 'https://www.federalreserve.gov/frrs/regulations/bank-holding-company-act-of-1956.htm'
+	},
+	'ec-2026-cloud-gatekeepers': {
+		title: "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+		container: 'European Commission, IP/26/2704',
+		year: 2026,
+		url: 'https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2704_en.pdf'
+	},
+	'cma-2026-cloud-business-software': {
+		title: 'CMA announces package of actions on business software and cloud services',
+		container: 'UK Competition and Markets Authority',
+		year: 2026,
+		url: 'https://www.gov.uk/government/news/cma-announces-package-of-actions-on-business-software-and-cloud-services'
+	},
+	'ftc-2025-ai-partnerships': {
+		title: 'FTC Issues Staff Report on AI Partnerships & Investments Study',
+		container: 'Federal Trade Commission',
+		year: 2025,
+		url: 'https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-issues-staff-report-ai-partnerships-investments-study'
+	},
+	'gutierrez-philippon-2019-free-entry': {
+		authors: ['Gutiérrez, G.', 'Philippon, T.'],
+		title: 'The Failure of Free Entry',
+		container: 'National Bureau of Economic Research, Working Paper 26001',
+		year: 2019,
+		url: 'https://www.nber.org/papers/w26001'
+	},
+	'white-house-2015-occupational-licensing': {
+		title: 'Occupational Licensing: A Framework for Policymakers',
+		container: 'The White House',
+		year: 2015,
+		url: 'https://obamawhitehouse.archives.gov/sites/default/files/docs/licensing_report_final_nonembargo.pdf'
+	},
+	'ftc-doj-2016-certificate-of-need': {
+		title: 'Joint Statement on Certificate-of-Need Laws and South Carolina House Bill 3250',
+		container: 'Federal Trade Commission and U.S. Department of Justice',
+		year: 2016,
+		url: 'https://www.ftc.gov/system/files/documents/advocacy_documents/joint-statement-federal-trade-commission-antitrust-division-u.s.department-justice-certificate-need-laws-south-carolina-house-bill-3250/160111ftc-doj-sclaw.pdf'
+	},
+	'johnson-shriver-goldberg-2023-gdpr': {
+		authors: ['Johnson, G. A.', 'Shriver, S. K.', 'Goldberg, S. G.'],
+		title: 'Privacy and Market Concentration: Intended and Unintended Consequences of the GDPR',
+		container: 'Management Science',
+		year: 2023,
+		volume: '69',
+		pages: '5695–5721',
+		url: 'https://pubsonline.informs.org/doi/10.1287/mnsc.2023.4709'
+	},
+	'watzinger-schnitzer-2022-bell-breakup': {
+		authors: ['Watzinger, M.', 'Schnitzer, M.'],
+		title: 'The Breakup of the Bell System and its Impact on US Innovation',
+		container: 'Centre for Economic Policy Research, Discussion Paper 17635',
+		year: 2022,
+		url: 'https://cepr.org/publications/dp17635'
+	},
+	'nrc-2006-telecommunications-research': {
+		title: 'Renewing U.S. Telecommunications Research',
+		container: 'National Academies Press',
+		year: 2006,
+		url: 'https://www.nationalacademies.org/read/11711/chapter/4'
+	},
+	'cma-2016-baa-breakup': {
+		title: 'CMA report shows benefits of BAA break-up',
+		container: 'UK Competition and Markets Authority',
+		year: 2016,
+		url: 'https://www.gov.uk/government/news/cma-report-shows-benefits-of-baa-break-up'
+	},
+	'cma-2016-baa-evaluation': {
+		title: "BAA airports: Evaluation of the Competition Commission's 2009 market investigation remedies",
+		container: 'UK Competition and Markets Authority',
+		year: 2016,
+		url: 'https://assets.publishing.service.gov.uk/media/57399d43ed915d152d00000b/evaluation_of_baa__market_investigation_remedies.pdf'
+	},
+	'crandall-2001-structural-remedies': {
+		authors: ['Crandall, R. W.'],
+		title: 'The Failure of Structural Remedies in Sherman Act Monopolization Cases',
+		container: 'AEI-Brookings Joint Center for Regulatory Studies, Working Paper 01-05',
+		year: 2001,
+		url: 'https://www.brookings.edu/wp-content/uploads/2016/06/03_monopoly_crandall.pdf'
+	},
+	'borenstein-bushnell-2015-electricity': {
+		authors: ['Borenstein, S.', 'Bushnell, J.'],
+		title: 'The U.S. Electricity Industry After 20 Years of Restructuring',
+		container: 'National Bureau of Economic Research, Working Paper 21113',
+		year: 2015,
+		url: 'https://www.nber.org/papers/w21113'
+	},
+	'us-v-microsoft-2001': {
+		title: 'United States v. Microsoft Corp., 253 F.3d 34',
+		container: 'U.S. Court of Appeals for the D.C. Circuit, via Justia',
+		year: 2001,
+		url: 'https://law.justia.com/cases/federal/appellate-courts/F3/253/34/576095/'
+	},
+	'diaz-2025-google-chrome': {
+		authors: ['Diaz, J.'],
+		title: 'In a major antitrust ruling, a judge lets Google keep Chrome but levies other penalties',
+		container: 'NPR',
+		year: 2025,
+		url: 'https://www.npr.org/2025/09/02/nx-s1-5478625/google-chrome-doj-antitrust-ruling'
+	},
+	'perlman-2026-dc-circuit-arguments': {
+		authors: ['Perlman, M.'],
+		title: 'DC Circ. Tees Up Google, Meta Cases For January Arguments',
+		container: 'Law360',
+		year: 2026,
+		url: 'https://www.law360.com/articles/2558630/dc-circ-tees-up-google-meta-cases-for-january-arguments'
+	},
+	'constantin-2026-google-ad-exchange': {
+		authors: ['Constantin, A. M.'],
+		title: 'A US court says Google keeps its ad exchange. The Commission said only a sale would work',
+		container: 'The Next Web',
+		year: 2026,
+		url: 'https://thenextweb.com/news/google-ad-exchange-no-divestiture-brinkema-ruling-eu-adtech-2-95bn-structural-remedy-dma'
+	},
+	'schiff-2026-google-ad-tech': {
+		authors: ['Schiff, A.'],
+		title: "The Court Just Unsealed Judge Brinkema's Remedies Decision In The Google Ad Tech Antitrust Case. Here's Your TL;DR",
+		container: 'AdExchanger',
+		year: 2026,
+		url: 'https://www.adexchanger.com/platforms/the-court-just-unsealed-judge-brinkemas-remedies-decision-in-the-google-ad-tech-antitrust-case-heres-your-tldr/'
+	},
+	'liu-stanfield-2025-presidential-ties': {
+		authors: ['Liu, C.', 'Stanfield, J.'],
+		title: 'Do Firms Use Connections to the President to Avoid Antitrust Scrutiny?',
+		container: 'ProMarket',
+		year: 2025,
+		url: 'https://www.promarket.org/2025/08/13/do-firms-use-connections-to-the-president-to-avoid-antitrust-scrutiny/'
+	},
+	'mehta-srinivasan-zhao-2020-merger-politics': {
+		authors: ['Mehta, M. N.', 'Srinivasan, S.', 'Zhao, W.'],
+		title: 'The Politics of M&A Antitrust',
+		container: 'Journal of Accounting Research',
+		year: 2020,
+		volume: '58',
+		pages: '5–53',
+		url: 'https://ideas.repec.org/a/bla/joares/v58y2020i1p5-53.html'
+	},
+	'fidrmuc-roosenboom-zhang-2018-merger-lobbying': {
+		authors: ['Fidrmuc, J. P.', 'Roosenboom, P.', 'Zhang, Q.'],
+		title: 'Antitrust merger review costs and acquirer lobbying',
+		container: 'Journal of Corporate Finance',
+		year: 2018,
+		volume: '51',
+		pages: '72–97',
+		url: 'https://repub.eur.nl/pub/107394'
+	},
+	'doj-ftc-2023-merger-guidelines': {
+		title: 'Merger Guidelines',
+		container: 'U.S. Department of Justice and Federal Trade Commission',
+		year: 2023,
+		url: 'https://www.justice.gov/d9/2023-12/2023%20Merger%20Guidelines.pdf'
+	},
+	'doj-2023-merger-guidelines-status': {
+		title: '2023 Merger Guidelines',
+		container: 'U.S. Department of Justice, Antitrust Division',
+		url: 'https://www.justice.gov/atr/2023-merger-guidelines'
+	},
+	'gross-lawson-2005-telecom-mergers': {
+		authors: ['Gross, G.', 'Lawson, S.'],
+		title: 'FCC OKs telecom mergers with conditions',
+		container: 'Computerworld',
+		year: 2005,
+		url: 'https://www.computerworld.com/article/1693495/fcc-oks-telecom-mergers-with-conditions.html'
+	},
+	'easterbrook-1984-limits-of-antitrust': {
+		authors: ['Easterbrook, F. H.'],
+		title: 'Limits of Antitrust',
+		container: 'Texas Law Review',
+		year: 1984,
+		volume: '63',
+		url: 'https://chicagounbound.uchicago.edu/journal_articles/1153'
+	},
+	'demsetz-1973-industry-structure': {
+		authors: ['Demsetz, H.'],
+		title: 'Industry Structure, Market Rivalry, and Public Policy',
+		container: 'Journal of Law and Economics',
+		year: 1973,
+		volume: '16',
+		pages: '1–9',
+		url: 'https://chicagounbound.uchicago.edu/jle/vol16/iss1/3/'
+	},
+	'peltzman-2019-demsetz': {
+		authors: ['Peltzman, S.'],
+		title: 'Sam Peltzman on Harold Demsetz',
+		container: 'UCLA Department of Economics',
+		year: 2019,
+		url: 'https://economics.ucla.edu/sam-peltzman-on-harold-demsetz'
+	},
+	'autor-dorn-katz-patterson-van-reenen-2017-superstar-firms': {
+		authors: ['Autor, D.', 'Dorn, D.', 'Katz, L. F.', 'Patterson, C.', 'Van Reenen, J.'],
+		title: 'The Fall of the Labor Share and the Rise of Superstar Firms',
+		container: 'National Bureau of Economic Research, Working Paper 23396',
+		year: 2017,
+		url: 'https://www.nber.org/papers/w23396'
+	},
+	'cowgill-prat-valletti-2024-political-power': {
+		authors: ['Cowgill, B.', 'Prat, A.', 'Valletti, T.'],
+		title: 'Political Power and Market Power',
+		container: 'National Bureau of Economic Research, Working Paper 33255',
+		year: 2024,
+		url: 'https://www.nber.org/papers/w33255'
+	},
+	'botosh-2020-israel-concentration-law': {
+		authors: ['Botosh, N.'],
+		title: 'A Description and Analysis of the Implementation of the Concentration Law and Its Economic Impact on the Israeli Economy',
+		container: 'Knesset Research and Information Center',
+		year: 2020,
+		url: 'https://m.knesset.gov.il/EN/activity/mmm/DescriptionandAnalysisConcentrationLaw.pdf'
+	},
+	'bundeskartellamt-sector-inquiries': {
+		title: 'Sector inquiries',
+		container: 'Bundeskartellamt',
+		url: 'https://www.bundeskartellamt.de/EN/Tasks/Sector_inquiries/Sector_inquiries_node.html'
+	},
+	'germany-gwb-32f': {
+		title: 'Gesetz gegen Wettbewerbsbeschränkungen (German Competition Act), § 32f',
+		container: 'Gesetze im Internet',
+		url: 'https://www.gesetze-im-internet.de/gwb/__32f.html'
 	}
 } satisfies Record<string, Source>;
 

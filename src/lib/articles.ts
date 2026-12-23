@@ -8,9 +8,8 @@ export type Article = {
 	description: string;
 };
 
-// Descriptions of articles that are still empty (see notWrittenYet in tests/article-routes.spec.ts) say only
-// what the part is; the article's own story replaces them. The titles match the accordion triggers in AcronymDetails.svelte, and each pillar's slug
-// is the id its component's <section> already carries.
+// The titles match the accordion triggers in AcronymDetails.svelte, and each pillar's slug is the id its
+// component's <section> already carries.
 export const articles: Article[] = [
 	{
 		path: 'background',
@@ -32,7 +31,8 @@ export const articles: Article[] = [
 	{
 		path: 'pillars/trust-busting',
 		title: 'Trust busting',
-		description: 'Trust busting, one of the six parts of TITFUL.'
+		description:
+			'Why monopolies should be broken up into companies with one job each, the barriers that protect them, and the strongest objection.'
 	},
 	{
 		path: 'pillars/full-reserve-banking',

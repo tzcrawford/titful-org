@@ -53,6 +53,7 @@ for (const article of articles) {
 		);
 		if (!inlineCitationsUntilConverted.includes(article.path)) {
 			expect(inline, `inline source links on ${route}; cite them with <Cite>`).toEqual([]);
+			expect(distinct, `sources cited on ${route}`).toBeGreaterThan(0);
 		}
 	});
 }
