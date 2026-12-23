@@ -2,10 +2,10 @@ import { test, expect } from '@playwright/test';
 import { panelFor } from './locators';
 import { openRoute, routes } from './routes';
 
-test.use({ viewport: { width: 375, height: 800 } });
-
-for (const route of routes) {
-	test(`${route} reads on a narrow screen without sideways scrolling`, async ({ page }) => {
+// A common phone, and the narrowest screen the heading sizes are set for.
+for (const [width, route] of [375, 320].flatMap((w) => routes.map((r) => [w, r] as const))) {
+	test(`${route} reads on a ${width}px screen without sideways scrolling`, async ({ page }) => {
+		await page.setViewportSize({ width, height: 800 });
 		await openRoute(page, route);
 		const overflow = () =>
 			page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);

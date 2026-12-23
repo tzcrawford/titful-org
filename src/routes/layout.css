@@ -225,20 +225,36 @@
         /*font-variant: small-caps;*/
         font-weight: 700;
         margin: 0.5em 0;
+        /* With a large browser font on a phone, a long word wraps instead of pushing the page sideways. */
+        overflow-wrap: break-word;
     }
+    /* Heading sizes grow from a 320px to a 1280px viewport. Each level stays at least 1.2 times the
+       next at 320px and 1.25 times at 1280px, checked by tests/typography.spec.ts. */
     h1 {
-        font-size: var(--text-4xl);
+        font-size: clamp(2.625rem, 2.25rem + 1.875vw, 3.75rem); /* 42px to 60px: "Transparency" has to fit at 320px */
+        line-height: 1.1;
         font-weight: 900;
     }
     h2 {
-        font-size: var(--text-3xl);
+        font-size: clamp(2.1875rem, 2rem + 0.9375vw, 2.75rem); /* 35px to 44px */
+        line-height: 1.2;
         font-weight: 800;
     }
     h3 {
-        font-size: var(--text-2xl);
+        font-size: clamp(1.8125rem, 1.7083rem + 0.5208vw, 2.125rem); /* 29px to 34px */
+        line-height: 1.25;
     }
     h4 {
-        font-size: var(--text-xl);
+        font-size: clamp(1.5rem, 1.4583rem + 0.2083vw, 1.625rem); /* 24px to 26px */
+        line-height: 1.3;
+    }
+    h5 {
+        font-size: 1.25rem; /* 20px */
+        line-height: 1.4;
+    }
+    h6 {
+        font-size: 1rem; /* 16px, the size of body text */
+        line-height: 1.5;
     }
 
     p {
@@ -441,11 +457,24 @@
     }
 
     .article-copy h4 {
-        @apply mt-8 mb-3 text-lg font-semibold tracking-tight text-foreground;
+        @apply mt-8 mb-3 font-semibold tracking-tight text-foreground;
     }
 
     .article-copy a {
         @apply font-medium text-primary underline decoration-primary/30 underline-offset-4 transition-colors hover:decoration-primary;
+    }
+
+    /* Links to other pages of this site stand out from references: superscripts (#ref-1) and links to
+       sources (https:). Match by exclusion, because server rendering writes page links relative
+       ("../pillars/trust-busting"), so they don't start with "/". */
+    .article-copy a[href]:not([href*=':'], [href^='#']) {
+        color: var(--color-hyperlink);
+        text-decoration-color: currentColor;
+    }
+    .article-copy a[href]:not([href*=':'], [href^='#']):hover {
+        /* Important: the accordion's own hover:text-foreground would turn page links near-black. */
+        color: var(--color-hyperlink-hover) !important;
+        text-decoration-thickness: 2px;
     }
 
     .article-copy ul,
