@@ -41,7 +41,8 @@
             source="fed-2023-svb-review"
         />
         Either one would have pressed the bank to act while there was still time.
-        Instead, a bank that could set off a panic was treated as one that couldn't, and most people learned of the danger only when it failed.
+        But the relaxed rules hadn't accounted for the chance that a bank of SVB's size could endanger the wider banking system,<Cite source="fed-2023-svb-review" />
+        and most people learned of the danger only when it failed.
     </p>
     <p>
         The same gap opens wherever power is hidden from the people it affects.
