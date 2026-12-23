@@ -108,12 +108,13 @@
     </p>
     <p>
         But the rules look at one company at a time, and a circle runs through several.
-        An enforcer can hold companies only to the rules as written, and as written, they leave gaps.
+        An enforcer can hold companies only to the rules as written, and rules written for one kind of deal miss the next.
     </p>
     <h5>Where the rules fall short</h5>
     <p>
         To judge the risk, an investor, a lender, or a pension fund needs to know who is exposed to whom.
-        Four gaps stand in the way:
+        The AI deals show several ways that the current rules can leave that question unanswered.
+        These are examples, not a full list:
     </p>
     <ul class="list-disc">
         <li>
@@ -172,35 +173,40 @@
     </ul>
     <h5>What should change</h5>
     <p>
-        Closing those gaps means building on the rules that exist, not starting over.
-        The SEC loosened two of them by its own rulemaking, and it can tighten them the same way.
+        The goal is broader than any one of these gaps.
+        Whatever form a deal takes, outsiders should be able to see who is exposed to whom and by how much, and someone should have the duty to act on it.
+        A rule that only lists today's arrangements invites companies to invent new ones, so the test should be the risk itself, not the label on the contract.
+    </p>
+    <p>
+        That means building on the rules that exist, not starting over.
+        Applied to the examples above, it could look like this:
     </p>
     <ul class="list-disc">
         <li>
             <strong>Name the customer.</strong>
-            Bring back the duty to name any customer that a company can't afford to lose, and apply it to revenue that is promised as well as revenue already earned.
+            The SEC could bring back the duty to name any customer that a company can't afford to lose, and apply it to revenue that is promised as well as revenue already earned.
         </li>
         <li>
             <strong>Put the exposures in one place.</strong>
-            Show guarantees, leases that haven't started, and possible losses from shared ventures in a single table beside the balance sheet, with who is on the other side of each.
+            Guarantees, leases that haven't started, and possible losses from shared ventures could appear in a single table beside the balance sheet, with who is on the other side of each.
         </li>
         <li>
             <strong>Show every tie to the same company together.</strong>
-            A company that invests in, lends to, or guarantees its own customer should report those ties alongside the sales that the customer brings in, even when its stake is small.
+            A company that invests in, lends to, or guarantees its own customer could be required to report those ties alongside the sales that the customer brings in, even when its stake is small.
         </li>
         <li>
             <strong>Reach the company in the middle.</strong>
-            A private company whose obligations could do serious harm to others should have to report those obligations.
+            A private company whose obligations could do serious harm to others could be required to report them.
             The test that counts shareholders is written into statute, so this one is up to Congress.
         </li>
         <li>
             <strong>Make someone add it up.</strong>
             These firms span so many industries and countries that it is hard for any single supervisor to monitor the risk.<Cite source="bis-2026-circular-ai" />
-            One supervisor should have the job of collecting the exposures, tracing them across companies, and acting when too much rests on one of them.
+            One supervisor could be given the job of collecting the exposures, tracing them across companies, and acting when too much rests on one of them.
         </li>
     </ul>
     <p>
-        The duty to report should grow with the size of the exposure, because the largest obligations are the ones that turn one firm's trouble into everyone's.
+        Whatever the details, the duty to report should grow with the size of the exposure, because the largest obligations are the ones that turn one firm's trouble into everyone's.
         None of this requires trade secrets.
         Exposures can be published in aggregate or after a lag.
         Live prices, firm by firm, are a different matter, because competitors can use them to coordinate, and transparency rules don't call for them.
