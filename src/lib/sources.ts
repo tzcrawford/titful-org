@@ -1243,6 +1243,83 @@ const sourceData = {
 		year: 2026,
 		url: 'https://www.everycrsreport.com/reports/IF13349.html'
 	},
+	'pwc-2025-guarantees': {
+		title: '23.6 Guarantees',
+		container: 'PwC, Financial statement presentation guide',
+		year: 2025,
+		url: 'https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_23_commitmen_US/236_guarantees_US.html'
+	},
+	'pwc-2025-vie-disclosure': {
+		title: '18.4 Variable interest entities (VIEs)',
+		container: 'PwC, Financial statement presentation guide',
+		year: 2025,
+		url: 'https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_18_consolida_US/184_variable_interes_US.html'
+	},
+	'usc-15-78m': {
+		title: '15 U.S. Code § 78m(j): Off-balance sheet transactions',
+		container: 'Legal Information Institute',
+		url: 'https://www.law.cornell.edu/uscode/text/15/78m'
+	},
+	'paul-weiss-2026-sec-ai': {
+		authors: ['Apps, A. M.', 'Carlin, J. P.', 'Huntington, D. S.', 'Richardson, I. C.', 'Goldstein, C. J.', 'Rebo, S.'],
+		title: 'Increased SEC Scrutiny of AI-Industry Relationship Risk Disclosures',
+		container: 'Paul, Weiss, Rifkind, Wharton & Garrison',
+		year: 2026,
+		url: 'https://www.paulweiss.com/insights/client-memos/increased-sec-scrutiny-of-ai-industry-relationship-risk-disclosures'
+	},
+	'pwc-2026-major-customers': {
+		title: '25.7 Segment disclosures',
+		container: 'PwC, Financial statement presentation guide',
+		year: 2026,
+		url: 'https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_25_segment_r_US/257a_segment_asu_23_07.html'
+	},
+	'ecfr-2020-item-101': {
+		title: '17 CFR 229.101 (Item 101), Description of business, as of October 1, 2020',
+		container: 'Electronic Code of Federal Regulations',
+		year: 2020,
+		url: 'https://www.ecfr.gov/on/2020-10-01/title-17/section-229.101'
+	},
+	'sec-2020-item-101': {
+		title: 'Modernization of Regulation S-K Items 101, 103, and 105',
+		container: 'U.S. Securities and Exchange Commission, Federal Register',
+		year: 2020,
+		url: 'https://www.federalregister.gov/documents/2020/10/08/2020-19182/modernization-of-regulation-s-k-items-101-103-and-105'
+	},
+	'pwc-2025-revenue-disclosures': {
+		title: '33.4 Revenue disclosures',
+		container: 'PwC, Financial statement presentation guide',
+		year: 2025,
+		url: 'https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/Chapter-33--Revenue-and-contract-costs/33-4-Revenue-disclosures-ASC-606.html'
+	},
+	'pwc-2024-primary-beneficiary': {
+		title: '5.1 Identifying the primary beneficiary of a VIE',
+		container: 'PwC, Consolidation guide',
+		year: 2024,
+		url: 'https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/consolidation_and_eq/consolidation_and_eq_US/chapter_5_identifying_the/5_1_identifying_the.html'
+	},
+	'sec-2021-mda': {
+		title: "Management's Discussion and Analysis, Selected Financial Data, and Supplementary Financial Information",
+		container: 'U.S. Securities and Exchange Commission, Federal Register',
+		year: 2021,
+		url: 'https://www.federalregister.gov/documents/2021/01/11/2020-26090/managements-discussion-and-analysis-selected-financial-data-and-supplementary-financial-information'
+	},
+	'pwc-2024-related-parties': {
+		title: '26.2 Related party scope and relevant guidance',
+		container: 'PwC, Financial statement presentation guide',
+		year: 2024,
+		url: 'https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_26_related_p_US/262_scope_and_releva_US.html'
+	},
+	'kpmg-2026-equity-method': {
+		title: 'Equity method of accounting: Executive summary',
+		container: 'KPMG',
+		year: 2026,
+		url: 'https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2026/equity-method-accounting-executive-summary.pdf'
+	},
+	'usc-15-78l': {
+		title: '15 U.S. Code § 78l(g): Registration requirements for securities',
+		container: 'Legal Information Institute',
+		url: 'https://www.law.cornell.edu/uscode/text/15/78l'
+	},
 	'meta-2026-10q': {
 		title: 'Meta Platforms, Inc., Form 10-Q for the quarter ended September 30, 2026',
 		container: 'U.S. Securities and Exchange Commission, EDGAR',

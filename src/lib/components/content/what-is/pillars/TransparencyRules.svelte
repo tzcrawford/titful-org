@@ -96,40 +96,112 @@
             source="boe-2026-financial-stability-report"
         />
     </p>
-    <h5>What the filings leave out</h5>
+    <h5>What the law already requires</h5>
     <p>
-        To judge that risk, an investor, a lender, or a pension fund needs to know who is exposed to whom.
-        Public filings answer in fragments:
+        Public companies in the United States have to disclose a great deal, and much of what is known about these deals comes from their filings.
+        A company must report the most that it could lose on a guarantee, even when it thinks that paying out is unlikely,<Cite source="pwc-2025-guarantees" />
+        and the most that it could lose on a venture that it shares with others.<Cite source="pwc-2025-vie-disclosure" />
+        Since 2002, the law has also called for every material off-balance-sheet arrangement to be disclosed.<Cite source="usc-15-78m" />
+        The Securities and Exchange Commission (SEC) enforces those rules, and in October 2026 its enforcement director said that it is examining what AI companies disclose.<Cite
+            source="paul-weiss-2026-sec-ai"
+        />
+    </p>
+    <p>
+        But the rules look at one company at a time, and a circle runs through several.
+        An enforcer can hold companies only to the rules as written, and as written, they leave gaps.
+    </p>
+    <h5>Where the rules fall short</h5>
+    <p>
+        To judge the risk, an investor, a lender, or a pension fund needs to know who is exposed to whom.
+        Four gaps stand in the way:
     </p>
     <ul class="list-disc">
         <li>
-            <strong>The customer goes unnamed.</strong>
-            Oracle reported $664 billion in contracted future revenue as of August 31, 2026, and its filing for that quarter never names OpenAI.<Cite
+            <strong>A major customer can go unnamed.</strong>
+            Accounting rules make a company say when a single customer brings in 10% or more of its revenue, but not who that customer is.<Cite
+                source="pwc-2026-major-customers"
+            />
+            The SEC used to require such a customer's name if losing it would do the company serious harm.<Cite source="ecfr-2020-item-101" />
+            In 2020, it replaced that rule with a general duty to describe any material dependence on customers, which leaves the company to judge whether to name them.<Cite
+                source="sec-2020-item-101"
+            />
+            For revenue that is promised but not yet earned, the accounting rules ask for the total and the timing, not for who promised it.<Cite
+                source="pwc-2025-revenue-disclosures"
+            />
+            So Oracle could report $664 billion in contracted future revenue as of August 31, 2026, without naming OpenAI in that quarter's filing,<Cite
                 source="oracle-2026-10q"
             />
-            OpenAI has committed $317 billion to Oracle, the Congressional Research Service reported in November 2026.<Cite source="crs-2026-circular-finance" />
-            A reader of the filing alone wouldn't learn how much of Oracle's future rests on one customer.
+            though OpenAI has committed $317 billion to it, as the Congressional Research Service reported in November 2026.<Cite
+                source="crs-2026-circular-finance"
+            />
         </li>
         <li>
-            <strong>The liability sits off the balance sheet.</strong>
-            Meta reports, as of September 30, 2026, up to $68.4 billion of possible losses from data-center ventures that its balance sheet doesn't include.<Cite
+            <strong>A large exposure can stay off the balance sheet.</strong>
+            A company counts a shared venture's debts as its own only if it has the power to direct the venture's main activities as well as a significant share of the gains or losses.<Cite
+                source="pwc-2024-primary-beneficiary"
+            />
+            If it carries the risk without that power, the debts stay off its books.
+            Meta reports, as of September 30, 2026, up to $68.4 billion of possible losses from data-center ventures that it doesn't consolidate, and it records no liability for its guarantees to them because it judges a payout not probable.<Cite
                 source="meta-2026-10q"
             />
-            Anyone who judges the company by what it owns and owes would miss them.
+            The rules did get that figure published, but in the notes.
+            The SEC used to require a separate section on off-balance-sheet arrangements, and since 2021 it has let companies work them into a broader discussion instead.<Cite
+                source="sec-2021-mda"
+            />
+            As with SVB, the risk is on record but missing from the number that people look at first.
         </li>
         <li>
-            <strong>The supplier stands behind the customer.</strong>
-            In August 2026, Nvidia gave guarantees capped at $105 billion to support leases for OpenAI,<Cite source={['nvidia-2026-10q', 'snider-2026-nvidia-guarantee']} />
-            a customer in which it had also, as reported in February 2026, invested $30 billion.<Cite source="toms-hardware-2026-openai-round" />
-            The guarantee and the investment are reported separately, and it takes both to see the circle.
+            <strong>Two ties to one company don't have to be shown together.</strong>
+            Dealings with a company that counts as a related party must be disclosed as such,<Cite source="pwc-2024-related-parties" />
+            but a stake below 20% is generally presumed too small to give an investor significant influence.<Cite source="kpmg-2026-equity-method" />
+            In August 2026, Nvidia gave guarantees capped at $105 billion to support leases for its customer OpenAI,<Cite
+                source={['nvidia-2026-10q', 'snider-2026-nvidia-guarantee']}
+            />
+            and it had also, as reported in February 2026, invested $30 billion in OpenAI.<Cite source="toms-hardware-2026-openai-round" />
+            The filing that discloses the guarantees doesn't name the investment,<Cite source="nvidia-2026-10q" />
+            so it takes a press report to see the circle.
+        </li>
+        <li>
+            <strong>The company in the middle may not report at all.</strong>
+            A company has to file public reports once it sells shares to the public or enough people hold them, such as 2,000 holders of record,<Cite
+                source="usc-15-78l"
+            />
+            not once enough other companies depend on it.
+            Many of the AI firms in these arrangements are private and may disclose little.<Cite source="bis-2026-circular-ai" />
         </li>
     </ul>
-    <h5>What companies should disclose</h5>
+    <h5>What should change</h5>
     <p>
-        The answer is to disclose exposures: guarantees, lease commitments, and how much of a company's business or credit rests on a single counterparty.
-        Those are the obligations that turn one firm's trouble into everyone's, and the duty to report them should grow with their size.
+        Closing those gaps means building on the rules that exist, not starting over.
+        The SEC loosened two of them by its own rulemaking, and it can tighten them the same way.
     </p>
+    <ul class="list-disc">
+        <li>
+            <strong>Name the customer.</strong>
+            Bring back the duty to name any customer that a company can't afford to lose, and apply it to revenue that is promised as well as revenue already earned.
+        </li>
+        <li>
+            <strong>Put the exposures in one place.</strong>
+            Show guarantees, leases that haven't started, and possible losses from shared ventures in a single table beside the balance sheet, with who is on the other side of each.
+        </li>
+        <li>
+            <strong>Show every tie to the same company together.</strong>
+            A company that invests in, lends to, or guarantees its own customer should report those ties alongside the sales that the customer brings in, even when its stake is small.
+        </li>
+        <li>
+            <strong>Reach the company in the middle.</strong>
+            A private company whose obligations could do serious harm to others should have to report those obligations.
+            The test that counts shareholders is written into statute, so this one is up to Congress.
+        </li>
+        <li>
+            <strong>Make someone add it up.</strong>
+            These firms span so many industries and countries that it is hard for any single supervisor to monitor the risk.<Cite source="bis-2026-circular-ai" />
+            One supervisor should have the job of collecting the exposures, tracing them across companies, and acting when too much rests on one of them.
+        </li>
+    </ul>
     <p>
+        The duty to report should grow with the size of the exposure, because the largest obligations are the ones that turn one firm's trouble into everyone's.
+        None of this requires trade secrets.
         Exposures can be published in aggregate or after a lag.
         Live prices, firm by firm, are a different matter, because competitors can use them to coordinate, and transparency rules don't call for them.
     </p>

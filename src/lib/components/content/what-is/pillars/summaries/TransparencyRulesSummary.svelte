@@ -15,6 +15,12 @@
         <a href="https://www.bis.org/publications/bulletin-137-circular-relationships-among-ai-firms.pdf">the seller is paying for part of its own demand</a>.
         If the revenue doesn't follow, the losses could spread, and the Federal Reserve warns that the largest technology firms' exposure to a downturn
         <a href="https://www.federalreserve.gov/publications/files/financial-stability-report-20261113.pdf">"may be substantially larger than suggested by their on-balance-sheet liabilities"</a>.
+        Today's rules require companies to disclose a good deal, but they still let one
+        <a href="https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_25_segment_r_US/257a_segment_asu_23_07.html">leave a major customer unnamed</a>,
+        and they don't show how the ties add up.
+        Transparency rules would close those gaps.
+    </p>
+    <p>
         The same reasoning reaches the central bank's private deliberations, the anonymous money behind campaigns, and the companies that collect data on people who can't realistically opt out.
     </p>
     <p>
