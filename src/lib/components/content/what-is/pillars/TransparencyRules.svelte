@@ -35,21 +35,25 @@
         One bank's bad bets had become everyone's problem.
     </p>
     <p>
-        The rules had stopped asking the question that mattered.
-        In 2019, the Federal Reserve relaxed its requirements for banks of SVB's size.
+        The losses behind the panic had been building for a year, but the figure meant to show the bank's strength left them out.
+        In 2019, the Federal Reserve had relaxed its requirements for banks of SVB's size.
         Under the earlier rules, SVB would have had to count losses on part of its securities against its capital, and it would have fallen short of a liquidity requirement months before the run.<Cite
             source="fed-2023-svb-review"
         />
-        A bank that could set off a panic was treated as one that couldn't.
+        Either one would have pressed the bank to act while there was still time.
+        Instead, a bank that could set off a panic was treated as one that couldn't, and most people learned of the danger only when it failed.
     </p>
     <p>
-        The same gap opens wherever power is hidden from the people it affects: companies whose debts are tangled together, a central bank that deliberates in private, donors who fund campaigns without a name, and firms that collect data on people who never hear how it's used.
+        The same gap opens wherever power is hidden from the people it affects.
+        It starts with companies whose debts are tangled together, where the next SVB could be building.
+        It continues with the central bank that steps in when such risks go bad, and with the donors who help choose the politicians in charge of both.
+        It ends closest to home, with the companies that collect data on nearly everyone.
     </p>
     <p>
-        Being made to disclose has a cost too, and that is why the rule scales.
-        Privacy is worth protecting, so giving it up needs a reason, and the reason is what an actor can do to other people.
-        A bank whose failure would spread has given the public that reason.
-        Someone going about their own life hasn't.
+        In each case, the reason to demand disclosure is what an actor can do to other people.
+        That is why the rule scales.
+        A bank whose failure would spread has given the public a reason to look inside, and the more damage it could do, the stronger the reason.
+        Where there is no such power, there is nothing for the public to check, and privacy wins by default.
     </p>
 
     <h4>Hidden risk: AI circular investment</h4>
@@ -110,6 +114,7 @@
             Meta reports, as of September 30, 2026, up to $68.4 billion of possible losses from data-center ventures that its balance sheet doesn't include.<Cite
                 source="meta-2026-10q"
             />
+            Anyone who judges the company by what it owns and owes would miss them.
         </li>
         <li>
             <strong>The supplier stands behind the customer.</strong>
@@ -134,7 +139,7 @@
         That is as much economic power as any institution in the country holds, so it owes the public a matching account.
     </p>
     <p>
-        A mandated look inside has worked before.
+        A mandated look inside has worked before: it found a problem, and most of the fixes followed.
         After the 2008 crisis, Congress ordered a one-time audit of the Fed's emergency lending.
         The auditors found that most of the related contracts had been awarded without competition, and they made seven recommendations.
         Six have been implemented, and as of November 2026 one remains open.<Cite source="gao-2011-fed-emergency-assistance" />
@@ -162,7 +167,8 @@
 
     <h4>Hidden influence: political money</h4>
     <p>
-        Voters are also asked to judge power that they can't see.
+        Congress writes the rules for banks, AI companies, and the Fed itself, so it matters who pays to put its members there.
+        Often, voters can't find out.
         Dark money is political spending by groups that don't reveal their donors, and both parties benefit from it.
         The Brennan Center, which favors disclosure, counts almost $2 billion of it in the 2024 election, and most of the traceable part backed Democrats.<Cite
             source="weiner-2025-dark-money"
@@ -173,17 +179,16 @@
         They measure different things, but groups on opposite sides of the debate agree that more than $1 billion arrived without a name on it.
         The same rule should apply whichever side the money helps.
     </p>
-    <h5>Why size matters if speech is a right</h5>
+    <h5>One test for every donor</h5>
     <p>
-        Giving to a cause is a form of speech, and the right to speak doesn't depend on how much money someone has.
-        So it's fair to ask why a large donor should be named when a small one isn't.
-    </p>
-    <p>
-        Disclosure isn't a limit on speech.
+        Giving to a cause is a form of speech, and the right to speak is the same for everyone, however much money they have.
+        Naming the largest donors is consistent with that right, because disclosure doesn't limit speech.
         A named donor can still give and say as much as before, and in <em>Citizens United</em>, the decision that freed corporate political spending, eight of the nine justices upheld disclosure as "the less-restrictive alternative to more comprehensive speech regulations".<Cite
             source="citizens-united-2010"
         />
-        But it is still a burden.
+    </p>
+    <p>
+        Disclosure is still a burden.
         The Supreme Court said in <em>Buckley v. Valeo</em> that compelled disclosure "can seriously infringe on privacy of association and belief".<Cite
             source="buckley-1976"
         />
@@ -206,9 +211,9 @@
         />
     </p>
     <p>
-        So small donors don't have a stronger right to speak.
-        Everyone gets the same test, whether the public's reason to know outweighs the burden, and a large gift meets it where a small one doesn't.
-        The line is also drawn around the gift, not the person: a billionaire's $50 donation stays as private as anyone else's.
+        Weighing the public's reason to know against the burden is one test, applied to everyone.
+        A large gift meets it and a small one doesn't, not because one donor has more rights than the other, but because one gift has more power over other people.
+        The line is drawn around the gift, not the person: a billionaire's $50 donation stays as private as anyone else's.
     </p>
     <p>
         The current rules get this backward.
@@ -238,10 +243,11 @@
 
     <h4>Hidden collection: data and AI training</h4>
     <p>
-        With data, the view runs the wrong way: companies see a great deal about people, and people see little about what companies do with it.
+        In the other fields, the public can't see the powerful.
+        With data, the powerful can also see the public: companies learn a great deal about people, who see little of what is done with it.
     </p>
     <p>
-        The easy answer is that anyone who objects can decline.
+        In principle, anyone who objects can decline.
         In practice, declining means giving up much of ordinary life.
         The Supreme Court said in 2018 that carrying a cell phone is "indispensable to participation in modern society", and that a phone creates a record of its location with no action by its owner "beyond powering up".<Cite
             source="carpenter-2018"
@@ -252,6 +258,7 @@
             source="pew-2019-privacy"
         />
         Consent means little when the alternative is not taking part.
+        A company that people can't avoid holds power over them, whether or not they ever agreed to it, and that is what makes its use of their data a matter for the public.
     </p>
     <h5>Knowing comes first</h5>
     <p>
@@ -291,7 +298,8 @@
     <h4>Drawing the line</h4>
     <p>
         Each of these fields needs a line between those who must disclose and those who needn't.
-        That isn't a new problem, and the law already draws such lines by size or risk:
+        That isn't a new problem.
+        The law already draws such lines, and each one asks more of whoever could do more harm or hold more sway:
     </p>
     <ul class="list-disc">
         <li>
