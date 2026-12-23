@@ -313,8 +313,52 @@
         and in 1982 the Court applied it to the Socialist Workers Party, whose members had been fired from their jobs and watched by the FBI.<Cite
             source="brown-socialist-workers-1982"
         />
-        That exemption stays.
-        The Court has also struck down California's demand that charities hand over the names of their major donors, because it collected far more than the state's reason justified.<Cite
+    </p>
+    <p>
+        An exemption like that can be stretched.
+        Powerful donors get criticized too, and if criticism were enough to qualify, the exemption would swallow the rule.
+        Justice Antonin Scalia drew the distinction in 2010: "harsh criticism, short of unlawful action, is a price our people have traditionally been willing to pay for self-governance".<Cite
+            source="doe-v-reed-scalia-2010"
+        />
+        In practice, three limits have kept the exemption narrow:
+    </p>
+    <ul class="list-disc">
+        <li>
+            <strong>It takes evidence.</strong>
+            <em>Buckley</em> refused to exempt every small party automatically.<Cite source="buckley-1976" />
+            In <em>Citizens United</em>, the group behind the case didn't qualify, because it had disclosed its donors for years and couldn't point to any retaliation.<Cite
+                source="citizens-united-2010-opinion"
+            />
+        </li>
+        <li>
+            <strong>It weighs power.</strong>
+            In 2009, a federal court declined to shield donors to Proposition 8, California's ban on same-sex marriage.
+            It found the harassment less severe than in earlier cases, and their position far stronger: they had raised millions of dollars and won over seven million voters, "a far cry" from a socialist party with sixty members in its state.<Cite
+                source="protectmarriage-2009"
+            />
+            An appeals court later ended the case without settling whether those donors could qualify.<Cite source="protectmarriage-2014" />
+        </li>
+        <li>
+            <strong>It runs out.</strong>
+            The Federal Election Commission extended the Socialist Workers Party's exemption for a few years at a time, looked for new evidence of harassment each time, and still required the party to keep records and file reports.<Cite
+                source="fec-2013-swp"
+            />
+            In 2017, the commissioners couldn't agree to extend it again.<Cite source="fec-2017-digest" />
+        </li>
+    </ul>
+    <p>
+        The opposite worry is that those limits are too tight.
+        The Proposition 8 court was shown evidence of a death threat, and of a restaurant manager who took leave from her job after her $100 donation led to protests and a boycott.<Cite
+            source="protectmarriage-2009"
+        />
+        An exemption that has to be argued for comes too late for someone like her.
+        What protects ordinary donors is a higher line, so that their names are never published in the first place.
+        The exemption is for a rarer case: a gift large enough to matter, given to a cause unpopular enough to put the donor in danger.
+        Transparency rules would keep it on those terms, as a narrow protection that has to be proven and renewed.
+    </p>
+    <p>
+        The same balance applies outside of campaigns.
+        The Court has struck down California's demand that charities hand over the names of their major donors, because it collected far more than the state's reason justified.<Cite
             source="afpf-v-bonta-2021"
         />
         Transparency rules are meant for political money with real influence, not for lists of everyone who gives to anything.

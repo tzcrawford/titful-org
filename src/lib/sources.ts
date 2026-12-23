@@ -1419,6 +1419,42 @@ const sourceData = {
 		year: 2010,
 		url: 'https://www.law.cornell.edu/supct/html/08-205.ZS.html'
 	},
+	'citizens-united-2010-opinion': {
+		title: 'Citizens United v. Federal Election Commission, opinion of the Court',
+		container: 'Supreme Court of the United States, via Legal Information Institute',
+		year: 2010,
+		url: 'https://www.law.cornell.edu/supct/html/08-205.ZO.html'
+	},
+	'doe-v-reed-scalia-2010': {
+		title: 'Doe v. Reed, Justice Scalia, concurring in the judgment',
+		container: 'Supreme Court of the United States, via Legal Information Institute',
+		year: 2010,
+		url: 'https://www.law.cornell.edu/supct/html/09-559.ZC4.html'
+	},
+	'protectmarriage-2009': {
+		title: 'ProtectMarriage.com v. Bowen, No. 2:09-cv-00058, memorandum and order',
+		container: 'U.S. District Court for the Eastern District of California, via Justia',
+		year: 2009,
+		url: 'https://cases.justia.com/federal/district-courts/california/caedce/2:2009cv00058/186477/88/0.pdf'
+	},
+	'protectmarriage-2014': {
+		title: 'ProtectMarriage.com v. Bowen, No. 11-17884',
+		container: 'U.S. Court of Appeals for the Ninth Circuit',
+		year: 2014,
+		url: 'https://cdn.ca9.uscourts.gov/datastore/opinions/2014/05/20/11-17884.pdf'
+	},
+	'fec-2013-swp': {
+		title: 'AO 2012-38: Socialist Workers Party',
+		container: 'Federal Election Commission',
+		year: 2013,
+		url: 'https://www.fec.gov/updates/ao-2012-38-socialist-workers-party'
+	},
+	'fec-2017-digest': {
+		title: 'Week of April 17 – April 21, 2017',
+		container: 'Federal Election Commission, Weekly Digest',
+		year: 2017,
+		url: 'https://www.fec.gov/updates/week-april-17-april-21-2017'
+	},
 	'afpf-v-bonta-2021': {
 		title: 'Americans for Prosperity Foundation v. Bonta',
 		container: 'Supreme Court of the United States',
