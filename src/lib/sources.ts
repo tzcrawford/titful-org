@@ -1274,6 +1274,26 @@ const sourceData = {
 		year: 2023,
 		url: 'https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf'
 	},
+	'treasury-2023-joint-statement': {
+		title: 'Joint Statement by the Department of the Treasury, Federal Reserve, and FDIC',
+		container: 'U.S. Department of the Treasury',
+		year: 2023,
+		url: 'https://home.treasury.gov/news/press-releases/jy1337'
+	},
+	'carpenter-2018': {
+		title: 'Carpenter v. United States',
+		container: 'Supreme Court of the United States, via Legal Information Institute',
+		year: 2018,
+		url: 'https://www.law.cornell.edu/supremecourt/text/16-402'
+	},
+	'pew-2019-privacy': {
+		authors: ['Auxier, B.', 'Rainie, L.', 'Anderson, M.', 'Perrin, A.', 'Kumar, M.', 'Turner, E.'],
+		title:
+			'Americans and Privacy: Concerned, Confused and Feeling Lack of Control Over Their Personal Information',
+		container: 'Pew Research Center',
+		year: 2019,
+		url: 'https://www.pewresearch.org/internet/2019/11/15/americans-and-privacy-concerned-confused-and-feeling-lack-of-control-over-their-personal-information/'
+	},
 	'gao-2011-fed-emergency-assistance': {
 		title:
 			'Federal Reserve System: Opportunities Exist to Strengthen Policies and Processes for Managing Emergency Assistance',
@@ -1296,19 +1316,6 @@ const sourceData = {
 		container: 'LSE USAPP blog',
 		year: 2017,
 		url: 'https://blogs.lse.ac.uk/usappblog/2017/02/20/enhancing-the-feds-transparency-didnt-hurt-its-deliberations'
-	},
-	'howe-2026-trump-v-cook': {
-		authors: ['Howe, A.'],
-		title: 'Court prevents Trump from firing Fed governor',
-		container: 'SCOTUSblog',
-		year: 2026,
-		url: 'https://www.scotusblog.com/2026/06/court-prevents-trump-from-firing-fed-governor/'
-	},
-	'boston-globe-2026-cook': {
-		title: 'Trump administration moves ahead with efforts to fire Federal Reserve governor Lisa Cook',
-		container: 'Boston Globe',
-		year: 2026,
-		url: 'https://www.bostonglobe.com/2026/08/07/business/trump-federal-reserve-lisa-cook-fire/'
 	},
 	'howe-2026-cook-committee': {
 		authors: ['Howe, A.'],
@@ -1377,13 +1384,6 @@ const sourceData = {
 		container: 'Knight First Amendment Institute at Columbia University',
 		year: 2026,
 		url: 'https://knightcolumbia.org/cases/xai-v-bonta'
-	},
-	'edpb-2024-consent-or-pay': {
-		title:
-			'Opinion 08/2024 on Valid Consent in the Context of Consent or Pay Models Implemented by Large Online Platforms',
-		container: 'European Data Protection Board',
-		year: 2024,
-		url: 'https://www.edpb.europa.eu/system/files/2024-04/edpb_opinion_202408_consentorpay_en.pdf'
 	},
 	'ec-2025-dma-apple-meta': {
 		title: 'Commission finds Apple and Meta in breach of the Digital Markets Act',

@@ -9,10 +9,10 @@
         By this, we mean mandated transparency in a number of fields:
     </p>
     <ul class="list-disc">
-        <li>Government operations, like policies in the alphabet agencies, and the decisions behind them. That includes the central bank, elections, and committees that meet behind closed doors.</li>
         <li>How money is spent or invested by publicly traded companies. This is especially in response to circular investment among AI companies.</li>
-        <li>How data is sourced and used in systems like artificial intelligence, surveillance, and social media.</li>
+        <li>Government operations, like policies in the alphabet agencies, and the decisions behind them. That includes the central bank, elections, and committees that meet behind closed doors.</li>
         <li>Who pays for political campaigns and ballot initiatives.</li>
+        <li>How data is sourced and used in systems like artificial intelligence, surveillance, and social media.</li>
     </ul>
     <p>
         We think this is a very popular political position among most people, so it does not require as much argument here.
@@ -20,50 +20,302 @@
     </p>
     <p>
         One rule runs through all of these fields: disclosure scales with power, and with the risk an actor imposes on others.
-        A bank whose failure would spread, a company whose guarantees reach across an industry, or a donor who can move an election owes the public an account.
-        Private people don't, and they keep their privacy.
-    </p>
-    <p>
-        Disclosure works when someone with power must act on it: a supervisor, an auditor, a court, or a voter.
+        It works when someone with power must act on it: a supervisor, an auditor, a court, or a voter.
         Publishing a fact and hoping isn't enough, so transparency rules pair disclosure with consequences.
     </p>
 
-    <h4>The principle is already law</h4>
+    <h4>Why it matters</h4>
     <p>
-        Rules that scale with size aren't a new idea.
-        Disclosure, and the oversight built on it, already grows with size or risk in one field after another:
+        People carry risks that they didn't take and can't see.
+        In March 2023, depositors pulled more than $40 billion out of Silicon Valley Bank (SVB) in a single day, and the bank failed the next.<Cite
+            source="fed-2023-svb-review"
+        />
+        The panic threatened other banks, and the families and businesses that depend on them for credit,<Cite source="fed-2023-svb-review" />
+        so the federal government stepped in to protect every depositor.<Cite source="treasury-2023-joint-statement" />
+        One bank's bad bets had become everyone's problem.
+    </p>
+    <p>
+        The rules had stopped asking the question that mattered.
+        In 2019, the Federal Reserve relaxed its requirements for banks of SVB's size.
+        Under the earlier rules, SVB would have had to count losses on part of its securities against its capital, and it would have fallen short of a liquidity requirement months before the run.<Cite
+            source="fed-2023-svb-review"
+        />
+        A bank that could set off a panic was treated as one that couldn't.
+    </p>
+    <p>
+        The same gap opens wherever power is hidden from the people it affects: companies whose debts are tangled together, a central bank that deliberates in private, donors who fund campaigns without a name, and firms that collect data on people who never hear how it's used.
+    </p>
+    <p>
+        Being made to disclose has a cost too, and that is why the rule scales.
+        Privacy is worth protecting, so giving it up needs a reason, and the reason is what an actor can do to other people.
+        A bank whose failure would spread has given the public that reason.
+        Someone going about their own life hasn't.
+    </p>
+
+    <h4>Hidden risk: AI circular investment</h4>
+    <p>
+        Suppose a chip maker invests in an AI company, and the AI company spends the money on the chip maker's chips.
+        The chip maker reports a sale, the AI company looks well funded, and both appear to be growing.
+        But the seller paid for part of its own demand.
+        That is circular financing: one company supports another on the expectation that the money comes back as purchases.<Cite
+            source="crs-2026-circular-finance"
+        />
+    </p>
+    <p>
+        The support can also be a promise.
+        An AI company borrows to buy chips, and the chips are the collateral for the loan.
+        The chip maker guarantees the lender that the chips will hold a certain value, so the loan goes through and the chips get sold.
+        The Federal Reserve's November 2026 Financial Stability Report describes both arrangements, often used together.<Cite
+            source="fed-2026-financial-stability-report"
+        />
+    </p>
+    <p>
+        Suppliers finance customers in many industries, and it can work well.
+        It depends on customers outside the circle eventually paying enough to support it.
+        If they don't, the chip maker is hit from several sides at once: its stake loses value, its sales fall, and its guarantees come due just when it is least able to pay.<Cite
+            source="bis-2026-circular-ai"
+        />
+        In the telecom boom of the late 1990s, equipment makers such as Lucent and Nortel financed the network operators that bought from them.
+        When the operators' revenue fell short, the equipment makers lost both the loans and the sales.<Cite source="bis-2026-circular-ai" />
+    </p>
+    <p>
+        The losses wouldn't stay inside the industry.
+        Mutual funds, pension funds, and insurance companies hold most of the debt on the largest technology firms' books.<Cite
+            source="fed-2026-financial-stability-report"
+        />
+        The Fed notes that those firms "may absorb losses in the event of a future downturn, mitigating their effects on the rest of the financial system", but also that their "economic exposure to such a downturn may be substantially larger than suggested by their on-balance-sheet liabilities".<Cite
+            source="fed-2026-financial-stability-report"
+        />
+        That is a risk, not a forecast.
+        The trouble is that outsiders can't tell how large it is: the Bank of England calls AI financing "increasingly complex, circular and opaque".<Cite
+            source="boe-2026-financial-stability-report"
+        />
+    </p>
+    <h5>What the filings leave out</h5>
+    <p>
+        To judge that risk, an investor, a lender, or a pension fund needs to know who is exposed to whom.
+        Public filings answer in fragments:
+    </p>
+    <ul class="list-disc">
+        <li>
+            <strong>The customer goes unnamed.</strong>
+            Oracle reported $664 billion in contracted future revenue as of August 31, 2026, and its filing for that quarter never names OpenAI.<Cite
+                source="oracle-2026-10q"
+            />
+            OpenAI has committed $317 billion to Oracle, the Congressional Research Service reported in November 2026.<Cite source="crs-2026-circular-finance" />
+            A reader of the filing alone wouldn't learn how much of Oracle's future rests on one customer.
+        </li>
+        <li>
+            <strong>The liability sits off the balance sheet.</strong>
+            Meta reports, as of September 30, 2026, up to $68.4 billion of possible losses from data-center ventures that its balance sheet doesn't include.<Cite
+                source="meta-2026-10q"
+            />
+        </li>
+        <li>
+            <strong>The supplier stands behind the customer.</strong>
+            In August 2026, Nvidia gave guarantees capped at $105 billion to support leases for OpenAI,<Cite source={['nvidia-2026-10q', 'snider-2026-nvidia-guarantee']} />
+            a customer in which it had also, as reported in February 2026, invested $30 billion.<Cite source="toms-hardware-2026-openai-round" />
+            The guarantee and the investment are reported separately, and it takes both to see the circle.
+        </li>
+    </ul>
+    <h5>What companies should disclose</h5>
+    <p>
+        The answer is to disclose exposures: guarantees, lease commitments, and how much of a company's business or credit rests on a single counterparty.
+        Those are the obligations that turn one firm's trouble into everyone's, and the duty to report them should grow with their size.
+    </p>
+    <p>
+        Exposures can be published in aggregate or after a lag.
+        Live prices, firm by firm, are a different matter, because competitors can use them to coordinate, and transparency rules don't call for them.
+    </p>
+
+    <h4>Hidden decisions: the central bank</h4>
+    <p>
+        When private risks go bad, the Federal Reserve is often the one that steps in, and it chooses whom to rescue and on what terms.
+        That is as much economic power as any institution in the country holds, so it owes the public a matching account.
+    </p>
+    <p>
+        A mandated look inside has worked before.
+        After the 2008 crisis, Congress ordered a one-time audit of the Fed's emergency lending.
+        The auditors found that most of the related contracts had been awarded without competition, and they made seven recommendations.
+        Six have been implemented, and as of November 2026 one remains open.<Cite source="gao-2011-fed-emergency-assistance" />
+    </p>
+    <p>
+        The usual worry is that officials who know they're being watched will stop speaking freely.
+        The Federal Open Market Committee (FOMC), which sets interest rates, has released transcripts of its meetings since a decision in 1993,<Cite
+            source="gardner-woolley-2017-fomc"
+        />
+        so the worry can be tested.
+        One study finds that members conformed more afterward but were also more disciplined, and its measure of influence suggests that discipline dominates.<Cite
+            source="hansen-mcmahon-prat-2018-fomc"
+        />
+        Another finds that who led the committee mattered more than transparency did.<Cite source="gardner-woolley-2017-fomc" />
+        The case for opening the Fed's deliberations is that the gain outweighs the cost.
+    </p>
+    <p>
+        Transparency isn't political control.
+        An audit shows the public what the Fed did; firing its governors changes what it does next.
+        The president has tried to fire Governor Lisa Cook, and as of October 2026 she remained in office while the dispute continued.<Cite
+            source="howe-2026-cook-committee"
+        />
+        Transparency rules ask for the audit, not the firing.
+    </p>
+
+    <h4>Hidden influence: political money</h4>
+    <p>
+        Voters are also asked to judge power that they can't see.
+        Dark money is political spending by groups that don't reveal their donors, and both parties benefit from it.
+        The Brennan Center, which favors disclosure, counts almost $2 billion of it in the 2024 election, and most of the traceable part backed Democrats.<Cite
+            source="weiner-2025-dark-money"
+        />
+        The Institute for Free Speech, which opposes much campaign regulation, published figures showing about $1.3 billion from undisclosed sources going to super PACs alone.<Cite
+            source="ifs-2025-braseth-report"
+        />
+        They measure different things, but groups on opposite sides of the debate agree that more than $1 billion arrived without a name on it.
+        The same rule should apply whichever side the money helps.
+    </p>
+    <h5>Why size matters if speech is a right</h5>
+    <p>
+        Giving to a cause is a form of speech, and the right to speak doesn't depend on how much money someone has.
+        So it's fair to ask why a large donor should be named when a small one isn't.
+    </p>
+    <p>
+        Disclosure isn't a limit on speech.
+        A named donor can still give and say as much as before, and in <em>Citizens United</em>, the decision that freed corporate political spending, eight of the nine justices upheld disclosure as "the less-restrictive alternative to more comprehensive speech regulations".<Cite
+            source="citizens-united-2010"
+        />
+        But it is still a burden.
+        The Supreme Court said in <em>Buckley v. Valeo</em> that compelled disclosure "can seriously infringe on privacy of association and belief".<Cite
+            source="buckley-1976"
+        />
+        A burden on speech needs a reason, and that holds for every donor, large or small.
+    </p>
+    <p>
+        The reason is what the money can buy.
+        <em>Buckley</em> upheld disclosure because it shows voters which interests a candidate is likely to serve, and because it deters corruption "by exposing large contributions" to the light.<Cite
+            source="buckley-1976"
+        />
+        That reason grows with the gift.
+        A donor who pays for much of a campaign can expect a candidate to listen, and the voters who have to live with the result deserve to know.
+        Nobody buys a senator with $250.
+    </p>
+    <p>
+        The burden doesn't shrink along with the gift.
+        A boss or a neighbor can punish someone for a $250 donation as easily as for a much larger one, and a person with less money has less protection when it happens.
+        <em>Buckley</em> saw this too: even as it upheld a $100 line, it warned that people who give small amounts are "likely to be especially sensitive" to disclosure, and that low lines "may well discourage participation by some citizens in the political process".<Cite
+            source="buckley-1976"
+        />
+    </p>
+    <p>
+        So small donors don't have a stronger right to speak.
+        Everyone gets the same test, whether the public's reason to know outweighs the burden, and a large gift meets it where a small one doesn't.
+        The line is also drawn around the gift, not the person: a billionaire's $50 donation stays as private as anyone else's.
+    </p>
+    <p>
+        The current rules get this backward.
+        Large donors can hide behind groups, while federal campaigns must report the name, address, occupation, and employer of anyone who gives more than $200 in a year,<Cite
+            source="fec-recording-receipts"
+        />
+        and the Federal Election Commission publishes it online.<Cite source="vandewalker-2026-disclosure" />
+        That line was set in 1980 and would be more than $800 in 2026 dollars,<Cite source="vandewalker-2026-disclosure" />
+        so it should rise.
+    </p>
+    <h5>Large gifts, vulnerable donors</h5>
+    <p>
+        Amount alone doesn't settle who is powerful.
+        A donor can give a large sum to an unpopular cause and be the vulnerable one.
+        <em>Buckley</em> left room for an exemption where there is "a reasonable probability" that disclosure would bring "threats, harassment, or reprisals",<Cite
+            source="buckley-1976"
+        />
+        and in 1982 the Court applied it to the Socialist Workers Party, whose members had been fired from their jobs and watched by the FBI.<Cite
+            source="brown-socialist-workers-1982"
+        />
+        That exemption stays.
+        The Court has also struck down California's demand that charities hand over the names of their major donors, because it collected far more than the state's reason justified.<Cite
+            source="afpf-v-bonta-2021"
+        />
+        Transparency rules are meant for political money with real influence, not for lists of everyone who gives to anything.
+    </p>
+
+    <h4>Hidden collection: data and AI training</h4>
+    <p>
+        With data, the view runs the wrong way: companies see a great deal about people, and people see little about what companies do with it.
+    </p>
+    <p>
+        The easy answer is that anyone who objects can decline.
+        In practice, declining means giving up much of ordinary life.
+        The Supreme Court said in 2018 that carrying a cell phone is "indispensable to participation in modern society", and that a phone creates a record of its location with no action by its owner "beyond powering up".<Cite
+            source="carpenter-2018"
+        />
+        The same goes for the accounts that people need to find work, bank, or keep in touch.
+        Each one comes with terms that can be accepted or refused but not negotiated, and refusing enough of them means dropping out.
+        In a 2019 survey, about six in ten American adults said it isn't possible to go through daily life without companies or the government collecting data about them.<Cite
+            source="pew-2019-privacy"
+        />
+        Consent means little when the alternative is not taking part.
+    </p>
+    <h5>Knowing comes first</h5>
+    <p>
+        People can't object to a use of their data that they don't know about, and AI training is a use that few could have expected when they posted a photo or wrote a review.
+        Two laws now require AI developers to say what they trained on.
+        The European Union requires a public summary of training content, and began enforcing that rule on August 2, 2026.<Cite source="ec-2026-ai-act-enforcement" />
+        California's AB 2013 requires documentation of training data, including whether it contains personal information.<Cite source="caidp-ab-2013" />
+        The AI company xAI is challenging the California law, and as of November 2026 the appeals court had not ruled.<Cite source="knight-2026-xai-v-bonta" />
+    </p>
+    <h5>Being able to refuse comes next</h5>
+    <p>
+        Being told that data is taken doesn't help someone who can't refuse, and a notice can be built to get a yes.
+        In a 2020 study of consent pop-ups on popular UK websites, removing the opt-out button from the first page raised consent by more than 20 percentage points.<Cite
+            source="nouwens-2020-dark-patterns"
+        />
+        So disclosure needs rules behind it that make refusal possible:
+    </p>
+    <ul class="list-disc">
+        <li>
+            <strong>A real alternative.</strong>
+            In 2025, the European Commission fined Meta €200 million for making users choose between tracking and a fee, with no version that used less personal data.<Cite
+                source="ec-2025-dma-apple-meta"
+            />
+            Meta is contesting the fine in court, as of November 2026.<Cite source="mlex-2025-meta-dma-challenge" />
+        </li>
+        <li>
+            <strong>A right to deletion.</strong>
+            California residents can file one request that reaches more than 600 data brokers, and since August 1, 2026, the brokers must delete what isn't exempt.<Cite
+                source="calprivacy-2026-drop"
+            />
+        </li>
+    </ul>
+    <p>
+        Both let people take part without handing over everything.
+    </p>
+
+    <h4>Drawing the line</h4>
+    <p>
+        Each of these fields needs a line between those who must disclose and those who needn't.
+        That isn't a new problem, and the law already draws such lines by size or risk:
     </p>
     <ul class="list-disc">
         <li>
             <strong>AI developers.</strong>
-            California's SB 53 requires every developer of a frontier model, one trained with more than 10²⁶ operations, to publish a transparency report.
-            Developers with more than $500 million in annual revenue must also publish a framework for managing catastrophic risks,<Cite source="fpf-2025-sb-53" />
-            and they face penalties of up to $1 million per violation.<Cite source="ca-bpc-22757-15" />
+            California's SB 53 requires a transparency report from every developer of a frontier model, one trained with more than 100 septillion (10<sup>26</sup>) computing operations.
+            Developers with more than $500 million in annual revenue must also publish a plan for managing catastrophic risks,<Cite source="fpf-2025-sb-53" />
+            and they face penalties if they don't comply.<Cite source="ca-bpc-22757-15" />
         </li>
         <li>
             <strong>Public companies.</strong>
-            Section 404(b) of the Sarbanes-Oxley Act (SOX) has an outside auditor attest to a company's financial controls, and smaller reporting companies with under $100 million in revenue are exempt.<Cite
+            The Sarbanes-Oxley Act (SOX) has an outside auditor check a company's financial controls, and smaller reporting companies with under $100 million in revenue are exempt.<Cite
                 source="sec-2020-accelerated-filer"
             />
         </li>
         <li>
             <strong>The largest banks.</strong>
-            Global systemically important banks are scored on size, interconnectedness, complexity, and similar measures, and a higher score means a larger capital surcharge.<Cite
+            The banks whose failure would do the most damage are scored on size, interconnectedness, and complexity, and a higher score means that they must hold more capital.<Cite
                 source="berry-khan-rezende-2020-gsib"
             />
         </li>
         <li>
-            <strong>Campaign donors.</strong>
-            Federal committees must record the name, address, occupation, and employer of anyone who gives more than $200 in a year,<Cite
-                source="fec-recording-receipts"
-            />
-            and the Federal Election Commission publishes those records on its website.<Cite source="vandewalker-2026-disclosure" />
-        </li>
-        <li>
             <strong>Political advertisers.</strong>
-            Arizona voters passed Proposition 211, the Voters' Right to Know Act, in 2022.<Cite source="azcourts-2026-prop-211" />
-            It covers groups that spend more than $50,000 on campaign media in statewide races, or $25,000 in others.<Cite source="ars-16-971" />
-            The Arizona Supreme Court rejected the broad challenge to it in June 2026 and sent one narrower free speech claim back to the trial court.<Cite
+            Arizona's Voters' Right to Know Act, or Proposition 211, applies only to groups whose spending on campaign media passes a set amount.<Cite source="ars-16-971" />
+            In June 2026, the Arizona Supreme Court rejected the broad challenge to it and sent one narrower free speech claim back to the trial court.<Cite
                 source="azcourts-2026-prop-211"
             />
         </li>
@@ -73,203 +325,25 @@
     </p>
     <h5>Gaming the line</h5>
     <p>
-        Any threshold invites gaming.
-        After SOX, companies bunched just under the $75 million public float where key parts of the law begin; the effect was modest and concentrated in 2003–2009.<Cite
-            source="dharmapala-2023-bunching"
-        />
-        The largest banks shrink their derivatives books in the fourth quarter, the quarter that sets their surcharge.<Cite
+        Any line invites gaming, and there are two common ways to do it.
+        One is to duck under it when it counts.
+        The largest banks shrink their derivatives books in the fourth quarter, the quarter that sets their capital requirement,<Cite
             source="berry-khan-rezende-2020-gsib"
         />
-        Political money passes through one group on its way to another: the Campaign Legal Center, which favors disclosure, reported in 2019 that some groups' only disclosed donors were other dark money groups.<Cite
-            source="fischer-christ-2019-dark-money"
+        and after SOX, some companies kept their size just below the point where key parts of the law begin, though the effect was modest.<Cite
+            source="dharmapala-2023-bunching"
         />
-    </p>
-    <p>
-        Two fixes answer this.
-        One is averaging: a Federal Reserve proposal described in March 2026 would score banks on daily or monthly averages, to reduce the incentive to adjust balance sheets at year-end.<Cite
+        The fix is averaging: a Federal Reserve proposal described in March 2026 would score banks on daily or monthly averages instead of a single date.<Cite
             source="bowman-2026-capital-rules"
         />
-        The other is tracing.
-        Under Proposition 211, a donor of more than $5,000 must, when asked, name the people behind any original contribution of more than $2,500, and donors get 21 days to opt out before their money pays for campaign media.<Cite
+    </p>
+    <p>
+        The other is to stand behind someone else.
+        The Campaign Legal Center, which favors disclosure, reported in 2019 that some political groups' only disclosed donors were other dark money groups.<Cite
+            source="fischer-christ-2019-dark-money"
+        />
+        The fix is tracing: under Proposition 211, a large donor must, when asked, name the people the money originally came from, and donors get 21 days to opt out before their money pays for campaign media.<Cite
             source="ars-16-972"
-        />
-    </p>
-
-    <h4>AI circular investment</h4>
-    <p>
-        AI companies invest in each other, buy from each other, and guarantee each other's obligations.
-        The Federal Reserve's November 2026 Financial Stability Report describes chip makers guaranteeing the value of the chips that secure their customers' loans, with large technology firms adding equity stakes on top, and calls the result a "circular financing" dynamic.<Cite
-            source="fed-2026-financial-stability-report"
-        />
-        The report notes that the largest technology firms "may absorb losses in the event of a future downturn, mitigating their effects on the rest of the financial system".<Cite
-            source="fed-2026-financial-stability-report"
-        />
-        It also warns that these firms' "economic exposure to such a downturn may be substantially larger than suggested by their on-balance-sheet liabilities".<Cite
-            source="fed-2026-financial-stability-report"
-        />
-    </p>
-    <p>
-        Other official sources see the same problem.
-        A bulletin from the Bank for International Settlements (BIS), whose views are its authors' own, finds that from 2021 to 2025, 55.2% of incoming investment in AI firms came from other AI firms, and calls these circular arrangements "opaque, making monitoring and supervision difficult".<Cite
-            source="bis-2026-circular-ai"
-        />
-        The Bank of England's November 2026 report calls AI financing "increasingly complex, circular and opaque".<Cite
-            source="boe-2026-financial-stability-report"
-        />
-        None of them forecasts a crash.
-        They describe a risk: if AI revenue disappoints, losses could travel along links that outsiders can't see.
-    </p>
-    <h5>What the filings leave out</h5>
-    <p>
-        Oracle reported $664 billion in contracted future revenue as of August 31, 2026, and its filing for that quarter never names OpenAI,<Cite source="oracle-2026-10q" />
-        which, the Congressional Research Service reported in November 2026, has committed $317 billion to Oracle for computing power.<Cite source="crs-2026-circular-finance" />
-        Meta reports up to $68.4B of possible losses from data-center ventures it keeps off its balance sheet,<Cite source="meta-2026-10q" />
-        and Nvidia has given guarantees capped at $105B to support leases for its customer OpenAI.<Cite
-            source={['nvidia-2026-10q', 'snider-2026-nvidia-guarantee']}
-        />
-        Meta's figure is as of September 30, 2026, and Nvidia gave its guarantees in August 2026.
-        Nvidia has also, as reported in February 2026, put $30 billion into OpenAI itself.<Cite source="toms-hardware-2026-openai-round" />
-    </p>
-    <p>
-        As reported, then, a supplier owns part of its customer and backs that customer's leases, and the customer plans to run on the supplier's chips.<Cite
-            source="crs-2026-circular-finance"
-        />
-        Some of this is disclosed, one filing at a time and in different terms.
-        An investor, a lender, or a pension fund has to assemble the picture alone, and the part that matters most, who is exposed to whom, is the part left out.
-    </p>
-
-    <h4>What companies should disclose</h4>
-    <p>
-        The answer is to disclose exposures: guarantees, lease commitments, and how much of a company's business or credit rests on a single counterparty.
-        Those are the obligations that turn one firm's trouble into everyone's, and the duty to report them should grow with their size.
-    </p>
-    <p>
-        Exposures can be published in aggregate or after a lag.
-        Live prices, firm by firm, are a different matter, because competitors can use them to coordinate, and transparency rules don't call for them.
-    </p>
-    <p>
-        Silicon Valley Bank (SVB) shows what happens when the rules scale the wrong way.
-        In 2019, the Federal Reserve relaxed its requirements for banks of SVB's size.
-        Its own review found that under the earlier rules, SVB would have had to count unrealized losses on part of its securities, and its regulatory capital would have been $1.9 billion lower in December 2022.<Cite
-            source="fed-2023-svb-review"
-        />
-        SVB would also have had to meet a full liquidity requirement, and it would have fallen about 9% short in December 2022 and, by the review's estimate, about 17% short in February 2023, the month before the run.<Cite source="fed-2023-svb-review" />
-        The review concludes that the changes "combined to create a weaker regulatory framework for a firm like SVBFG", the bank's parent.<Cite
-            source="fed-2023-svb-review"
-        />
-        The rules had treated a bank that could set off a panic as one that couldn't.
-    </p>
-
-    <h4>The central bank</h4>
-    <p>
-        The Federal Reserve holds as much economic power as any institution in the country, so it owes the public a matching account.
-        A mandated look inside has worked before.
-        After the 2008 crisis, the Dodd-Frank Act ordered a one-time audit of the Fed's emergency lending.
-        The auditors found that the loans peaked at more than $1 trillion and that most of the related contracts were awarded without competition, and they made seven recommendations.
-        Six have been implemented, and as of November 2026 one remains open.<Cite source="gao-2011-fed-emergency-assistance" />
-    </p>
-    <p>
-        The case for opening the Fed's deliberations is that the gain outweighs the cost.
-        The Federal Open Market Committee (FOMC), which sets interest rates, adopted the release of its meeting transcripts in 1993.<Cite
-            source="gardner-woolley-2017-fomc"
-        />
-        One study of the transcripts finds that members were more disciplined afterward and also conformed more, and its measure of influence suggests that discipline dominates.<Cite
-            source="hansen-mcmahon-prat-2018-fomc"
-        />
-        Another finds that who led the committee, not transparency, had the greatest effect on how members deliberated.<Cite
-            source="gardner-woolley-2017-fomc"
-        />
-    </p>
-    <p>
-        Transparency isn't political control.
-        An audit shows the public what the Fed did; firing its governors changes what it does next.
-        In June 2026, the Supreme Court ruled 5–4 that Governor Lisa Cook keeps her seat while she challenges the president's attempt to fire her.<Cite
-            source="howe-2026-trump-v-cook"
-        />
-        A new effort to remove her began in August.<Cite source="boston-globe-2026-cook" />
-        As of October 2026, when a committee was named to investigate her, Cook remained in office while the dispute continued.<Cite
-            source="howe-2026-cook-committee"
-        />
-        Transparency rules ask for the audit, not the firing.
-    </p>
-
-    <h4>Political money</h4>
-    <p>
-        The courts have already drawn most of this line.
-        In <em>Buckley v. Valeo</em>, the Supreme Court upheld campaign disclosure because it deters corruption "by exposing large contributions" to the light.<Cite
-            source="buckley-1976"
-        />
-        In <em>Citizens United</em>, the decision that freed corporate political spending, eight of the nine justices still upheld disclosure, calling it "the less-restrictive alternative to more comprehensive speech regulations".<Cite
-            source="citizens-united-2010"
-        />
-        And in <em>Americans for Prosperity Foundation v. Bonta</em>, the Court struck down California's demand that charities hand over the names of their major donors, because it burdened those donors' rights and wasn't narrowly tailored to an important government interest.<Cite
-            source="afpf-v-bonta-2021"
-        />
-        Targeted disclosure of large political money stands, and blanket collection falls.
-    </p>
-    <h5>Dark money</h5>
-    <p>
-        Dark money is political spending by groups that don't reveal their donors, and both parties benefit from it.
-        The Brennan Center, which favors disclosure, reports almost $2 billion of it in the 2024 election and calls that an undercount; most of the traceable part backed Democrats.<Cite
-            source="weiner-2025-dark-money"
-        />
-        The Institute for Free Speech, which opposes much campaign regulation, published figures showing that super PACs alone took in about $1.3 billion from undisclosed sources in the same cycle.<Cite
-            source="ifs-2025-braseth-report"
-        />
-        The two measure different things, and by either one more than $1 billion arrived without a name on it.
-        The same rule should apply whichever side the money helps.
-    </p>
-    <h5>Small donors</h5>
-    <p>
-        While the largest donors hide, small ones are listed in public.
-        The $200 line was set in 1980 and would be more than $800 in 2026 dollars.<Cite source="vandewalker-2026-disclosure" />
-        Even the Brennan Center argues that public disclosure should focus on large donors.<Cite source="vandewalker-2026-disclosure" />
-        The line should rise, because someone who gives a little over $200 holds no power over a candidate, and the public gains little from their name and address.
-    </p>
-    <p>
-        Amount alone doesn't settle who is powerful.
-        A donor can give a large sum to an unpopular cause and be the vulnerable one.
-        The law already has an answer: <em>Buckley</em> left room for an exemption where there is "a reasonable probability" that disclosure would bring "threats, harassment, or reprisals",<Cite
-            source="buckley-1976"
-        />
-        and in 1982 the Court applied it to the Socialist Workers Party, whose members had been fired from their jobs and watched by the FBI.<Cite
-            source="brown-socialist-workers-1982"
-        />
-        That exemption stays.
-    </p>
-
-    <h4>Data and AI training</h4>
-    <p>
-        People can't object to a use of their data that they don't know about, so disclosure comes first.
-        The European Union requires providers of general-purpose AI models to publish a summary of the content they trained on, and it began enforcing that rule on August 2, 2026.<Cite
-            source="ec-2026-ai-act-enforcement"
-        />
-        California's AB 2013 requires developers of public generative AI to publish documentation of their training data, including its sources and whether it contains personal information.<Cite
-            source="caidp-ab-2013"
-        />
-        The AI company xAI is challenging that law, and as of November 2026 the appeals court had heard the case but not ruled.<Cite source="knight-2026-xai-v-bonta" />
-        A lower court declined to block the law in the meantime.<Cite source="caidp-ab-2013" />
-    </p>
-    <p>
-        Disclosure is the first step here, not the whole fix.
-        Being told that data is taken doesn't help someone who can't refuse.
-        In a 2020 study of consent pop-ups on popular UK websites, only 11.8% met minimal requirements based on European law, and removing the opt-out button from the first page raised consent by more than 20 percentage points.<Cite
-            source="nouwens-2020-dark-patterns"
-        />
-    </p>
-    <p>
-        What changed coerced collection was substantive rules.
-        One is a real alternative.
-        The European Data Protection Board said in 2024 that large platforms, in most cases, can't get valid consent by offering only a choice between tracking and a fee.<Cite
-            source="edpb-2024-consent-or-pay"
-        />
-        In 2025, the European Commission fined Meta €200 million for a model that offered exactly that choice, with no version that used less personal data;<Cite
-            source="ec-2025-dma-apple-meta"
-        />
-        Meta is contesting the fine in court, as of November 2026.<Cite source="mlex-2025-meta-dma-challenge" />
-        Another is a right to deletion.
-        California residents can file one request that reaches more than 600 data brokers, and since August 1, 2026, the brokers must match it against their records and delete what isn't exempt.<Cite
-            source="calprivacy-2026-drop"
         />
     </p>
 
