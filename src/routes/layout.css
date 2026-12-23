@@ -466,12 +466,13 @@
 
     /* Links to other pages of this site stand out from references: superscripts (#ref-1) and links to
        sources (https:). Match by exclusion, because server rendering writes page links relative
-       ("../pillars/trust-busting"), so they don't start with "/". */
-    .article-copy a[href]:not([href*=':'], [href^='#']) {
+       ("../pillars/trust-busting"), so they don't start with "/".
+       ArticleButton is left out: it has the greys of the site's controls. */
+    .article-copy a[href]:not([href*=':'], [href^='#'], [data-slot='article-button']) {
         color: var(--color-hyperlink);
         text-decoration-color: currentColor;
     }
-    .article-copy a[href]:not([href*=':'], [href^='#']):hover {
+    .article-copy a[href]:not([href*=':'], [href^='#'], [data-slot='article-button']):hover {
         /* Important: the accordion's own hover:text-foreground would turn page links near-black. */
         color: var(--color-hyperlink-hover) !important;
         text-decoration-thickness: 2px;

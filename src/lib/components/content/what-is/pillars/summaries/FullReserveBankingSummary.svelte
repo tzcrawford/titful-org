@@ -1,5 +1,6 @@
 <script lang="ts">
     import { resolve } from '$app/paths';
+    import ArticleButton from '$lib/components/ui-custom/ArticleButton.svelte';
 </script>
 
 <!-- The home-page accordion's summary of FullReserveBanking.svelte. Every claim here is in the article. -->
@@ -31,6 +32,6 @@
         as of November 2026.
     </p>
     <p>
-        <a href={resolve('/pillars/full-reserve-banking')}>Read the full article</a>
+        <ArticleButton href={resolve('/pillars/full-reserve-banking')}>Read the full article</ArticleButton>
     </p>
 </section>

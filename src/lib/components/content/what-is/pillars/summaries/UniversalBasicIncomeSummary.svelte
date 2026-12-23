@@ -1,5 +1,6 @@
 <script lang="ts">
     import { resolve } from '$app/paths';
+    import ArticleButton from '$lib/components/ui-custom/ArticleButton.svelte';
 </script>
 
 <!-- The home-page accordion's summary of UniversalBasicIncome.svelte. Every claim here is in the article. -->
@@ -24,6 +25,6 @@
         The amount, how health coverage fits in, how the clawback is collected, and which programs it replaces are left open.
     </p>
     <p>
-        <a href={resolve('/pillars/universal-basic-income')}>Read the full article</a>
+        <ArticleButton href={resolve('/pillars/universal-basic-income')}>Read the full article</ArticleButton>
     </p>
 </section>

@@ -1,5 +1,6 @@
 <script lang="ts">
     import { resolve } from '$app/paths';
+    import ArticleButton from '$lib/components/ui-custom/ArticleButton.svelte';
 </script>
 
 <!-- The home-page accordion's summary of LaissezFaireBargaining.svelte. Every claim here is in the article. -->
@@ -21,6 +22,6 @@
         It also removes the machinery on both sides, the rules that favor employers as well as those that bind them, so leverage reflects real market power.
     </p>
     <p>
-        <a href={resolve('/pillars/laissez-faire-bargaining')}>Read the full article</a>
+        <ArticleButton href={resolve('/pillars/laissez-faire-bargaining')}>Read the full article</ArticleButton>
     </p>
 </section>

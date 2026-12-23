@@ -97,6 +97,7 @@ const copyLinks = (page: Page) =>
 			return {
 				name: `"${link.textContent?.trim()}" (${href})`,
 				hostname,
+				button: (link as HTMLElement).dataset.slot === 'article-button',
 				toPage: origin === location.origin && !href.startsWith('#'),
 				color,
 				underline: textDecorationColor
@@ -114,6 +115,11 @@ for (const route of routes) {
 			// The style is decided from the href, so an absolute URL would make a page link look like a reference.
 			expect(link.hostname, `${link.name}: link to site pages with resolve()`).not.toMatch(/(^|\.)titful\.org$/);
 			const [color, underline] = await rgbaOf(page, [link.color, link.underline]);
+			// ArticleButton is styled like the site's grey controls instead.
+			if (link.button) {
+				expect(Math.max(...color.slice(0, 3)) - Math.min(...color.slice(0, 3)), `grey text of ${link.name}`).toBeLessThan(40);
+				continue;
+			}
 			expect(show(color), `color of ${link.name}`).toBe(show(link.toPage ? blue : nearBlack));
 			if (link.toPage) expect(show(underline), `underline of ${link.name}`).toBe(show(blue));
 			else expect(underline[3], `faint underline of ${link.name}`).toBeCloseTo(0.3, 1);
@@ -126,13 +132,16 @@ for (const route of ['/', '/pillars/ip-abolition']) {
 	test(`a page link on ${route} stays apart from references while hovered`, async ({ page }) => {
 		await openRoute(page, route);
 		const links = await copyLinks(page);
-		expect(links.some((link) => link.toPage), 'page links').toBe(true);
+		expect(links.some((link) => link.toPage && !link.button), 'page links').toBe(true);
 		expect(links.some((link) => !link.toPage), 'references').toBe(true);
 
-		if (route === '/') await page.getByRole('button', { name: 'Intellectual property abolition' }).click();
-		const link = page.locator('main .article-copy a[href*="pillars/"]:visible').first();
-		await link.hover();
-		await expect(link).toHaveCSS('color', 'rgb(0, 86, 179)');
+		if (route === '/') await page.getByRole('button', { name: 'Universal basic income', exact: true }).click();
+		const link = page.locator('main .article-copy a[href*="pillars/"]:not([data-slot="article-button"]):visible').first();
+		// Opening the row and smooth scrolling can move the link out from under the pointer, so hover again.
+		await expect(async () => {
+			await link.hover();
+			await expect(link).toHaveCSS('color', 'rgb(0, 86, 179)', { timeout: 1_000 });
+		}).toPass({ timeout: 10_000 });
 		await expect(link).toHaveCSS('text-decoration-thickness', '2px');
 	});
 }

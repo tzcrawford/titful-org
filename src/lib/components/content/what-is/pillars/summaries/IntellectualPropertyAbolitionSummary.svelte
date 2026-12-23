@@ -1,5 +1,6 @@
 <script lang="ts">
     import { resolve } from '$app/paths';
+    import ArticleButton from '$lib/components/ui-custom/ArticleButton.svelte';
 </script>
 
 <!-- The home-page accordion's summary of IntellectualPropertyAbolition.svelte. Every claim here is in the article. -->
@@ -28,6 +29,6 @@
         The full article sets out the legal paths and the strongest objection.
     </p>
     <p>
-        <a href={resolve('/pillars/ip-abolition')}>Read the full article</a>
+        <ArticleButton href={resolve('/pillars/ip-abolition')}>Read the full article</ArticleButton>
     </p>
 </section>

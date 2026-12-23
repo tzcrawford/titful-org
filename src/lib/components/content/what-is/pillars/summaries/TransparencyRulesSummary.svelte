@@ -1,5 +1,6 @@
 <script lang="ts">
     import { resolve } from '$app/paths';
+    import ArticleButton from '$lib/components/ui-custom/ArticleButton.svelte';
 </script>
 
 <!-- The home-page accordion's summary of TransparencyRules.svelte. Every claim here is in the article. -->
@@ -30,6 +31,6 @@
         The answer is to attach consequences, so that a regulator, a court, or a voter has to act on what comes out, and to publish where the risks sit rather than what each firm charges.
     </p>
     <p>
-        <a href={resolve('/pillars/transparency-rules')}>Read the full article</a>
+        <ArticleButton href={resolve('/pillars/transparency-rules')}>Read the full article</ArticleButton>
     </p>
 </section>
