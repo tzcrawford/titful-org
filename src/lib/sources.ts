@@ -1907,6 +1907,106 @@ const sourceData = {
 		title: 'Gesetz gegen Wettbewerbsbeschränkungen (German Competition Act), § 32f',
 		container: 'Gesetze im Internet',
 		url: 'https://www.gesetze-im-internet.de/gwb/__32f.html'
+	},
+	'cbo-2019-minimum-wage': {
+		title: 'The Effects on Employment and Family Income of Increasing the Federal Minimum Wage',
+		container: 'Congressional Budget Office',
+		year: 2019,
+		url: 'https://www.cbo.gov/system/files/2019-07/CBO-55410-MinimumWage2019.pdf'
+	},
+	'cbo-2023-raise-the-wage-act': {
+		title: 'The Budgetary and Economic Effects of S. 2488, the Raise the Wage Act of 2023',
+		container: 'Congressional Budget Office',
+		year: 2023,
+		url: 'https://www.cbo.gov/system/files/2023-12/The_Budgetary_and_Economic_Effects_of_S.%202488_the_Raise_the_Wage_Act_of_2023_1.pdf'
+	},
+	'neumark-shirley-2022-myth-or-measurement': {
+		authors: ['Neumark, D.', 'Shirley, P.'],
+		title: 'Myth or Measurement: What Does the New Minimum Wage Research Say about Minimum Wages and Job Loss in the United States?',
+		container: 'National Bureau of Economic Research, Working Paper 28388',
+		year: 2022,
+		url: 'https://www.nber.org/papers/w28388'
+	},
+	'cengiz-dube-lindner-zipperer-2019-low-wage-jobs': {
+		authors: ['Cengiz, D.', 'Dube, A.', 'Lindner, A.', 'Zipperer, B.'],
+		title: 'The Effect of Minimum Wages on Low-Wage Jobs: Evidence from the United States Using a Bunching Estimator',
+		container: 'National Bureau of Economic Research, Working Paper 25434',
+		year: 2019,
+		url: 'https://www.nber.org/papers/w25434'
+	},
+	'dube-2019-minimum-wage-review': {
+		authors: ['Dube, A.'],
+		title: 'Impacts of minimum wages: review of the international evidence',
+		container: 'HM Treasury',
+		year: 2019,
+		url: 'https://assets.publishing.service.gov.uk/media/6960e4e656321405090869aa/impacts_of_minimum_wages_review_of_the_international_evidence_Arindrajit_Dube_web.pdf'
+	},
+	'low-pay-commission-2025-report': {
+		title: 'National Minimum Wage: Low Pay Commission Report 2025',
+		container: 'Low Pay Commission',
+		year: 2026,
+		url: 'https://assets.publishing.service.gov.uk/media/69b941c526909a1423961249/E03534727_NMW_LPC_Report_2025_Accessible_Corr_Slip.pdf'
+	},
+	'jardim-2022-seattle-minimum-wage': {
+		authors: ['Jardim, E.', 'Long, M. C.', 'Plotnick, R.', 'van Inwegen, E.', 'Vigdor, J.', 'Wething, H.'],
+		title: 'Minimum-Wage Increases and Low-Wage Employment: Evidence from Seattle',
+		container: 'American Economic Journal: Economic Policy',
+		year: 2022,
+		volume: '14',
+		pages: '263–314',
+		url: 'https://www.aeaweb.org/articles?id=10.1257/pol.20180578'
+	},
+	'neumark-nizalova-2007-longer-run': {
+		authors: ['Neumark, D.', 'Nizalova, O.'],
+		title: 'Minimum Wage Effects in the Longer Run',
+		container: 'Journal of Human Resources',
+		year: 2007,
+		volume: '42',
+		pages: '435–452',
+		url: 'https://jhr.uwpress.org/content/42/2/435'
+	},
+	'clemens-wither-2019-great-recession': {
+		authors: ['Clemens, J.', 'Wither, M.'],
+		title: 'The Minimum Wage and the Great Recession: Evidence of Effects on the Employment and Income Trajectories of Low-Skilled Workers',
+		container: 'Journal of Public Economics',
+		year: 2019,
+		volume: '170',
+		pages: '53–67',
+		url: 'https://econweb.ucsd.edu/~j1clemens/pdfs/MinWageGreatRecessionJPubEc.pdf'
+	},
+	'harasztosi-lindner-2019-who-pays': {
+		authors: ['Harasztosi, P.', 'Lindner, A.'],
+		title: 'Who Pays for the Minimum Wage?',
+		container: 'American Economic Review',
+		year: 2019,
+		volume: '109',
+		pages: '2693–2727',
+		url: 'https://www.aeaweb.org/doi/10.1257/aer.20171445'
+	},
+	'kambayashi-kawaguchi-yamada-2010-japan-deflation': {
+		authors: ['Kambayashi, R.', 'Kawaguchi, D.', 'Yamada, K.'],
+		title: 'The Minimum Wage in a Deflationary Economy: The Japanese Experience, 1994–2003',
+		container: 'IZA Institute of Labor Economics, Discussion Paper 4949',
+		year: 2010,
+		url: 'https://docs.iza.org/dp4949.pdf'
+	},
+	'oecd-2022-minimum-wages-inflation': {
+		title: 'Minimum wages in times of rising inflation',
+		container: 'Organisation for Economic Co-operation and Development',
+		year: 2022,
+		url: 'https://www.oecd.org/content/dam/oecd/en/publications/reports/2022/12/minimum-wages-in-times-of-rising-inflation_943520c9/8792bb79-en.pdf'
+	},
+	'clear-2024-seattle-review': {
+		title: 'Minimum wage increases and low-wage employment: Evidence from Seattle (Jardim et al., 2022)',
+		container: 'U.S. Department of Labor, Clearinghouse for Labor Evaluation and Research',
+		year: 2024,
+		url: 'https://clear.dol.gov/Study/Minimum-wage-increases-and-low-wage-employment-Evidence-Seattle-Jardim-et-al-2022'
+	},
+	'crs-2024-state-minimum-wages': {
+		title: 'State Minimum Wages: An Overview',
+		container: 'Congressional Research Service, Report R43792',
+		year: 2024,
+		url: 'https://www.everycrsreport.com/reports/R43792.html'
 	}
 } satisfies Record<string, Source>;
 

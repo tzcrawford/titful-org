@@ -2,6 +2,7 @@
     import SiteTitle from "$lib/components/ui-custom/SiteTitle.svelte"
 
     import WhatIs from '$lib/components/content/what-is/WhatIs.svelte';
+    import DoesntInclude from '$lib/components/content/what-is/doesnt-include/DoesntInclude.svelte';
     import FAQQuestionList from '$lib/components/content/faqs/FAQQuestionList.svelte';
 </script>
 
@@ -22,6 +23,7 @@
 
 <div class="space-y-16 py-12 sm:space-y-20 sm:py-16">
     <WhatIs />
+    <DoesntInclude />
     <FAQQuestionList />
 </div>
 

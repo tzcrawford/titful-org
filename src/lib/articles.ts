@@ -8,6 +8,14 @@ export type Article = {
 	description: string;
 };
 
+/** The page that lists the topics TITFUL leaves out. It has its own route, because its accordion needs JavaScript. */
+export const doesntInclude: Article = {
+	path: 'what-titful-doesnt-include',
+	title: "What TITFUL doesn't include",
+	description:
+		'Why TITFUL leaves some well-meant policies out and what it offers instead.'
+};
+
 // The titles match the accordion triggers in AcronymDetails.svelte, and each pillar's slug is the id its
 // component's <section> already carries.
 export const articles: Article[] = [
@@ -51,6 +59,12 @@ export const articles: Article[] = [
 		title: 'Laissez-faire (collective) bargaining',
 		description:
 			'Why workers and employers should bargain with no government restrictions on either side, the rules that block each side today, and the strongest objection.'
+	},
+	{
+		path: 'what-titful-doesnt-include/minimum-wage',
+		title: 'Minimum wage',
+		description:
+			'Why TITFUL leaves minimum wage out: it is good in direction and bad in practice, and universal basic income is the more direct answer.'
 	}
 ];
 

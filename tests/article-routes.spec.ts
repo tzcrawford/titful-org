@@ -1,5 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
-import { articles, type Article } from '../src/lib/articles';
+import { articles, doesntInclude, type Article } from '../src/lib/articles';
 import { openRoute } from './routes';
 
 // CAP-9: every article is plain HTML on its own route. The browser has JavaScript off, so
@@ -9,8 +9,8 @@ test.use({ javaScriptEnabled: false });
 const squash = (text: string | null) => (text ?? '').replace(/\s+/g, ' ').trim();
 const slugOf = (article: Article) => article.path.split('/').pop()!;
 
-// Where the same article sits on the home page: the Background's collapsible, or a pillar's <section>.
-const onHomePage = (page: Page, article: Article) =>
+// Where the article is listed: the Background's collapsible, or the <section> of a pillar or left-out topic.
+const onListingPage = (page: Page, article: Article) =>
 	article.path === 'background'
 		? page.locator('[data-slot="collapsible-content"] .article-copy')
 		: page.locator(`section[id="${slugOf(article)}"]`);
@@ -29,6 +29,12 @@ const summarizedOnHomePage = [
 	'pillars/universal-basic-income',
 	'pillars/laissez-faire-bargaining'
 ];
+
+// The topics on /what-titful-doesnt-include. That page, not the home page, has their accordion and summaries.
+const isTopic = (article: Article) => article.path.startsWith(`${doesntInclude.path}/`);
+const listedAt = (article: Article) =>
+	isTopic(article) ? { path: `/${doesntInclude.path}`, scope: '#left-out' } : { path: '/', scope: '#what-is' };
+const isSummarized = (article: Article) => isTopic(article) || summarizedOnHomePage.includes(article.path);
 
 for (const article of articles) {
 	const route = `/${article.path}`;
@@ -61,9 +67,9 @@ for (const article of articles) {
 			expect(html, `<script> in the HTML of ${route}`).not.toMatch(/<script/i);
 		});
 
-		test('matches the home page: the same text, or a shorter summary that links here', async ({ page }) => {
-			await page.goto('/');
-			const home = onHomePage(page, article);
+		test('matches the page that lists it: the same text, or a shorter summary that links here', async ({ page }) => {
+			await page.goto(listedAt(article).path);
+			const home = onListingPage(page, article);
 			await expect(home, 'the article or its summary on the home page').toHaveCount(1);
 			const homeText = squash(await home.textContent());
 			// Compare resolved paths: server rendering writes internal links relative to the page.
@@ -77,7 +83,7 @@ for (const article of articles) {
 			const routeText = squash(await page.locator('[data-testid="article"] .article-copy').textContent());
 			if (!notWrittenYet.includes(article.path)) expect(routeText.length, `text of ${route}`).toBeGreaterThan(200);
 
-			if (summarizedOnHomePage.includes(article.path)) {
+			if (isSummarized(article)) {
 				expect(linked, `link to ${route} in the summary`).toContain(route);
 				expect(homeText.length, 'summary shorter than the article').toBeLessThan(routeText.length);
 				const references = await page.locator('li[id^="ref-"] a[href^="http"]').evaluateAll(hrefsOf);
@@ -87,9 +93,10 @@ for (const article of articles) {
 			}
 		});
 
-		test('the home page has a one-click button to the article once it is written', async ({ page }) => {
-			await page.goto('/');
-			const button = page.locator('#what-is').getByRole('link', { name: `Read article: ${article.title}`, exact: true });
+		test('the page that lists it has a one-click button to the article once it is written', async ({ page }) => {
+			const { path, scope } = listedAt(article);
+			await page.goto(path);
+			const button = page.locator(scope).getByRole('link', { name: `Read article: ${article.title}`, exact: true });
 			if (notWrittenYet.includes(article.path)) {
 				await expect(button).toHaveCount(0);
 				return;
@@ -100,13 +107,14 @@ for (const article of articles) {
 			await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.title);
 		});
 
-		if (summarizedOnHomePage.includes(article.path)) {
+		if (isSummarized(article)) {
 			test.describe('with JavaScript on', () => {
 				test.use({ javaScriptEnabled: true });
 
 				test('the summary link opens the article', async ({ page }) => {
-					await openRoute(page, '/');
-					await page.locator('#what-is').getByRole('button', { name: article.title, exact: true }).click();
+					const { path, scope } = listedAt(article);
+					await openRoute(page, path);
+					await page.locator(scope).getByRole('button', { name: article.title, exact: true }).click();
 					await page
 						.locator(`section[id="${slugOf(article)}"]`)
 						.getByRole('link', { name: 'Read the full article' })
@@ -141,11 +149,11 @@ for (const article of articles) {
 		});
 
 		test('every link to another page of the site opens', async ({ page, request }) => {
-			// The article's cross-links, and those in its summary on the home page.
+			// The article's cross-links, and those in its summary on the page that lists it.
 			const paths = new Set<string>();
 			for (const [path, copy] of [
 				[route, page.locator('[data-testid="article"] .article-copy')],
-				['/', onHomePage(page, article)]
+				[listedAt(article).path, onListingPage(page, article)]
 			] as const) {
 				await page.goto(path);
 				const { origin } = new URL(page.url());
@@ -159,7 +167,7 @@ for (const article of articles) {
 			}
 		});
 
-		test('the header reaches the home page sections', async ({ page }) => {
+		test('the header reaches the home page sections and the page of left-out topics', async ({ page }) => {
 			await page.goto(route);
 			const header = page.getByRole('navigation', { name: 'Main navigation' });
 			await header.getByRole('link', { name: 'FAQs' }).click();
@@ -170,6 +178,11 @@ for (const article of articles) {
 			await header.getByRole('link', { name: 'What is TITFUL' }).click();
 			await expect(page).toHaveURL(/\/#what-is$/);
 			await expect(page.locator('#what-is')).toBeInViewport();
+
+			await page.goto(route);
+			await header.getByRole('link', { name: doesntInclude.title, exact: true }).click();
+			await expect(page).toHaveURL(new RegExp(`/${doesntInclude.path}$`));
+			await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
 		});
 	});
 }
@@ -185,8 +198,44 @@ test('the registry names match the home page', async ({ page }) => {
 	expect(squash(await page.locator('#what-is').textContent())).toContain(background.description);
 });
 
+test('the page of left-out topics lists every topic, in registry order, and the home page links to it', async ({ page }) => {
+	const fullTitle = `${doesntInclude.title} – TITFUL.org`;
+	await page.goto('/');
+	const section = page.locator('#doesnt-include');
+	expect(squash(await section.textContent())).toContain(doesntInclude.description);
+	await section.getByRole('link', { name: `Read article: ${doesntInclude.title}`, exact: true }).click();
+	await expect(page).toHaveURL(new RegExp(`/${doesntInclude.path}$`));
+	await expect(page).toHaveTitle(fullTitle);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
+	for (const [selector, content] of [
+		['name="description"', doesntInclude.description],
+		['property="og:title"', fullTitle],
+		['property="og:description"', doesntInclude.description]
+	]) {
+		await expect(page.locator(`head meta[${selector}]`)).toHaveAttribute('content', content);
+	}
+	const triggers = await page.locator('#left-out [data-slot="accordion-trigger"]').allTextContents();
+	expect(triggers.map(squash)).toEqual(articles.filter(isTopic).map((article) => article.title));
+});
+
+test('a link to #minimum-wage scrolls to that section, below the sticky header', async ({ page }) => {
+	await page.goto('/what-titful-doesnt-include/minimum-wage#minimum-wage');
+	// The site scrolls smoothly: wait until the scroll has settled before measuring.
+	await expect
+		.poll(async () => {
+			const before = await page.evaluate(() => scrollY);
+			await page.waitForTimeout(150);
+			return (await page.evaluate(() => scrollY)) === before && before > 0;
+		})
+		.toBe(true);
+	expect(await page.evaluate(() => scrollY)).toBeGreaterThan(0);
+	const header = (await page.locator('header').first().boundingBox())!;
+	const section = (await page.locator('section[id="minimum-wage"]').boundingBox())!;
+	expect(section.y, 'the section starts under the header').toBeGreaterThanOrEqual(header.y + header.height);
+});
+
 test.describe('paths that are not articles', () => {
-	for (const path of ['/nonsense', '/pillars', '/pillars/nonsense', '/background/extra']) {
+	for (const path of ['/nonsense', '/pillars', '/pillars/nonsense', '/what-titful-doesnt-include/nonsense', '/background/extra']) {
 		test(`${path} is a 404`, async ({ page }) => {
 			const response = await page.goto(path);
 			expect(response?.status()).toBe(404);
