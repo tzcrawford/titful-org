@@ -7,6 +7,12 @@ import FullReserveBanking from '$lib/components/content/what-is/pillars/FullRese
 import UniversalBasicIncome from '$lib/components/content/what-is/pillars/UniversalBasicIncome.svelte';
 import LaissezFaireBargaining from '$lib/components/content/what-is/pillars/LaissezFaireBargaining.svelte';
 import MinimumWage from '$lib/components/content/what-is/doesnt-include/MinimumWage.svelte';
+import GoldStandard from '$lib/components/content/what-is/doesnt-include/GoldStandard.svelte';
+import AbolishingTheFed from '$lib/components/content/what-is/doesnt-include/AbolishingTheFed.svelte';
+import ElectoralCollege from '$lib/components/content/what-is/doesnt-include/ElectoralCollege.svelte';
+import TermLimits from '$lib/components/content/what-is/doesnt-include/TermLimits.svelte';
+import SinglePayer from '$lib/components/content/what-is/doesnt-include/SinglePayer.svelte';
+import StudentDebt from '$lib/components/content/what-is/doesnt-include/StudentDebt.svelte';
 
 // One component per article, keyed by the path in articles.ts. Each article is written once and
 // rendered from this one component. The home-page accordion shows the same component, or, for a
@@ -20,5 +26,11 @@ export const articleComponents: Record<string, Component> = {
 	'pillars/full-reserve-banking': FullReserveBanking,
 	'pillars/universal-basic-income': UniversalBasicIncome,
 	'pillars/laissez-faire-bargaining': LaissezFaireBargaining,
-	'what-titful-doesnt-include/minimum-wage': MinimumWage
+	'what-titful-doesnt-include/minimum-wage': MinimumWage,
+	'what-titful-doesnt-include/gold-standard': GoldStandard,
+	'what-titful-doesnt-include/abolishing-the-fed': AbolishingTheFed,
+	'what-titful-doesnt-include/electoral-college': ElectoralCollege,
+	'what-titful-doesnt-include/term-limits': TermLimits,
+	'what-titful-doesnt-include/single-payer-health-care': SinglePayer,
+	'what-titful-doesnt-include/student-debt': StudentDebt
 };

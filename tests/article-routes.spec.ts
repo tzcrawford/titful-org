@@ -117,7 +117,7 @@ for (const article of articles) {
 					await page.locator(scope).getByRole('button', { name: article.title, exact: true }).click();
 					await page
 						.locator(`section[id="${slugOf(article)}"]`)
-						.getByRole('link', { name: 'Read the full article' })
+						.getByRole('link', { name: article.inProgress ? 'Read the short version' : 'Read the full article' })
 						.click();
 					await expect(page).toHaveURL(new RegExp(`${route}$`));
 					await expect(page.getByRole('heading', { level: 1 })).toHaveText(article.title);
@@ -165,6 +165,16 @@ for (const article of articles) {
 			for (const path of paths) {
 				expect((await request.get(path)).status(), `${path}, linked from ${route} or its summary`).toBe(200);
 			}
+		});
+
+		test('says it is still being written only while it is a stub', async ({ page }) => {
+			await page.goto(route);
+			await expect(page.getByTestId('in-progress')).toHaveCount(article.inProgress ? 1 : 0);
+			if (!isTopic(article)) return;
+			await page.goto(listedAt(article).path);
+			await expect(onListingPage(page, article).getByText('still working on this article')).toHaveCount(
+				article.inProgress ? 1 : 0
+			);
 		});
 
 		test('the header reaches the home page sections and the page of left-out topics', async ({ page }) => {

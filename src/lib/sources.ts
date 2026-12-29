@@ -2007,6 +2007,76 @@ const sourceData = {
 		container: 'Congressional Research Service, Report R43792',
 		year: 2024,
 		url: 'https://www.everycrsreport.com/reports/R43792.html'
+	},
+	'lucca-nadauld-shen-2019-college-tuition': {
+		authors: ['Lucca, D.', 'Nadauld, T.', 'Shen, K.'],
+		title: 'Credit Supply and the Rise in College Tuition: Evidence from the Expansion in Federal Student Aid Programs',
+		container: 'The Review of Financial Studies',
+		year: 2019,
+		volume: '32',
+		pages: '423–466',
+		url: 'https://econpapers.repec.org/RePEc:oup:rfinst:v:32:y:2019:i:2:p:423-466.'
+	},
+	'nakamoto-2008-bitcoin': {
+		authors: ['Nakamoto, S.'],
+		title: 'Bitcoin: A Peer-to-Peer Electronic Cash System',
+		year: 2008,
+		url: 'https://bitcoin.org/bitcoin.pdf'
+	},
+	'bernanke-james-1990-gold-standard': {
+		authors: ['Bernanke, B.', 'James, H.'],
+		title: 'The Gold Standard, Deflation, and Financial Crisis in the Great Depression: An International Comparison',
+		container: 'National Bureau of Economic Research, Working Paper 3488',
+		year: 1990,
+		url: 'https://www.nber.org/papers/w3488'
+	},
+	'national-archives-electoral-college': {
+		title: 'What is the Electoral College?',
+		container: 'National Archives',
+		url: 'https://www.archives.gov/electoral-college/about'
+	},
+	'madison-1788-federalist-39': {
+		authors: ['Madison, J.'],
+		title: 'The Federalist No. 39',
+		container: 'The Avalon Project, Yale Law School',
+		year: 1788,
+		url: 'https://avalon.law.yale.edu/18th_century/fed39.asp'
+	},
+	'hamilton-1788-federalist-68': {
+		authors: ['Hamilton, A.'],
+		title: 'The Federalist No. 68',
+		container: 'The Avalon Project, Yale Law School',
+		year: 1788,
+		url: 'https://avalon.law.yale.edu/18th_century/fed68.asp'
+	},
+	'lopez-2026-popular-vote-compact': {
+		authors: ['Lopez, A.'],
+		title: 'An effort to circumvent the Electoral College may be within reach. But hurdles remain',
+		container: 'NPR, via Oregon Public Broadcasting',
+		year: 2026,
+		url: 'https://www.opb.org/article/2026/11/21/effort-to-circumvent-electoral-college-may-be-within-reach-but-hurdles-remain/'
+	},
+	'cbo-2020-single-payer': {
+		title: 'How CBO Analyzes the Costs of Proposals for Single-Payer Health Care Systems That Are Based on Medicare’s Fee-for-Service Program',
+		container: 'Congressional Budget Office, Working Paper 2020-08',
+		year: 2020,
+		url: 'https://www.cbo.gov/system/files/2020-12/56811-Single-Payer.pdf'
+	},
+	'marcum-2018-court-term-limits': {
+		authors: ['Marcum, A.'],
+		title: 'Arguments Against 18-Year Term Limits for the Supreme Court',
+		container: 'R Street Institute, Policy Study 161',
+		year: 2018,
+		url: 'https://www.rstreet.org/wp-content/uploads/2018/12/161.pdf'
+	},
+	'carey-2006-term-limits': {
+		authors: ['Carey, J. M.', 'Niemi, R. G.', 'Powell, L. W.', 'Moncrief, G. F.'],
+		title: 'The Effects of Term Limits on State Legislatures: A New Survey of the 50 States',
+		container: 'Legislative Studies Quarterly',
+		year: 2006,
+		volume: '31',
+		pages: '105–134',
+		url: 'https://doi.org/10.3162/036298006x201742'
 	}
 } satisfies Record<string, Source>;
 

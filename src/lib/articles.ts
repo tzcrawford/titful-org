@@ -6,6 +6,8 @@ export type Article = {
 	title: string;
 	/** One line, for the meta description and the link-preview description. */
 	description: string;
+	/** A stub: its page and its accordion row tell the reader it is still being written. Remove when finished. */
+	inProgress?: boolean;
 };
 
 /** The page that lists the topics TITFUL leaves out. It has its own route, because its accordion needs JavaScript. */
@@ -65,6 +67,48 @@ export const articles: Article[] = [
 		title: 'Minimum wage',
 		description:
 			'Why TITFUL leaves minimum wage out: it is good in direction and bad in practice, and universal basic income is the more direct answer.'
+	},
+	{
+		path: 'what-titful-doesnt-include/gold-standard',
+		title: 'The gold standard and Bitcoin',
+		description:
+			'Why TITFUL limits money creation by banks without tying the dollar to gold or replacing it with Bitcoin.',
+		inProgress: true
+	},
+	{
+		path: 'what-titful-doesnt-include/abolishing-the-fed',
+		title: 'Abolishing the Federal Reserve',
+		description:
+			'Why TITFUL changes the rules for banks instead of abolishing the Federal Reserve.',
+		inProgress: true
+	},
+	{
+		path: 'what-titful-doesnt-include/electoral-college',
+		title: 'Electoral College reform',
+		description:
+			"Why TITFUL leaves Electoral College reform out: it wouldn't touch corruption, and the deeper problem is federal overreach.",
+		inProgress: true
+	},
+	{
+		path: 'what-titful-doesnt-include/term-limits',
+		title: 'Term limits',
+		description:
+			'Why TITFUL leaves term limits out, and why they would be a mistake for the Supreme Court in particular.',
+		inProgress: true
+	},
+	{
+		path: 'what-titful-doesnt-include/single-payer-health-care',
+		title: 'Single-payer health care',
+		description:
+			'Why TITFUL leaves single-payer health care out, and which parts of the cost of care it takes on instead.',
+		inProgress: true
+	},
+	{
+		path: 'what-titful-doesnt-include/student-debt',
+		title: 'Student debt forgiveness and free college',
+		description:
+			'Why TITFUL leaves out student debt forgiveness and free college: subsidies tied to one purchase push up its price.',
+		inProgress: true
 	}
 ];
 

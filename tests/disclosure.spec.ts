@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { panelFor } from './locators';
+import { articles, doesntInclude } from '../src/lib/articles';
 import { openRoute } from './routes';
 
 test.beforeEach(async ({ page }) => {
@@ -28,13 +29,19 @@ test('the Background collapsible works from the keyboard', async ({ page }) => {
 	await expect(trigger).toHaveAttribute('aria-expanded', 'false');
 });
 
+const topics = articles.filter((article) => article.path.startsWith(`${doesntInclude.path}/`));
 const accordions = [
-	{ name: 'pillar accordion', scope: '#what-is', count: 6 },
-	{ name: 'FAQ accordion', scope: '#faqs', count: 3 }
+	{ name: 'pillar accordion', path: '/', scope: '#what-is', count: 6 },
+	{ name: 'FAQ accordion', path: '/', scope: '#faqs', count: 3 },
+	{ name: 'left-out topics accordion', path: `/${doesntInclude.path}`, scope: '#left-out', count: topics.length }
 ];
 
-for (const { name, scope, count } of accordions) {
+for (const { name, path, scope, count } of accordions) {
 	test.describe(name, () => {
+		test.beforeEach(async ({ page }) => {
+			if (path !== '/') await openRoute(page, path);
+		});
+
 		const triggers = (page: Page) => page.locator(`${scope} [data-slot="accordion-trigger"]`);
 
 		test('lists every item, all closed', async ({ page }) => {
