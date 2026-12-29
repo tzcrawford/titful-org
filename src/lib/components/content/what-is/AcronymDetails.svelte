@@ -1,7 +1,6 @@
 <script lang="ts">
     import { resolve } from '$app/paths';
-    import ArticleButton from '$lib/components/ui-custom/ArticleButton.svelte';
-    import * as Accordion from '$lib/components/ui/accordion/index.js';
+    import ArticleAccordion from '$lib/components/ui-custom/ArticleAccordion.svelte';
     import TransparencyRulesSummary from '$lib/components/content/what-is/pillars/summaries/TransparencyRulesSummary.svelte';
     import IntellectualPropertyAbolitionSummary from '$lib/components/content/what-is/pillars/summaries/IntellectualPropertyAbolitionSummary.svelte';
     import TrustBustingSummary from '$lib/components/content/what-is/pillars/summaries/TrustBustingSummary.svelte';
@@ -19,23 +18,8 @@
     ];
 </script>
 
-<div>
-    <Accordion.Root type="single" class="w-full">
-        {#each pillars as { title, Summary, href }, i (title)}
-            <Accordion.Item value="TITFUL-acronym-{i + 1}">
-                <!-- The button sits beside the trigger, not in it: a link can't be nested in a button. -->
-                <div class="flex items-center bg-gray-200">
-                    <div class="min-w-0 flex-1">
-                        <Accordion.Trigger class="text-base">{title}</Accordion.Trigger>
-                    </div>
-                    <div class="px-3">
-                        <ArticleButton {href} aria-label="Read article: {title}">
-                            <span>Read<span class="hidden sm:inline">&nbsp;article</span></span>
-                        </ArticleButton>
-                    </div>
-                </div>
-                <Accordion.Content><div class="article-copy pb-2"><Summary /></div></Accordion.Content>
-            </Accordion.Item>
-        {/each}
-    </Accordion.Root>
-</div>
+<ArticleAccordion items={pillars} name="TITFUL-acronym">
+    {#snippet content({ Summary })}
+        <Summary />
+    {/snippet}
+</ArticleAccordion>
