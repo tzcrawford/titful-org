@@ -49,30 +49,34 @@ test.describe('navigation', () => {
 		}
 	});
 
-	test("the bar's link, followed by keyboard, closes the open menu", async ({ page }) => {
-		const menu = await openHeaderMenu(page);
-		await page.keyboard.press('Shift+Tab');
-		await expect(headerNav(page).getByRole('link', { name: 'What is TITFUL' }).first()).toBeFocused();
-		await expect(menu).toBeVisible();
-		await page.keyboard.press('Enter');
-		await expect(page).toHaveURL(/\/#what-is$/);
-		await expect(menu).toBeHidden();
-	});
+	// From the menu button, Shift+Tab goes to the bar's link, then to the title.
+	for (const [name, start, tabs, url] of [
+		['What is TITFUL', '/', 1, /\/#what-is$/],
+		['What is TITFUL', '/#what-is', 1, /\/#what-is$/],
+		['TITFUL.org', '/', 2, /:\d+\/$/],
+		['TITFUL.org', `/${doesntInclude.path}`, 2, /:\d+\/$/]
+	] as const) {
+		test(`"${name}" in the bar, followed by keyboard from ${start}, closes the open menu`, async ({ page }) => {
+			await openRoute(page, start);
+			const menu = await openHeaderMenu(page);
+			for (let i = 0; i < tabs; i++) await page.keyboard.press('Shift+Tab');
+			await expect(page.getByRole('banner').getByRole('link', { name, exact: true }).first()).toBeFocused();
+			await expect(menu).toBeVisible();
+			await page.keyboard.press('Enter');
+			await expect(page).toHaveURL(url);
+			await expect(menu).toBeHidden();
+		});
+	}
 
 	test('the home page has three sections, in order', async ({ page }) => {
 		await expect(page.locator('main > div > section > div > h2')).toHaveText(['What is TITFUL?', doesntInclude.title, 'FAQs']);
 	});
 
-	test('the header title and footer link return to the top', async ({ page }) => {
+	test("the footer's \"Back to top\" returns to the top of the page", async ({ page }) => {
 		await page.locator('#faqs').scrollIntoViewIfNeeded();
 		expect(await scrollTop(page)).toBeGreaterThan(200);
-
-		await page.getByRole('banner').getByRole('link', { name: 'TITFUL.org' }).click();
-		await expect(page).toHaveURL(/#top$/);
-		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
-
-		await page.locator('#faqs').scrollIntoViewIfNeeded();
 		await page.getByRole('contentinfo').getByRole('link', { name: 'Back to top' }).click();
+		await expect(page).toHaveURL(/#top$/);
 		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
 	});
 
@@ -85,6 +89,24 @@ test.describe('navigation', () => {
 		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
 	});
 });
+
+for (const javaScriptEnabled of [false, true]) {
+	test.describe(`the header title with JavaScript ${javaScriptEnabled ? 'on' : 'off'}`, () => {
+		test.use({ javaScriptEnabled });
+
+		for (const route of ['/', '/#faqs', `/${doesntInclude.path}`, `/${articles[0].path}`]) {
+			test(`opens the top of the home page from ${route}, scrolled down`, async ({ page }) => {
+				await openRoute(page, route);
+				await page.evaluate(() => window.scrollTo({ top: 600, behavior: 'instant' }));
+				await expect.poll(() => scrollTop(page)).toBeGreaterThan(200);
+				await page.getByRole('banner').getByRole('link', { name: 'TITFUL.org', exact: true }).click();
+				await expect(page).toHaveURL(/^[^#]*:\d+\/$/);
+				await expect(page.locator('#site-title')).toBeInViewport();
+				await expect.poll(() => scrollTop(page)).toBeLessThan(100);
+			});
+		}
+	});
+}
 
 // Article pages ship no JavaScript, so the menu has to work without it everywhere.
 for (const javaScriptEnabled of [false, true]) {

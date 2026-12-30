@@ -8,7 +8,7 @@
 <header class="sticky top-0 z-40 border-b-2 border-gold bg-background">
     <div class="mx-auto flex h-[56px] w-full max-w-5xl items-center justify-between px-5 sm:px-8">
         <!-- Below 480px the word is hidden from sight only, to leave room for the link and the menu. It still names the link. -->
-        <a href="#top" class="flex shrink-0 items-center gap-[8px] text-sm font-bold tracking-tight text-foreground no-underline hover:text-foreground">
+        <a href="/" class="flex shrink-0 items-center gap-[8px] text-sm font-bold tracking-tight text-foreground no-underline hover:text-foreground">
             <img src={emblem} alt="" width="40" height="40" class="shrink-0" />
             <span class="max-[480px]:sr-only">TITFUL.org</span>
         </a>

@@ -15,8 +15,14 @@
     let menu: HTMLUListElement;
 </script>
 
-<!-- Back and Forward, and a link to a section followed from outside the menu, keep the page and so the open menu. -->
-<svelte:window onpopstate={() => menu.hidePopover()} />
+<!-- Moving to a section or to another page with JavaScript keeps the header, and so an open menu. Close it when any link
+     is followed, in the menu or not, and on Back and Forward. -->
+<svelte:window
+    onclick={(event) => {
+        if ((event.target as Element).closest('a')) menu.hidePopover();
+    }}
+    onpopstate={() => menu.hidePopover()}
+/>
 
 <button
     type="button"
@@ -37,10 +43,8 @@
 >
     {#each links as { href, text } (href)}
         <li>
-            <!-- A link to a section of the same page, or one followed without a page load, would leave the menu open. -->
             <a
                 {href}
-                onclick={() => menu.hidePopover()}
                 class="block rounded-md px-[12px] py-[10px] text-popover-foreground no-underline transition-colors hover:bg-muted hover:text-foreground"
             >
                 {text}
