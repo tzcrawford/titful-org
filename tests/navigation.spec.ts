@@ -5,6 +5,20 @@ import { openRoute, routes } from './routes';
 
 const scrollTop = (page: Page) => page.evaluate(() => window.scrollY);
 
+// toBeInViewport accepts a heading hidden behind the sticky header, so compare the two, once the smooth
+// scrolling has stopped: on the way there, the heading is clear of the header whatever happens next.
+async function expectHeadingBelowHeader(page: Page, section: string) {
+	await expect
+		.poll(async () => {
+			const before = await scrollTop(page);
+			await page.waitForTimeout(150);
+			if ((await scrollTop(page)) !== before) return -Infinity;
+			const banner = (await page.getByRole('banner').boundingBox())!;
+			return (await page.locator(`${section} h2`).boundingBox())!.y - (banner.y + banner.height);
+		})
+		.toBeGreaterThanOrEqual(0);
+}
+
 test.describe('navigation', () => {
 	test.beforeEach(async ({ page }) => {
 		await openRoute(page, '/');
@@ -17,14 +31,19 @@ test.describe('navigation', () => {
 		await expect(page.locator('#what-is')).toBeInViewport();
 	});
 
-	for (const [name, id] of [['FAQs', 'faqs'], ['What is TITFUL', 'what-is']] as const) {
+	for (const [name, id, start] of [
+		['FAQs', 'faqs', '#doesnt-include'],
+		['What is TITFUL', 'what-is', '#doesnt-include'],
+		['How to pursue it', 'how-to-pursue', '#site-title']
+	] as const) {
 		test(`"${name}" in the menu scrolls to its section and closes the menu`, async ({ page }) => {
-			// Start away from both sections, so a dead link can't pass.
-			await page.locator('#doesnt-include').scrollIntoViewIfNeeded();
+			// Start away from the section, so a dead link can't pass.
+			await page.locator(start).scrollIntoViewIfNeeded();
 			const menu = await openHeaderMenu(page);
 			await menu.getByRole('link', { name, exact: true }).click();
 			await expect(page).toHaveURL(new RegExp(`/#${id}$`));
 			await expect(page.locator(`#${id}`)).toBeInViewport();
+			await expectHeadingBelowHeader(page, `#${id}`);
 			await expect(menu).toBeHidden();
 		});
 	}
@@ -34,6 +53,15 @@ test.describe('navigation', () => {
 		await menu.getByRole('link', { name: doesntInclude.title, exact: true }).click();
 		await expect(page).toHaveURL(new RegExp(`/${doesntInclude.path}$`));
 		await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
+		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
+		await expect(menu).toBeHidden();
+	});
+
+	test('the menu opens the Contact page, and closes', async ({ page }) => {
+		const menu = await openHeaderMenu(page);
+		await menu.getByRole('link', { name: 'Contact', exact: true }).click();
+		await expect(page).toHaveURL(/\/contact$/);
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText('Contact');
 		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
 		await expect(menu).toBeHidden();
 	});
@@ -68,8 +96,13 @@ test.describe('navigation', () => {
 		});
 	}
 
-	test('the home page has three sections, in order', async ({ page }) => {
-		await expect(page.locator('main > div > section > div > h2')).toHaveText(['What is TITFUL?', doesntInclude.title, 'FAQs']);
+	test('the home page has four sections, in order', async ({ page }) => {
+		await expect(page.locator('main > div > section > div > h2')).toHaveText([
+			'What is TITFUL?',
+			doesntInclude.title,
+			'How to pursue it',
+			'FAQs'
+		]);
 	});
 
 	test("the footer's \"Back to top\" returns to the top of the page", async ({ page }) => {
@@ -84,7 +117,7 @@ test.describe('navigation', () => {
 		// Start away from the top of the home page, so a dead link can't pass.
 		await (await openHeaderMenu(page)).getByRole('link', { name: 'FAQs' }).click();
 		await expect(page).toHaveURL(/\/#faqs$/);
-		await page.getByRole('contentinfo').getByRole('link', { name: 'TITFUL.org' }).click();
+		await page.getByRole('contentinfo').getByRole('link', { name: 'TITFUL.org', exact: true }).click();
 		await expect(page).toHaveURL(/\/$/);
 		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
 	});
@@ -123,7 +156,13 @@ for (const javaScriptEnabled of [false, true]) {
 				expect(await button.locator('svg').boundingBox(), 'three-line icon').toMatchObject({ width: 24, height: 24 });
 
 				await button.click();
-				await expect(menu.getByRole('link')).toHaveText(['What is TITFUL', doesntInclude.title, 'FAQs']);
+				await expect(menu.getByRole('link')).toHaveText([
+					'What is TITFUL',
+					doesntInclude.title,
+					'How to pursue it',
+					'FAQs',
+					'Contact'
+				]);
 				for (const link of await menu.getByRole('link').all()) await expect(link).toBeVisible();
 				await button.click();
 				await expect(menu).toBeHidden();
@@ -160,12 +199,15 @@ test.describe('with JavaScript off', () => {
 			for (const [name, url, target] of [
 				['What is TITFUL', /\/#what-is$/, '#what-is'],
 				[doesntInclude.title, new RegExp(`/${doesntInclude.path}$`), 'h1'],
-				['FAQs', /\/#faqs$/, '#faqs']
+				['How to pursue it', /\/#how-to-pursue$/, '#how-to-pursue'],
+				['FAQs', /\/#faqs$/, '#faqs'],
+				['Contact', /\/contact$/, 'h1']
 			] as const) {
 				await page.goto(route);
 				await (await openHeaderMenu(page)).getByRole('link', { name, exact: true }).click();
 				await expect(page).toHaveURL(url);
 				await expect(page.locator(target)).toBeInViewport();
+				if (target.startsWith('#')) await expectHeadingBelowHeader(page, target);
 			}
 		});
 	}

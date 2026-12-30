@@ -9,7 +9,9 @@
     const links = [
         { href: "/#what-is", text: "What is TITFUL" },
         { href: resolve('/what-titful-doesnt-include'), text: doesntInclude.title },
-        { href: "/#faqs", text: "FAQs" }
+        { href: "/#how-to-pursue", text: "How to pursue it" },
+        { href: "/#faqs", text: "FAQs" },
+        { href: resolve('/contact'), text: "Contact" }
     ];
 
     let menu: HTMLUListElement;
