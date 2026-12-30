@@ -24,7 +24,7 @@ for (const [width, route] of [375, 320].flatMap((w) => routes.map((r) => [w, r] 
 
 			// Accordion panels clip their content (overflow-hidden), so the page itself never grows
 			// sideways. A panel wider than its own box means text is cut off.
-			const panel = await panelFor(page, toggle);
+			const panel = panelFor(toggle);
 			const clipped = await panel.evaluate((el) => el.scrollWidth - el.clientWidth);
 			expect(clipped, `content clipped inside the panel of toggle ${i + 1}`).toBeLessThanOrEqual(0);
 		}

@@ -35,16 +35,16 @@ for (const { name, path, scope, count } of accordions) {
 
 			await first.click();
 			await expect(first).toHaveAttribute('aria-expanded', 'true');
-			await expect(await panelFor(page, first)).toBeVisible();
+			await expect(panelFor(first)).toBeVisible();
 
 			await second.click();
 			await expect(second).toHaveAttribute('aria-expanded', 'true');
 			await expect(first).toHaveAttribute('aria-expanded', 'false');
-			await expect(await panelFor(page, first)).toBeHidden();
+			await expect(panelFor(first)).toBeHidden();
 
 			await second.click();
 			await expect(second).toHaveAttribute('aria-expanded', 'false');
-			await expect(await panelFor(page, second)).toBeHidden();
+			await expect(panelFor(second)).toBeHidden();
 		});
 
 		test('opens and closes from the keyboard', async ({ page }) => {
