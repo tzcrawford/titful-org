@@ -1,6 +1,6 @@
 <script lang="ts">
     import './layout.css';
-    import favicon from '$lib/assets/favicon.svg';
+    import emblem from '$lib/assets/emblem.svg';
 
     import HeaderBar from '$lib/components/ui-custom/HeaderBar.svelte';
     import FooterBar from '$lib/components/ui-custom/FooterBar.svelte';
@@ -10,7 +10,7 @@
 </script>
 
 <svelte:head>
-    <link rel="icon" href={favicon} />
+    <link rel="icon" href={emblem} />
 </svelte:head>
 <div class="min-h-screen bg-background text-foreground">
     <HeaderBar />

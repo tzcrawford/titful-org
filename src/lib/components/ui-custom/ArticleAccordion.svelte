@@ -12,9 +12,19 @@
         {#each items as item, i (item.title)}
             <Accordion.Item value="{name}-{i + 1}">
                 <!-- The button sits beside the trigger, not in it: a link can't be nested in a button. -->
-                <div class="flex items-center bg-gray-200">
+                <div class="flex items-center bg-secondary">
                     <div class="min-w-0 flex-1">
-                        <Accordion.Trigger class="text-base">{item.title}</Accordion.Trigger>
+                        <!-- The accordion clips whatever is outside its rounded box, so the focus ring is drawn
+                             inside the row and follows the box's corners. -->
+                        <Accordion.Trigger
+                            class={[
+                                'text-base focus:ring-inset',
+                                i === 0 && 'rounded-tl-2xl',
+                                i === items.length - 1 && 'aria-[expanded=false]:rounded-bl-2xl'
+                            ]}
+                        >
+                            {item.title}
+                        </Accordion.Trigger>
                     </div>
                     <div class="px-3">
                         <ArticleButton href={item.href} aria-label="Read article: {item.title}">

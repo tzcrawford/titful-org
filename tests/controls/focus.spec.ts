@@ -8,7 +8,7 @@ import { routes } from '../routes';
 // current style. They run through `npm run test:controls`, not `npm run verify`.
 
 const MIN_FOCUS_CONTRAST = 3; // WCAG 1.4.11, non-text contrast
-const MAX_TABS = 80;
+const MAX_TABS = 400; // well past the longest article, which has 162 controls
 
 const stylesWeCompare = [
 	'outlineStyle',
@@ -82,6 +82,8 @@ async function focusEvidence(
 for (const route of routes) {
 	test(`${route}: keyboard focus is visible on every control`, async ({ page }) => {
 		await openForMeasuring(page, route);
+		const total = await allControls(page).count();
+		test.setTimeout(30_000 + total * 1_000);
 
 		// Tab through the page, marking each stop so it can be found again and a wrap-around noticed.
 		const stops: { label: string; control: Locator; focused: Snapshot }[] = [];
@@ -107,7 +109,6 @@ for (const route of routes) {
 		}
 		expect(ended, `the Tab walk hit ${MAX_TABS} stops without finishing, so later controls weren't checked`).toBe(true);
 
-		const total = await allControls(page).count();
 		expect.soft(stops.length, `${route}: Tab reached ${stops.length} of ${total} controls; the rest can't be focused from the keyboard`).toBeGreaterThanOrEqual(total);
 
 		// Blur, then read each control unfocused to see what focus changed.

@@ -66,13 +66,18 @@ test('the tighter phone spacing stays in the header', async ({ page }) => {
 });
 
 // Links that wrap spill out of the fixed-height bar without any sideways scroll, so narrow-screen.spec.ts can't see it.
-for (const width of [320, 359, 360, 375, 429, 430, 639, 640, 1280]) {
+for (const width of [320, 359, 360, 375, 429, 430, 479, 480, 639, 640, 1280]) {
 	test(`the header links fit on one line inside the bar at ${width}px`, async ({ page }) => {
 		await page.setViewportSize({ width, height: 800 });
 		for (const route of width === 320 || width === 375 ? routes : ['/']) {
 			await page.goto(route);
 			const bar = (await page.getByRole('banner').boundingBox())!;
-			const title = (await page.getByRole('banner').getByRole('link', { name: 'TITFUL.org', exact: true }).boundingBox())!;
+			const titleLink = page.getByRole('banner').getByRole('link', { name: 'TITFUL.org', exact: true });
+			const title = (await titleLink.boundingBox())!;
+			// The word shows beside the emblem from 480px. Below, it's still in the page, as the link's name.
+			const word = (await titleLink.getByText('TITFUL.org').boundingBox())!;
+			if (width < 480) expect(word.width, `width of the hidden word on ${route}`).toBeLessThanOrEqual(1);
+			else expect(word.width, `width of the word on ${route}`).toBeGreaterThan(40);
 			const links = await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link').all();
 			expect(links).toHaveLength(3);
 			// The full title from 640px, the short label below.
@@ -98,3 +103,23 @@ for (const width of [320, 359, 360, 375, 429, 430, 639, 640, 1280]) {
 		}
 	});
 }
+
+// The page's text is in px, but a reader's browser font size still changes every rem.
+for (const width of [430, 480, 640]) {
+	test(`the header links stay on the screen with a 32px browser font at ${width}px`, async ({ page }) => {
+		await page.setViewportSize({ width, height: 800 });
+		await page.goto('/');
+		await page.addStyleTag({ content: 'html { font-size: 32px; }' });
+		const last = (await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link').last().boundingBox())!;
+		expect(last.x + last.width).toBeLessThanOrEqual(width);
+	});
+}
+
+test('the emblem stays inside the header bar with a 9px browser font', async ({ page }) => {
+	await page.goto('/');
+	await page.addStyleTag({ content: 'html { font-size: 9px; }' });
+	const bar = (await page.getByRole('banner').boundingBox())!;
+	const emblem = (await page.getByRole('banner').locator('img').boundingBox())!;
+	expect(emblem.y).toBeGreaterThanOrEqual(bar.y);
+	expect(emblem.y + emblem.height).toBeLessThanOrEqual(bar.y + bar.height);
+});

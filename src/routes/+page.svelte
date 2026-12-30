@@ -14,7 +14,7 @@
     />
 </svelte:head>
 
-<section id="site-title" class="border-b pb-6">
+<section id="site-title" class="border-b-3 border-gold pb-6">
     <SiteTitle
         title="TITFUL.org"
         description="Six policies for fair play: the same rules for everyone, with no special protection for the wealthy."

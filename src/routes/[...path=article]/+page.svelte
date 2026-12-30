@@ -26,7 +26,7 @@
     <h1 class="text-balance">{article.title}</h1>
     <div class="article-copy mt-6 max-w-3xl">
         {#if article.inProgress}
-            <p data-testid="in-progress" class="rounded-lg border border-gray-400 bg-gray-50 px-4 py-3">
+            <p data-testid="in-progress" class="rounded-lg border border-gold bg-card px-4 py-3">
                 <strong>We're still working on this article.</strong>
                 This is a short version.
             </p>

@@ -108,19 +108,16 @@ const copyLinks = (page: Page) =>
 for (const route of routes) {
 	test(`${route} sets links to other pages apart from references`, async ({ page }) => {
 		await openRoute(page, route);
-		const [blue, nearBlack] = await rgbaOf(page, ['#034af3', 'oklch(0.218 0.008 223.9)']);
-		expect(contrast(blue, [255, 255, 255, 1]), 'contrast of page links').toBeGreaterThanOrEqual(4.5);
+		const [blue, navy, ivory] = await rgbaOf(page, ['#034af3', '#142638', '#f5f1e7']);
+		expect(contrast(blue, ivory), 'contrast of page links').toBeGreaterThanOrEqual(4.5);
 
 		for (const link of await copyLinks(page)) {
 			// The style is decided from the href, so an absolute URL would make a page link look like a reference.
 			expect(link.hostname, `${link.name}: link to site pages with resolve()`).not.toMatch(/(^|\.)titful\.org$/);
 			const [color, underline] = await rgbaOf(page, [link.color, link.underline]);
-			// ArticleButton is styled like the site's grey controls instead.
-			if (link.button) {
-				expect(Math.max(...color.slice(0, 3)) - Math.min(...color.slice(0, 3)), `grey text of ${link.name}`).toBeLessThan(40);
-				continue;
-			}
-			expect(show(color), `color of ${link.name}`).toBe(show(link.toPage ? blue : nearBlack));
+			// ArticleButton is styled as a button instead, with navy text.
+			expect(show(color), `color of ${link.name}`).toBe(show(link.toPage && !link.button ? blue : navy));
+			if (link.button) continue;
 			if (link.toPage) expect(show(underline), `underline of ${link.name}`).toBe(show(blue));
 			else expect(underline[3], `faint underline of ${link.name}`).toBeCloseTo(0.3, 1);
 		}

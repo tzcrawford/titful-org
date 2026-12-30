@@ -36,6 +36,8 @@
     --color-card: var(--card);
     --color-foreground: var(--foreground);
     --color-background: var(--background);
+    --color-gold: var(--gold);
+    --color-control-hover: var(--control-hover);
     --radius-sm: calc(var(--radius) * 0.6);
     --radius-md: calc(var(--radius) * 0.8);
     --radius-lg: var(--radius);
@@ -47,7 +49,7 @@
 
 @layer base {
     * {
-        @apply border-border outline-ring/50;
+        @apply border-border outline-ring;
     }
     body {
         @apply bg-background text-foreground;
@@ -59,34 +61,39 @@
     }
 
     :root {
-        --background: oklch(1 0 0);
-        --foreground: oklch(0.148 0.004 228.8);
+        /* The emblem's three colors: ivory background, navy text, gold rules and outlines. Gold is too pale
+           on ivory (2.18:1) for text or focus rings. */
+        --background: #f5f1e7;
+        --foreground: #142638;
+        --gold: #c5a059;
         --radius: 0.625rem;
         
-        --card: oklch(1 0 0);
+        /* Article buttons and notices */
+        --card: #fbf9f3;
         --card-foreground: var(--foreground);
         /* Surfaces */
         --popover: var(--card);
         --popover-foreground: var(--foreground);
-        /* Primary (links, main actions) */
-        --primary: oklch(0.218 0.008 223.9);
-        --primary-foreground: oklch(0.987 0.002 197.1);
-        /* Secondary (neutral light gray) */
-        --secondary: oklch(0.963 0.002 197.1);
-        --secondary-foreground: oklch(0.218 0.008 223.9);
+        /* Primary (citations and source links) */
+        --primary: var(--foreground);
+        --primary-foreground: var(--background);
+        /* Secondary (accordion rows and other buttons, a darker ivory) */
+        --secondary: #e9e2d0;
+        --secondary-foreground: var(--foreground);
+        --control-hover: #ded4bb; /* hovered or pressed */
         /* Muted (less contrasty text) */
-        --muted: oklch(0.963 0.002 197.1);
-        --muted-foreground: oklch(0.56 0.021 213.5);
+        --muted: var(--secondary);
+        --muted-foreground: #4d5a68;
         /* Accent */
-        --accent: oklch(0.963 0.002 197.1);
-        --accent-foreground: oklch(0.218 0.008 223.9);
+        --accent: var(--secondary);
+        --accent-foreground: var(--foreground);
         /* Destructive (keep a red tone for consistency) */
         --destructive: oklch(0.577 0.245 27.325);
         --destructive-foreground: oklch(0.98 0 0);
         /* Borders & inputs */
-        --border: oklch(0.925 0.005 214.3);
+        --border: #d8cdb4;
         --input: var(--border);
-        --ring: oklch(0.723 0.014 214.4);
+        --ring: var(--foreground);
         /* Charts (optional defaults) */
         --chart-1: oklch(0.87 0 0);
         --chart-2: oklch(0.556 0 0);
@@ -344,7 +351,7 @@
     input[type='button'],
     input[type='submit'],
     input[type='reset'] {
-        @apply rounded border bg-gray-200 px-2 py-1 text-gray-900 hover:bg-gray-300 focus:border-ring focus:ring-2 focus:ring-ring focus:outline-none active:bg-primary disabled:bg-gray-300 disabled:text-gray-100 disabled:cursor-not-allowed;
+        @apply rounded border bg-secondary px-2 py-1 text-secondary-foreground hover:bg-control-hover focus:border-ring focus:ring-2 focus:ring-ring focus:outline-none active:bg-control-hover disabled:bg-secondary disabled:text-muted-foreground disabled:cursor-not-allowed;
     }
 
     /* Checkbox & Radio */
@@ -467,13 +474,13 @@
     /* Links to other pages of this site stand out from references: superscripts (#ref-1) and links to
        sources (https:). Match by exclusion, because server rendering writes page links relative
        ("../pillars/trust-busting"), so they don't start with "/".
-       ArticleButton is left out: it has the greys of the site's controls. */
+       ArticleButton is left out: it's styled as a button. */
     .article-copy a[href]:not([href*=':'], [href^='#'], [data-slot='article-button']) {
         color: var(--color-hyperlink);
         text-decoration-color: currentColor;
     }
     .article-copy a[href]:not([href*=':'], [href^='#'], [data-slot='article-button']):hover {
-        /* Important: the accordion's own hover:text-foreground would turn page links near-black. */
+        /* Important: the accordion's own hover:text-foreground would turn page links navy. */
         color: var(--color-hyperlink-hover) !important;
         text-decoration-thickness: 2px;
     }
