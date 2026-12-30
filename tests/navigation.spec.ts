@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
-import { doesntInclude } from '../src/lib/articles';
+import { articles, doesntInclude } from '../src/lib/articles';
+import { headerMenu, headerNav, menuButton, openHeaderMenu } from './locators';
 import { openRoute, routes } from './routes';
 
 const scrollTop = (page: Page) => page.evaluate(() => window.scrollY);
@@ -9,27 +10,54 @@ test.describe('navigation', () => {
 		await openRoute(page, '/');
 	});
 
-	test('header links reach their sections', async ({ page }) => {
-		const header = page.getByRole('navigation', { name: 'Main navigation' });
-
-		await header.getByRole('link', { name: 'FAQs' }).click();
-		await expect(page).toHaveURL(/\/#faqs$/);
-		await expect(page.locator('#faqs')).toBeInViewport();
-
-		await header.getByRole('link', { name: 'What is TITFUL' }).click();
+	test("the bar's link reaches its section", async ({ page }) => {
+		await page.locator('#faqs').scrollIntoViewIfNeeded();
+		await headerNav(page).getByRole('link', { name: 'What is TITFUL' }).click();
 		await expect(page).toHaveURL(/\/#what-is$/);
 		await expect(page.locator('#what-is')).toBeInViewport();
 	});
 
-	for (const [width, name] of [[1280, doesntInclude.title], [375, 'Not included']] as const) {
-		test(`the "${name}" header link opens the page of left-out topics at ${width}px`, async ({ page }) => {
-			await page.setViewportSize({ width, height: 800 });
-			await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link', { name, exact: true }).click();
-			await expect(page).toHaveURL(new RegExp(`/${doesntInclude.path}$`));
-			await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
-			await expect.poll(() => scrollTop(page)).toBeLessThan(100);
+	for (const [name, id] of [['FAQs', 'faqs'], ['What is TITFUL', 'what-is']] as const) {
+		test(`"${name}" in the menu scrolls to its section and closes the menu`, async ({ page }) => {
+			// Start away from both sections, so a dead link can't pass.
+			await page.locator('#doesnt-include').scrollIntoViewIfNeeded();
+			const menu = await openHeaderMenu(page);
+			await menu.getByRole('link', { name, exact: true }).click();
+			await expect(page).toHaveURL(new RegExp(`/#${id}$`));
+			await expect(page.locator(`#${id}`)).toBeInViewport();
+			await expect(menu).toBeHidden();
 		});
 	}
+
+	test('the menu opens the page of left-out topics, and closes', async ({ page }) => {
+		const menu = await openHeaderMenu(page);
+		await menu.getByRole('link', { name: doesntInclude.title, exact: true }).click();
+		await expect(page).toHaveURL(new RegExp(`/${doesntInclude.path}$`));
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
+		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
+		await expect(menu).toBeHidden();
+	});
+
+	test('Back and Forward close the menu', async ({ page }) => {
+		await (await openHeaderMenu(page)).getByRole('link', { name: doesntInclude.title, exact: true }).click();
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
+		for (const [go, title] of [['goBack', 'TITFUL.org'], ['goForward', doesntInclude.title]] as const) {
+			const menu = await openHeaderMenu(page);
+			await page[go]();
+			await expect(page.getByRole('heading', { level: 1 })).toHaveText(title);
+			await expect(menu).toBeHidden();
+		}
+	});
+
+	test("the bar's link, followed by keyboard, closes the open menu", async ({ page }) => {
+		const menu = await openHeaderMenu(page);
+		await page.keyboard.press('Shift+Tab');
+		await expect(headerNav(page).getByRole('link', { name: 'What is TITFUL' }).first()).toBeFocused();
+		await expect(menu).toBeVisible();
+		await page.keyboard.press('Enter');
+		await expect(page).toHaveURL(/\/#what-is$/);
+		await expect(menu).toBeHidden();
+	});
 
 	test('the home page has three sections, in order', async ({ page }) => {
 		await expect(page.locator('main > div > section > div > h2')).toHaveText(['What is TITFUL?', doesntInclude.title, 'FAQs']);
@@ -50,7 +78,7 @@ test.describe('navigation', () => {
 
 	test('the footer title link goes to the home page', async ({ page }) => {
 		// Start away from the top of the home page, so a dead link can't pass.
-		await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link', { name: 'FAQs' }).click();
+		await (await openHeaderMenu(page)).getByRole('link', { name: 'FAQs' }).click();
 		await expect(page).toHaveURL(/\/#faqs$/);
 		await page.getByRole('contentinfo').getByRole('link', { name: 'TITFUL.org' }).click();
 		await expect(page).toHaveURL(/\/$/);
@@ -58,62 +86,174 @@ test.describe('navigation', () => {
 	});
 });
 
-test('the tighter phone spacing stays in the header', async ({ page }) => {
-	await page.setViewportSize({ width: 320, height: 800 });
-	await page.goto('/');
-	await expect(page.getByRole('contentinfo').getByRole('link', { name: 'Back to top' })).toHaveCSS('padding-left', '12px');
-	await expect(page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link').first()).toHaveCSS('padding-left', '4px');
+// Article pages ship no JavaScript, so the menu has to work without it everywhere.
+for (const javaScriptEnabled of [false, true]) {
+	test.describe(`the header menu with JavaScript ${javaScriptEnabled ? 'on' : 'off'}`, () => {
+		test.use({ javaScriptEnabled });
+
+		for (const route of ['/', `/${doesntInclude.path}`, `/${articles[0].path}`]) {
+			test(`opens and closes by mouse and keyboard on ${route}`, async ({ page }) => {
+				await openRoute(page, route);
+				const button = menuButton(page);
+				const menu = headerMenu(page);
+				await expect(menu).toBeHidden();
+				await expect(button.locator('svg')).toBeVisible();
+				expect(await button.locator('svg').boundingBox(), 'three-line icon').toMatchObject({ width: 24, height: 24 });
+
+				await button.click();
+				await expect(menu.getByRole('link')).toHaveText(['What is TITFUL', doesntInclude.title, 'FAQs']);
+				for (const link of await menu.getByRole('link').all()) await expect(link).toBeVisible();
+				await button.click();
+				await expect(menu).toBeHidden();
+
+				// A click outside.
+				await button.click();
+				await expect(menu).toBeVisible();
+				await page.mouse.click(5, 400);
+				await expect(menu).toBeHidden();
+
+				// The button is the Tab stop after the bar's link, and the menu's first link the one after it.
+				await headerNav(page).getByRole('link', { name: 'What is TITFUL' }).focus();
+				await page.keyboard.press('Tab');
+				await expect(button).toBeFocused();
+				for (const key of ['Enter', 'Space']) {
+					await page.keyboard.press(key);
+					await expect(menu).toBeVisible();
+					await page.keyboard.press('Tab');
+					await expect(menu.getByRole('link').first()).toBeFocused();
+					await page.keyboard.press('Escape');
+					await expect(menu).toBeHidden();
+					await expect(button).toBeFocused();
+				}
+			});
+		}
+	});
+}
+
+test.describe('with JavaScript off', () => {
+	test.use({ javaScriptEnabled: false });
+
+	for (const route of routes) {
+		test(`every menu link works on ${route}`, async ({ page }) => {
+			for (const [name, url, target] of [
+				['What is TITFUL', /\/#what-is$/, '#what-is'],
+				[doesntInclude.title, new RegExp(`/${doesntInclude.path}$`), 'h1'],
+				['FAQs', /\/#faqs$/, '#faqs']
+			] as const) {
+				await page.goto(route);
+				await (await openHeaderMenu(page)).getByRole('link', { name, exact: true }).click();
+				await expect(page).toHaveURL(url);
+				await expect(page.locator(target)).toBeInViewport();
+			}
+		});
+	}
 });
 
-// Links that wrap spill out of the fixed-height bar without any sideways scroll, so narrow-screen.spec.ts can't see it.
-for (const width of [320, 359, 360, 375, 429, 430, 479, 480, 639, 640, 1280]) {
-	test(`the header links fit on one line inside the bar at ${width}px`, async ({ page }) => {
+test('a tap opens and closes the menu', async ({ browser, baseURL }) => {
+	const context = await browser.newContext({ baseURL, hasTouch: true, viewport: { width: 375, height: 800 } });
+	const page = await context.newPage();
+	await openRoute(page, '/');
+	await menuButton(page).tap();
+	await expect(headerMenu(page)).toBeVisible();
+	await menuButton(page).tap();
+	await expect(headerMenu(page)).toBeHidden();
+	await context.close();
+});
+
+// The browser works the state out from the popover, with no aria-expanded in the page, so read it from the
+// browser's own accessibility tree.
+test('a screen reader hears "Menu" and whether it is open', async ({ page }) => {
+	await page.goto(`/${articles[0].path}`);
+	const client = await page.context().newCDPSession(page);
+	const button = async () => {
+		const { nodes } = await client.send('Accessibility.getFullAXTree');
+		const node = nodes.find((n) => n.role?.value === 'button' && n.name?.value === 'Menu');
+		return { found: !!node, expanded: node?.properties?.find((p) => p.name === 'expanded')?.value.value };
+	};
+	expect(await button()).toEqual({ found: true, expanded: false });
+	await openHeaderMenu(page);
+	expect(await button()).toEqual({ found: true, expanded: true });
+});
+
+// Text that wraps spills out of the fixed-height bar without any sideways scroll, so narrow-screen.spec.ts can't see it.
+// The page's text is in px, but a reader's browser font size still changes every rem.
+for (const [width, font] of [[320, 16], [480, 16], [768, 16], [1280, 16], [320, 32]] as const) {
+	test(`the bar fits on one line and the menu on the screen at ${width}px with a ${font}px browser font`, async ({ page }) => {
 		await page.setViewportSize({ width, height: 800 });
-		for (const route of width === 320 || width === 375 ? routes : ['/']) {
+		for (const route of routes) {
 			await page.goto(route);
+			if (font !== 16) await page.addStyleTag({ content: `html { font-size: ${font}px; }` });
 			const bar = (await page.getByRole('banner').boundingBox())!;
 			const titleLink = page.getByRole('banner').getByRole('link', { name: 'TITFUL.org', exact: true });
-			const title = (await titleLink.boundingBox())!;
 			// The word shows beside the emblem from 480px. Below, it's still in the page, as the link's name.
 			const word = (await titleLink.getByText('TITFUL.org').boundingBox())!;
 			if (width < 480) expect(word.width, `width of the hidden word on ${route}`).toBeLessThanOrEqual(1);
 			else expect(word.width, `width of the word on ${route}`).toBeGreaterThan(40);
-			const links = await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link').all();
-			expect(links).toHaveLength(3);
-			// The full title from 640px, the short label below.
-			await expect(links[1]).toHaveAccessibleName(width < 640 ? 'Not included' : doesntInclude.title);
-			let left = title.x + title.width;
-			for (const link of links) {
-				const lines = await link.evaluate((el) => {
-					const range = document.createRange();
-					range.selectNodeContents(el);
-					return new Set([...range.getClientRects()].filter((r) => r.width > 0).map((r) => Math.round(r.top))).size;
-				});
-				expect(lines, `lines of text on ${route}`).toBe(1);
-				const box = (await link.boundingBox())!;
+
+			// Left to right: the title, the one link, the button at the far right.
+			const link = headerNav(page).getByRole('link');
+			await expect(link).toHaveText('What is TITFUL');
+			let left = 0;
+			for (const item of [titleLink, link, menuButton(page)]) {
+				const box = (await item.boundingBox())!;
 				expect(box.x, `overlap on ${route}`).toBeGreaterThanOrEqual(left - 0.5);
 				expect(box.y).toBeGreaterThanOrEqual(bar.y);
 				expect(box.y + box.height).toBeLessThanOrEqual(bar.y + bar.height);
 				left = box.x + box.width;
 			}
+			const lines = await link.evaluate((el) => {
+				const range = document.createRange();
+				range.selectNodeContents(el);
+				return new Set([...range.getClientRects()].filter((r) => r.width > 0).map((r) => Math.round(r.top))).size;
+			});
+			expect(lines, `lines of text on ${route}`).toBe(1);
 			const contentEdge = await page
 				.locator('header > div')
 				.evaluate((el) => el.getBoundingClientRect().right - parseFloat(getComputedStyle(el).paddingRight));
-			expect(left, `right edge on ${route}`).toBeLessThanOrEqual(contentEdge + 0.5);
+			expect(Math.abs(left - contentEdge), `the button is at the right edge on ${route}`).toBeLessThanOrEqual(0.5);
+
+			// The menu covers the page below the bar, its right edge in line with the button's.
+			const pageSize = () =>
+				page.evaluate(() => {
+					const { scrollHeight, scrollWidth, clientWidth } = document.documentElement;
+					return { height: scrollHeight, sideways: scrollWidth - clientWidth };
+				});
+			const before = await pageSize();
+			const menu = (await (await openHeaderMenu(page)).boundingBox())!;
+			expect(menu.x, `menu on the screen on ${route}`).toBeGreaterThanOrEqual(0);
+			expect(Math.abs(menu.x + menu.width - left), `menu in line with the button on ${route}`).toBeLessThanOrEqual(0.5);
+			expect(menu.y, `menu below the bar on ${route}`).toBeGreaterThanOrEqual(bar.y + bar.height);
+			expect(menu.y - (bar.y + bar.height), `menu just under the bar on ${route}`).toBeLessThanOrEqual(8);
+			expect(await pageSize(), `page size with the menu open on ${route}`).toEqual(before);
+			// With a 32px font, the home page's title and some article text are themselves wider than the phone.
+			if (font === 16) expect(before.sideways, `sideways scroll on ${route}`).toBeLessThanOrEqual(0);
 		}
 	});
 }
 
-// The page's text is in px, but a reader's browser font size still changes every rem.
-for (const width of [430, 480, 640]) {
-	test(`the header links stay on the screen with a 32px browser font at ${width}px`, async ({ page }) => {
-		await page.setViewportSize({ width, height: 800 });
-		await page.goto('/');
-		await page.addStyleTag({ content: 'html { font-size: 32px; }' });
-		const last = (await page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link').last().boundingBox())!;
-		expect(last.x + last.width).toBeLessThanOrEqual(width);
-	});
-}
+test('the menu opens just under the bar on a scrolled page', async ({ page }) => {
+	await openRoute(page, '/pillars/ip-abolition');
+	await page.evaluate(() => window.scrollTo({ top: 1000, behavior: 'instant' }));
+	expect(await scrollTop(page)).toBe(1000);
+	const menu = await openHeaderMenu(page);
+	const bar = (await page.getByRole('banner').boundingBox())!;
+	const gap = (await menu.boundingBox())!.y - (bar.y + bar.height);
+	expect(gap).toBeGreaterThanOrEqual(0);
+	expect(gap).toBeLessThanOrEqual(8);
+	await expect(menu).toBeInViewport({ ratio: 1 });
+});
+
+test('in a window shorter than the menu, the menu scrolls to its last link', async ({ page }) => {
+	await page.setViewportSize({ width: 320, height: 180 });
+	await openRoute(page, '/');
+	const menu = await openHeaderMenu(page);
+	const box = (await menu.boundingBox())!;
+	expect(box.y + box.height).toBeLessThanOrEqual(180);
+	const last = menu.getByRole('link').last();
+	await expect(last).not.toBeInViewport({ ratio: 1 });
+	await last.scrollIntoViewIfNeeded();
+	await expect(last).toBeInViewport({ ratio: 1 });
+});
 
 test('the emblem stays inside the header bar with a 9px browser font', async ({ page }) => {
 	await page.goto('/');

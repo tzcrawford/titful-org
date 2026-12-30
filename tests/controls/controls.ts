@@ -1,8 +1,9 @@
 import type { Locator, Page } from '@playwright/test';
 import { openRoute } from '../routes';
 
-// Every control a reader can use on the current page, found by selector so that new
-// controls and routes are covered without edits.
+// Every control visible on the current page, found by selector so that new visible controls
+// and routes are covered without edits. The header menu's links are left out: they're hidden
+// until the menu opens. tests/emblem-and-colors.spec.ts checks them.
 export const allControls = (page: Page) => page.locator('a[href]:visible, button:visible:not(:disabled)');
 
 export async function labelOf(control: Locator): Promise<string> {

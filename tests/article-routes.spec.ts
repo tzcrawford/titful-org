@@ -181,24 +181,6 @@ for (const article of articles) {
 				article.inProgress ? 1 : 0
 			);
 		});
-
-		test('the header reaches the home page sections and the page of left-out topics', async ({ page }) => {
-			await page.goto(route);
-			const header = page.getByRole('navigation', { name: 'Main navigation' });
-			await header.getByRole('link', { name: 'FAQs' }).click();
-			await expect(page).toHaveURL(/\/#faqs$/);
-			await expect(page.locator('#faqs')).toBeInViewport();
-
-			await page.goto(route);
-			await header.getByRole('link', { name: 'What is TITFUL' }).click();
-			await expect(page).toHaveURL(/\/#what-is$/);
-			await expect(page.locator('#what-is')).toBeInViewport();
-
-			await page.goto(route);
-			await header.getByRole('link', { name: doesntInclude.title, exact: true }).click();
-			await expect(page).toHaveURL(new RegExp(`/${doesntInclude.path}$`));
-			await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
-		});
 	});
 }
 

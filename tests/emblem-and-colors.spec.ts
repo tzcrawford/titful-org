@@ -3,6 +3,7 @@ import { articles, doesntInclude } from '../src/lib/articles';
 import { backgrounds, contrast, rgbaOf, show, type Rgba } from './controls/colors';
 import { openForMeasuring } from './controls/controls';
 import { colorFunction, drawnShadows } from './controls/css';
+import { headerNav, menuButton, openHeaderMenu } from './locators';
 import { openRoute, routes } from './routes';
 
 // CAP-19: the emblem shows on every page, and the site takes its colors: ivory, navy and gold. The colors
@@ -212,7 +213,8 @@ const controls: { name: string; route: string; find: (page: Page) => Locator; re
 		rest: row
 	},
 	{ name: 'article button', route: '/', find: (page) => page.locator('#background [data-slot="article-button"]'), rest: button },
-	{ name: "a row's article button", route: '/', find: (page) => page.getByRole('link', { name: 'Read article: Trust busting' }), rest: button }
+	{ name: "a row's article button", route: '/', find: (page) => page.getByRole('link', { name: 'Read article: Trust busting' }), rest: button },
+	{ name: 'menu button', route: '/', find: menuButton, rest: row }
 ];
 
 // The ring that shows focus: an outline outside the control, or a box shadow drawn inside it or around it.
@@ -262,7 +264,7 @@ for (const { name, route, find, rest } of controls) {
 }
 
 for (const [name, route, find] of [
-	['header link', '/', (page: Page) => page.getByRole('banner').getByRole('link', { name: 'FAQs' })],
+	['header link', '/', (page: Page) => headerNav(page).getByRole('link', { name: 'What is TITFUL' })],
 	['citation', '/pillars/ip-abolition', (page: Page) => page.locator('.article-copy sup a').first()],
 	['page link', '/pillars/ip-abolition', (page: Page) => page.locator('.article-copy a[href*="pillars/"]').first()]
 ] as const) {
@@ -276,3 +278,24 @@ for (const [name, route, find] of [
 		expect(contrast(color, surroundings, surroundings), 'focus ring contrast').toBeGreaterThanOrEqual(3);
 	});
 }
+
+test('the menu is pale ivory, with readable links and a clear focus ring', async ({ page }) => {
+	await openForMeasuring(page, '/');
+	const menu = await openHeaderMenu(page);
+	await expect(menu).toHaveCSS('background-color', 'rgb(251, 249, 243)');
+	await page.keyboard.press('Tab');
+	const link = menu.getByRole('link').first();
+	await expect(link).toBeFocused();
+	for (const [state, background] of [['at rest', button], ['hovered', row]] as const) {
+		if (state === 'hovered') await link.hover();
+		const { own, surroundings } = await backgrounds(page, link);
+		const [text] = await rgbaOf(page, [await link.evaluate((el) => getComputedStyle(el).color)]);
+		const [expected] = await rgbaOf(page, [background]);
+		expect(show(own), `background ${state}`).toBe(show(expected));
+		expect(show(text), `text ${state}`).toBe(navy);
+		expect(contrast(text, own, own), `text contrast ${state}`).toBeGreaterThanOrEqual(4.5);
+		const { color } = await focusRing(page, link);
+		expect(show(color), `focus ring ${state}`).toBe(navy);
+		expect(contrast(color, surroundings, surroundings), `focus ring contrast ${state}`).toBeGreaterThanOrEqual(3);
+	}
+});
