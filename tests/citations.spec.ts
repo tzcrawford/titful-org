@@ -7,10 +7,6 @@ import { sources } from '../src/lib/sources';
 // Embedded content, on the home page, cites with inline links instead.
 test.use({ javaScriptEnabled: false });
 
-// Articles that still cite with inline links. Remove an article from this list in the story that converts
-// it to <Cite>: from then on any external link in its body outside References fails.
-const inlineCitationsUntilConverted = ['background'];
-
 for (const article of articles) {
 	const route = `/${article.path}`;
 
@@ -51,10 +47,8 @@ for (const article of articles) {
 				.map((link) => (link as HTMLAnchorElement).href)
 				.filter((href) => new URL(href).origin !== location.origin)
 		);
-		if (!inlineCitationsUntilConverted.includes(article.path)) {
-			expect(inline, `inline source links on ${route}; cite them with <Cite>`).toEqual([]);
-			expect(distinct, `sources cited on ${route}`).toBeGreaterThan(0);
-		}
+		expect(inline, `inline source links on ${route}; cite them with <Cite>`).toEqual([]);
+		expect(distinct, `sources cited on ${route}`).toBeGreaterThan(0);
 	});
 }
 

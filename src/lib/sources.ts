@@ -2077,6 +2077,186 @@ const sourceData = {
 		volume: '31',
 		pages: '105–134',
 		url: 'https://doi.org/10.3162/036298006x201742'
+	},
+	'chetty-2016-absolute-mobility': {
+		authors: ['Chetty, R.', 'Grusky, D.', 'Hell, M.', 'Hendren, N.', 'Manduca, R.', 'Narang, J.'],
+		title: 'The Fading American Dream: Trends in Absolute Income Mobility since 1940 (executive summary)',
+		year: 2016,
+		url: 'https://economics.mit.edu/sites/default/files/2023-07/abs_mobility_summary.pdf'
+	},
+	'kalla-broockman-2016-donor-access': {
+		authors: ['Kalla, J. L.', 'Broockman, D. E.'],
+		title: 'Campaign Contributions Facilitate Access to Congressional Officials: A Randomized Field Experiment',
+		container: 'American Journal of Political Science',
+		year: 2016,
+		volume: '60',
+		pages: '545–558',
+		url: 'https://econpapers.repec.org/RePEc:wly:amposc:v:60:y:2016:i:3:p:545-558'
+	},
+	'richter-2009-lobbying-and-taxes': {
+		authors: ['Richter, B. K.', 'Samphantharak, K.', 'Timmons, J. F.'],
+		title: 'Lobbying and Taxes',
+		container: 'American Journal of Political Science',
+		year: 2009,
+		volume: '53',
+		pages: '893–909',
+		url: 'https://ideas.repec.org/a/wly/amposc/v53y2009i4p893-909.html'
+	},
+	'elkjaer-klitgaard-2024-responsiveness': {
+		authors: ['Elkjær, M. A.', 'Klitgaard, M. B.'],
+		title: 'Economic Inequality and Political Responsiveness: A Systematic Review',
+		container: 'Perspectives on Politics',
+		year: 2024,
+		volume: '22',
+		pages: '318–337',
+		url: 'https://doi.org/10.1017/S1537592721002188'
+	},
+	'enns-2015-reconsidering-the-middle': {
+		authors: ['Enns, P. K.'],
+		title: 'Reconsidering the Middle: A Reply to Martin Gilens',
+		container: 'Perspectives on Politics',
+		year: 2015,
+		volume: '13',
+		pages: '1072–1074',
+		url: 'https://www.cambridge.org/core/journals/perspectives-on-politics/article/reconsidering-the-middle-a-reply-to-martin-gilens/E7F81CA9E682686316488FC3F488840D'
+	},
+	'huber-huo-stephens-2019-top-income-shares': {
+		authors: ['Huber, E.', 'Huo, J.', 'Stephens, J. D.'],
+		title: 'Power, policy, and top income shares',
+		container: 'Socio-Economic Review',
+		year: 2019,
+		volume: '17',
+		pages: '231–253',
+		url: 'https://academic.oup.com/ser/article/17/2/231/4096441'
+	},
+	'ipsos-2025-populism': {
+		title: '"The system is broken": Ipsos study across 31 countries reveals deepening distrust in politics and elites',
+		container: 'Ipsos',
+		year: 2025,
+		url: 'https://www.ipsos.com/en-uk/system-broken-ipsos-study-across-31-countries-reveals-deepening-distrust-politics-and-elites'
+	},
+	'pew-2024-global-elections': {
+		authors: ['Wike, R.', 'Fagan, M.', 'Clancy, L.'],
+		title: 'Global Elections in 2024: What We Learned in a Year of Political Disruption',
+		container: 'Pew Research Center',
+		year: 2024,
+		url: 'https://www.pewresearch.org/global/2024/12/11/global-elections-in-2024-what-we-learned-in-a-year-of-political-disruption/'
+	},
+	'orth-2026-republican-approval': {
+		authors: ['Orth, T.'],
+		title: 'Trump is losing Republicans on inflation, but not on immigration',
+		container: 'YouGov',
+		year: 2026,
+		url: 'https://yougov.com/en-us/articles/56191-trump-is-losing-republicans-on-inflation-but-not-on-immigration'
+	},
+	'condon-2026-trump-family-deals': {
+		authors: ['Condon, B.'],
+		title: "How the Trump family's business deals could open the door for future presidents to profit from office",
+		container: 'Associated Press, via PBS News',
+		year: 2026,
+		url: 'https://www.pbs.org/newshour/politics/how-the-trump-familys-business-deals-could-open-the-door-for-future-presidents-to-profit-from-office'
+	},
+	'tucker-2025-pardons': {
+		authors: ['Tucker, E.'],
+		title: "Trump's latest pardons benefit an array of political allies and public figures",
+		container: 'Associated Press, via KSAT',
+		year: 2025,
+		url: 'https://www.ksat.com/news/politics/2025/05/29/trumps-latest-pardons-benefit-an-array-of-political-allies-and-public-figures/'
+	},
+	'jaureguy-2025-libra': {
+		authors: ['Jaureguy, M.'],
+		title: "$LIBRA scandal: Milei used presidential role to spread 'scam,' commission concludes",
+		container: 'Buenos Aires Herald',
+		year: 2025,
+		url: 'https://buenosairesherald.com/politics/libra-crypto-scandal-milei-used-presidential-role-to-spread-alleged-scam-congress-report-concludes'
+	},
+	'buenos-aires-herald-2026-recession': {
+		title: 'Recession is now official: GDP fell 1.6% in the third quarter',
+		container: 'Buenos Aires Herald',
+		year: 2026,
+		url: 'https://buenosairesherald.com/economics/recession-is-now-official-gdp-fell-1-6-in-the-third-quarter'
+	},
+	'buenos-aires-herald-2026-imf': {
+		title: 'IMF unlocks US$900 million for Argentina following board approval',
+		container: 'Buenos Aires Herald',
+		year: 2026,
+		url: 'https://buenosairesherald.com/economics/imf-unlocks-us900-million-for-argentina-following-board-approval'
+	},
+	'gillespie-2026-argentina-swap-line': {
+		authors: ['Gillespie, P.', 'Tobias, M.', 'Olivera Doll, I.'],
+		title: 'Argentina pays US swap line, bondholders in boost for Milei',
+		container: 'Bloomberg, via Buenos Aires Times',
+		year: 2026,
+		url: 'https://batimes.com.ar/news/economy/argentina-pays-us-swap-line-bondholders-in-boost-for-milei.phtml'
+	},
+	'al-jazeera-2026-magyar': {
+		title: "Peter Magyar sworn in as Hungary's PM, ending Orban's 16 years in power",
+		container: 'Al Jazeera',
+		year: 2026,
+		url: 'https://www.aljazeera.com/news/2026/5/9/peter-magyar-sworn-in-as-hungarys-pm-ending-orbans-16-years-in-power'
+	},
+	'deloy-2023-greek-elections': {
+		authors: ['Deloy, C.'],
+		title: 'General Elections in Greece, 25th June 2023',
+		container: 'European Elections Monitor, Robert Schuman Foundation',
+		year: 2023,
+		url: 'https://old.robert-schuman.eu/en/doc/oee/oee-2055-en.pdf'
+	},
+	'kathimerini-2024-poll': {
+		title: 'Ruling conservatives lead with lower percentage in poll',
+		container: 'Kathimerini',
+		year: 2024,
+		url: 'https://www.ekathimerini.com/news/1251576/ruling-conservatives-lead-with-lower-percentage-in-poll/'
+	},
+	'kokkinidis-2024-kasselakis': {
+		authors: ['Kokkinidis, T.'],
+		title: 'SYRIZA in Disarray as Ousted Leader Kasselakis Eyes New Party',
+		container: 'Greek Reporter',
+		year: 2024,
+		url: 'https://greekreporter.com/2024/11/09/syriza-ousted-leader-kasselakis-new-party/'
+	},
+	'nyfed-2026-recent-graduates': {
+		title: 'The Labor Market for Recent College Graduates',
+		container: 'Federal Reserve Bank of New York',
+		year: 2026,
+		url: 'https://www.newyorkfed.org/research/college-labor-market'
+	},
+	'nar-2026-first-time-buyers': {
+		title: 'First-Time Home Buyer Share Inches Up to 22%, Median Age Remains at Record High of 40',
+		container: 'National Association of Realtors',
+		year: 2026,
+		url: 'https://www.nar.realtor/newsroom/first-time-home-buyer-share-inches-up-to-22-median-age-remains-at-record-high-of-40'
+	},
+	'nar-2021-profile-highlights': {
+		authors: ['Lautz, J.', 'Dunn, M.', 'Snowden, B.', 'Christopherson, M.', 'Holmes, S.'],
+		title: '2021 Profile of Home Buyers and Sellers (highlights)',
+		container: 'National Association of Realtors',
+		year: 2021,
+		url: 'https://www.nar.realtor/sites/default/files/documents/2021-highlights-from-the-profile-of-home-buyers-and-sellers-11-11-2021.pdf'
+	},
+	'florida-realtors-2026-first-time-buyers': {
+		title: 'First-time buyer age holds at 40, with cash purchases shaping the median',
+		container: 'Florida Realtors',
+		year: 2026,
+		url: 'https://www.floridarealtors.org/news-media/news-articles/2026/11/first-time-buyer-age-holds-40-cash-purchases-shaping-median'
+	},
+	'census-2026-age-at-first-marriage': {
+		title: 'Table MS-2. Estimated Median Age at First Marriage, by Sex: 1890 to Present',
+		container: 'US Census Bureau',
+		year: 2026,
+		url: 'https://www.census.gov/data/tables/time-series/demo/families/marital.html'
+	},
+	'us-constitution-tenth-amendment': {
+		title: 'Tenth Amendment',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/constitution/tenth_amendment'
+	},
+	'madison-1788-federalist-45': {
+		authors: ['Madison, J.'],
+		title: 'The Federalist No. 45',
+		container: 'The Avalon Project, Yale Law School',
+		year: 1788,
+		url: 'https://avalon.law.yale.edu/18th_century/fed45.asp'
 	}
 } satisfies Record<string, Source>;
 

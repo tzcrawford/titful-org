@@ -15,9 +15,9 @@ import SinglePayer from '$lib/components/content/what-is/doesnt-include/SinglePa
 import StudentDebt from '$lib/components/content/what-is/doesnt-include/StudentDebt.svelte';
 
 // One component per article, keyed by the path in articles.ts. Each article is written once and
-// rendered from this one component. The home-page accordion shows the same component, or, for a
-// written pillar, its summary in pillars/summaries/. The topics TITFUL leaves out are summarized on
-// /what-titful-doesnt-include, in doesnt-include/Topics.svelte.
+// rendered from this one component. The home page shows summaries instead: BackgroundSummary.svelte,
+// and in the accordion each pillar's in pillars/summaries/. The topics TITFUL leaves out are summarized
+// on /what-titful-doesnt-include, in doesnt-include/Topics.svelte.
 export const articleComponents: Record<string, Component> = {
 	background: Background,
 	'pillars/transparency-rules': TransparencyRules,

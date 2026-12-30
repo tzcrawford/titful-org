@@ -17,7 +17,7 @@
 <section id="site-title" class="border-b pb-6">
     <SiteTitle
         title="TITFUL.org"
-        description="An organization promoting a specific structural-policy framework built around transparency, competition, monetary rules, income support, and bargaining freedom."
+        description="Six policies for fair play: the same rules for everyone, with no special protection for the wealthy."
     />
 </section>
 

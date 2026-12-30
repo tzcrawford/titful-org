@@ -1,12 +1,12 @@
 <script lang="ts">
-    import { resolve } from '$app/paths';
-    import ArticleButton from "$lib/components/ui-custom/ArticleButton.svelte"
+    import { findArticle } from '$lib/articles';
     import SectionHeader from "$lib/components/ui-custom/SectionHeader.svelte"
     import SubSectionHeader from "$lib/components/ui-custom/SubSectionHeader.svelte"
-    import CollapsibleSection from "$lib/components/ui-custom/CollapsibleSection.svelte"
 
-    import Background from '$lib/components/content/what-is/Background.svelte';
+    import BackgroundSummary from '$lib/components/content/what-is/BackgroundSummary.svelte';
     import AcronymDetails from '$lib/components/content/what-is/AcronymDetails.svelte';
+
+    const background = findArticle('background')!;
 </script>
 
 <section id="what-is" class="scroll-mt-24">
@@ -15,19 +15,12 @@
         description="TITFUL is an acronym for a set of policies. Read the background or the sections about each of the six components."
     />
 
-    <CollapsibleSection ariaLabel="Toggle Background">
-        {#snippet header()}
-            <SubSectionHeader
-                title="Background"
-                description="Why the framework focuses on institutional rules rather than individual office-holders."
-            />
-        {/snippet}
-        {#snippet action()}
-            <ArticleButton href={resolve('/background')} aria-label="Read article: Background">Read article</ArticleButton>
-        {/snippet}
-
-        <Background />
-    </CollapsibleSection>
+    <section id="background" class="mb-12 scroll-mt-24">
+        <SubSectionHeader title={background.title} description={background.description} />
+        <div class="article-copy max-w-3xl">
+            <BackgroundSummary />
+        </div>
+    </section>
 
     <div>
         <SubSectionHeader

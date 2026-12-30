@@ -24,7 +24,8 @@ export const articles: Article[] = [
 	{
 		path: 'background',
 		title: 'Background',
-		description: 'Why the framework focuses on institutional rules rather than individual office-holders.'
+		description:
+			'Why the wealth gap protects itself, why people control less of their own lives, and why the answer is better rules, not just better leaders.'
 	},
 	{
 		path: 'pillars/transparency-rules',

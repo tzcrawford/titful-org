@@ -9,19 +9,18 @@ test.use({ javaScriptEnabled: false });
 const squash = (text: string | null) => (text ?? '').replace(/\s+/g, ' ').trim();
 const slugOf = (article: Article) => article.path.split('/').pop()!;
 
-// Where the article is listed: the Background's collapsible, or the <section> of a pillar or left-out topic.
-const onListingPage = (page: Page, article: Article) =>
-	article.path === 'background'
-		? page.locator('[data-slot="collapsible-content"] .article-copy')
-		: page.locator(`section[id="${slugOf(article)}"]`);
+// Where the article is listed: the <section> of the short Background, a pillar or a left-out topic.
+const onListingPage = (page: Page, article: Article) => page.locator(`section[id="${slugOf(article)}"]`);
 
 // Empty now that every article is written. An article added before its text goes here until the story that
 // writes it: from then on its route must show text.
 const notWrittenYet: string[] = [];
 
-// Written pillars whose home-page accordion shows a summary (pillars/summaries/) instead of the article.
-// Add a pillar here in the story that writes its article and summary.
+// Articles the home page summarizes instead of showing in full: the Background (BackgroundSummary.svelte), and
+// each written pillar in its accordion row (pillars/summaries/). Add a pillar here in the story that writes
+// its article and summary.
 const summarizedOnHomePage = [
+	'background',
 	'pillars/transparency-rules',
 	'pillars/ip-abolition',
 	'pillars/trust-busting',
@@ -35,6 +34,8 @@ const isTopic = (article: Article) => article.path.startsWith(`${doesntInclude.p
 const listedAt = (article: Article) =>
 	isTopic(article) ? { path: `/${doesntInclude.path}`, scope: '#left-out' } : { path: '/', scope: '#what-is' };
 const isSummarized = (article: Article) => isTopic(article) || summarizedOnHomePage.includes(article.path);
+// The short Background is always visible: it has no accordion row, so no trigger and no "Read article" button.
+const alwaysVisible = (article: Article) => article.path === 'background';
 
 for (const article of articles) {
 	const route = `/${article.path}`;
@@ -96,7 +97,9 @@ for (const article of articles) {
 		test('the page that lists it has a one-click button to the article once it is written', async ({ page }) => {
 			const { path, scope } = listedAt(article);
 			await page.goto(path);
-			const button = page.locator(scope).getByRole('link', { name: `Read article: ${article.title}`, exact: true });
+			const button = alwaysVisible(article)
+				? onListingPage(page, article).getByRole('link', { name: `Read the full article: ${article.title}`, exact: true })
+				: page.locator(scope).getByRole('link', { name: `Read article: ${article.title}`, exact: true });
 			if (notWrittenYet.includes(article.path)) {
 				await expect(button).toHaveCount(0);
 				return;
@@ -114,7 +117,9 @@ for (const article of articles) {
 				test('the summary link opens the article', async ({ page }) => {
 					const { path, scope } = listedAt(article);
 					await openRoute(page, path);
-					await page.locator(scope).getByRole('button', { name: article.title, exact: true }).click();
+					if (!alwaysVisible(article)) {
+						await page.locator(scope).getByRole('button', { name: article.title, exact: true }).click();
+					}
 					await page
 						.locator(`section[id="${slugOf(article)}"]`)
 						.getByRole('link', { name: article.inProgress ? 'Read the short version' : 'Read the full article' })
@@ -197,8 +202,8 @@ for (const article of articles) {
 	});
 }
 
-// The registry's titles and the Background's description are copied from the home page until the
-// home-page story makes it read the registry. This keeps the two from drifting apart.
+// The home page reads the Background's title and description from the registry, but the pillar titles are
+// written in both places. This keeps the two from drifting apart.
 test('the registry names match the home page', async ({ page }) => {
 	await page.goto('/');
 	const pillars = articles.filter((article) => article.path.startsWith('pillars/'));
@@ -206,7 +211,32 @@ test('the registry names match the home page', async ({ page }) => {
 	expect(triggers.map(squash)).toEqual(pillars.map((article) => article.title));
 	const background = articles.find((article) => article.path === 'background')!;
 	expect(squash(await page.locator('#what-is').textContent())).toContain(background.description);
+	await expect(page.locator('#what-is').getByRole('heading', { level: 3, name: background.title, exact: true })).toHaveCount(1);
 });
+
+for (const javaScriptEnabled of [false, true]) {
+	test.describe(`with JavaScript ${javaScriptEnabled ? 'on' : 'off'}`, () => {
+		test.use({ javaScriptEnabled });
+
+		test('the home page says what TITFUL is for with nothing opened', async ({ page }) => {
+			await openRoute(page, '/');
+			await expect(page.locator('#site-title')).toContainText(
+				'Six policies for fair play: the same rules for everyone, with no special protection for the wealthy.'
+			);
+			const background = page.locator('section[id="background"]');
+			// Inside .article-copy, which keeps the source links apart from the blue page links.
+			const paragraphs = page.locator('section[id="background"] .article-copy').locator('p');
+			// Four paragraphs and the button.
+			await expect(paragraphs).toHaveCount(5);
+			for (const paragraph of await paragraphs.all()) await expect(paragraph).toBeVisible();
+			expect(await background.locator('a[href^="http"]').count(), 'inline source links').toBeGreaterThan(0);
+			// It comes before the pillars.
+			const end = await background.evaluate((el) => el.getBoundingClientRect().bottom);
+			const firstPillar = page.locator('#what-is [data-slot="accordion-trigger"]').first();
+			expect(await firstPillar.evaluate((el) => el.getBoundingClientRect().top)).toBeGreaterThanOrEqual(end);
+		});
+	});
+}
 
 test('the page of left-out topics lists every topic, in registry order, and the home page links to it', async ({ page }) => {
 	const fullTitle = `${doesntInclude.title} – TITFUL.org`;

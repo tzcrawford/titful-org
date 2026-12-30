@@ -7,28 +7,6 @@ test.beforeEach(async ({ page }) => {
 	await openRoute(page, '/');
 });
 
-test('the Background collapsible opens and closes', async ({ page }) => {
-	const trigger = page.getByRole('button', { name: 'Toggle Background' });
-	await expect(trigger).toHaveAttribute('aria-expanded', 'false');
-
-	await trigger.click();
-	await expect(trigger).toHaveAttribute('aria-expanded', 'true');
-	await expect(await panelFor(page, trigger)).toBeVisible();
-
-	await trigger.click();
-	await expect(trigger).toHaveAttribute('aria-expanded', 'false');
-	await expect(await panelFor(page, trigger)).toBeHidden();
-});
-
-test('the Background collapsible works from the keyboard', async ({ page }) => {
-	const trigger = page.getByRole('button', { name: 'Toggle Background' });
-	await trigger.focus();
-	await page.keyboard.press('Enter');
-	await expect(trigger).toHaveAttribute('aria-expanded', 'true');
-	await page.keyboard.press('Space');
-	await expect(trigger).toHaveAttribute('aria-expanded', 'false');
-});
-
 const topics = articles.filter((article) => article.path.startsWith(`${doesntInclude.path}/`));
 const accordions = [
 	{ name: 'pillar accordion', path: '/', scope: '#what-is', count: 6 },
