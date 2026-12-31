@@ -122,11 +122,18 @@ for (const article of articles) {
 				test('the summary link opens the article', async ({ page }) => {
 					const { path, scope } = listedAt(article);
 					await openRoute(page, path);
+					const summary = page.locator(`section[id="${slugOf(article)}"]`);
 					if (!alwaysVisible(article)) {
 						await page.locator(scope).getByRole('button', { name: article.title, exact: true }).click();
+						// The link moves while the row opens, and a click that starts on it can end beside it. Wait for full height.
+						const panel = page.locator('[data-slot="accordion-content"]').filter({ has: summary });
+						await expect
+							.poll(() =>
+								panel.evaluate((el) => el.getAnimations().length === 0 && el.clientHeight > 0 && el.clientHeight >= el.scrollHeight)
+							)
+							.toBe(true);
 					}
-					await page
-						.locator(`section[id="${slugOf(article)}"]`)
+					await summary
 						.getByRole('link', { name: article.inProgress ? 'Read the short version' : 'Read the full article' })
 						.click();
 					await expect(page).toHaveURL(new RegExp(`${route}$`));
