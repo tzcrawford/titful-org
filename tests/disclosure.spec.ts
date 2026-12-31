@@ -10,7 +10,7 @@ test.beforeEach(async ({ page }) => {
 const topics = articles.filter((article) => article.path.startsWith(`${doesntInclude.path}/`));
 const accordions = [
 	{ name: 'pillar accordion', path: '/', scope: '#what-is', count: 6 },
-	{ name: 'FAQ accordion', path: '/', scope: '#faqs', count: 3 },
+	{ name: 'FAQ accordion', path: '/', scope: '#faqs', count: 5 },
 	{ name: 'left-out topics accordion', path: `/${doesntInclude.path}`, scope: '#left-out', count: topics.length }
 ];
 

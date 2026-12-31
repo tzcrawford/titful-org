@@ -31,9 +31,13 @@ const summarizedOnHomePage = [
 
 // The topics on /what-titful-doesnt-include. That page, not the home page, has their accordion and summaries.
 const isTopic = (article: Article) => article.path.startsWith(`${doesntInclude.path}/`);
-const listedAt = (article: Article) =>
-	isTopic(article) ? { path: `/${doesntInclude.path}`, scope: '#left-out' } : { path: '/', scope: '#what-is' };
-const isSummarized = (article: Article) => isTopic(article) || summarizedOnHomePage.includes(article.path);
+// The article behind an FAQ. Its title is the question, and the FAQ's answer is its summary.
+const isFaq = (article: Article) => article.path === 'who-could-implement-this';
+const listedAt = (article: Article) => {
+	if (isTopic(article)) return { path: `/${doesntInclude.path}`, scope: '#left-out' };
+	return { path: '/', scope: isFaq(article) ? '#faqs' : '#what-is' };
+};
+const isSummarized = (article: Article) => isTopic(article) || isFaq(article) || summarizedOnHomePage.includes(article.path);
 // The short Background is always visible: it has no accordion row, so no trigger and no "Read article" button.
 const alwaysVisible = (article: Article) => article.path === 'background';
 
@@ -95,6 +99,7 @@ for (const article of articles) {
 		});
 
 		test('the page that lists it has a one-click button to the article once it is written', async ({ page }) => {
+			test.skip(isFaq(article), 'FAQ rows have no button: the link is inside the answer');
 			const { path, scope } = listedAt(article);
 			await page.goto(path);
 			const button = alwaysVisible(article)

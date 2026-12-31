@@ -110,6 +110,13 @@ export const articles: Article[] = [
 		description:
 			'Why TITFUL leaves out student debt forgiveness and free college: subsidies tied to one purchase push up its price.',
 		inProgress: true
+	},
+	// Listed in the home page's FAQs, under the question that is its title.
+	{
+		path: 'who-could-implement-this',
+		title: 'Who could implement this?',
+		description:
+			'Who has the power to put each of the six policies in place: Congress, federal agencies, the states, or voters.'
 	}
 ];
 

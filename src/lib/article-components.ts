@@ -13,6 +13,7 @@ import ElectoralCollege from '$lib/components/content/what-is/doesnt-include/Ele
 import TermLimits from '$lib/components/content/what-is/doesnt-include/TermLimits.svelte';
 import SinglePayer from '$lib/components/content/what-is/doesnt-include/SinglePayer.svelte';
 import StudentDebt from '$lib/components/content/what-is/doesnt-include/StudentDebt.svelte';
+import WhoCouldImplementThis from '$lib/components/content/faqs/WhoCouldImplementThisArticle.svelte';
 
 // One component per article, keyed by the path in articles.ts. Each article is written once and
 // rendered from this one component. The home page shows summaries instead: BackgroundSummary.svelte,
@@ -32,5 +33,6 @@ export const articleComponents: Record<string, Component> = {
 	'what-titful-doesnt-include/electoral-college': ElectoralCollege,
 	'what-titful-doesnt-include/term-limits': TermLimits,
 	'what-titful-doesnt-include/single-payer-health-care': SinglePayer,
-	'what-titful-doesnt-include/student-debt': StudentDebt
+	'what-titful-doesnt-include/student-debt': StudentDebt,
+	'who-could-implement-this': WhoCouldImplementThis
 };

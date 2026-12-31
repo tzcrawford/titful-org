@@ -4,7 +4,13 @@ import { openRoute } from './routes';
 
 // CAP-5: every FAQ has an answer, in the article-copy styling. The wording isn't checked here.
 
-const questions = ['Is this socialism?', 'Is this capitalism?', 'Who could implement this?'];
+const questions = [
+	'Is this socialism?',
+	'Is this capitalism?',
+	'Who could implement this?',
+	'Is TITFUL a political party?',
+	'Can I support some of these and not others?'
+];
 
 const trigger = (page: Page, question: string) =>
 	page.locator('#faqs').getByRole('button', { name: question, exact: true });
@@ -42,6 +48,13 @@ test('the socialism and capitalism answers sit under their own questions', async
 	await capitalism.click();
 	await expect(panelFor(capitalism).locator('.article-copy')).toBeVisible();
 	await expect(panelFor(capitalism).locator('a')).toHaveCount(0);
+});
+
+test('the political party answer links to the Contact page', async ({ page }) => {
+	const question = trigger(page, 'Is TITFUL a political party?');
+	await question.click();
+	await panelFor(question).getByRole('link', { name: 'online', exact: true }).click();
+	await expect(page).toHaveURL(/\/contact$/);
 });
 
 test('"How to pursue it" leads from an open answer to its section', async ({ page }) => {

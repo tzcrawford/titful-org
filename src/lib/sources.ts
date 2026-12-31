@@ -2257,6 +2257,79 @@ const sourceData = {
 		container: 'The Avalon Project, Yale Law School',
 		year: 1788,
 		url: 'https://avalon.law.yale.edu/18th_century/fed45.asp'
+	},
+	'house-judiciary-2022-digital-markets': {
+		title: 'Investigation of Competition in Digital Markets, Part I',
+		container: 'U.S. House Committee on the Judiciary, Committee Print 117-8',
+		year: 2022,
+		url: 'https://www.govinfo.gov/content/pkg/CPRT-117HPRT47832/html/CPRT-117HPRT47832.htm'
+	},
+	'us-constitution-transcript': {
+		title: 'The Constitution of the United States: A Transcription',
+		container: 'National Archives',
+		url: 'https://www.archives.gov/founding-docs/constitution-transcript'
+	},
+	'usc-31-714': {
+		title: '31 U.S. Code § 714: Audit of Financial Institutions Examination Council, Federal Reserve Board, Federal reserve banks, Federal Deposit Insurance Corporation, and Office of Comptroller of the Currency',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/uscode/text/31/714'
+	},
+	'usc-52-30104': {
+		title: '52 U.S. Code § 30104: Reporting requirements',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/uscode/text/52/30104'
+	},
+	'usc-15-4': {
+		title: '15 U.S. Code § 4: Jurisdiction of courts; duty of United States attorneys; procedure',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/uscode/text/15/4'
+	},
+	'usc-12-461': {
+		title: '12 U.S. Code § 461: Reserve requirements',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/uscode/text/12/461'
+	},
+	'usc-29-152': {
+		title: '29 U.S. Code § 152: Definitions',
+		container: 'Legal Information Institute, Cornell Law School',
+		url: 'https://www.law.cornell.edu/uscode/text/29/152'
+	},
+	'crs-2025-trade-agreement-authority': {
+		title: 'Congressional and Executive Authority Over Foreign Trade Agreements',
+		container: 'Congressional Research Service, Report R47679',
+		year: 2025,
+		url: 'https://www.everycrsreport.com/reports/R47679.html'
+	},
+	'crs-2026-trump-v-slaughter': {
+		title: 'Trump v. Slaughter and the Future of For-Cause Removal Protections',
+		container: 'Congressional Research Service, Legal Sidebar LSB11448',
+		year: 2026,
+		url: 'https://www.everycrsreport.com/reports/LSB11448.html'
+	},
+	'crs-2026-reconciliation': {
+		title: 'The Reconciliation Process: Frequently Asked Questions',
+		container: 'Congressional Research Service, Report R48444',
+		year: 2026,
+		url: 'https://www.everycrsreport.com/reports/R48444.html'
+	},
+	'crs-2023-nlra-preemption': {
+		title: 'Supreme Court Considers Preemption Under the National Labor Relations Act',
+		container: 'Congressional Research Service, Legal Sidebar LSB10912',
+		year: 2023,
+		url: 'https://www.everycrsreport.com/reports/LSB10912.html'
+	},
+	'brooks-2025-alaska-dividend': {
+		authors: ['Brooks, J.'],
+		title: "Alaska's 2025 Permanent Fund dividend will be $1,000 and arrives starting Oct. 2",
+		container: 'Juneau Empire',
+		year: 2025,
+		url: 'https://www.juneauempire.com/2025/09/19/alaskas-2025-permanent-fund-dividend-will-be-1000-and-arrives-starting-oct-2/'
+	},
+	'shrm-2023-strikes': {
+		title: 'Prepare for Strikes—and Know When They May Be Unlawful',
+		container: 'SHRM',
+		year: 2023,
+		url: 'https://www.shrm.org/in/topics-tools/employment-law-compliance/prepare-for-strikes'
 	}
 } satisfies Record<string, Source>;
 

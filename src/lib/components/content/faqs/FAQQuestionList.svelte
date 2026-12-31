@@ -4,11 +4,15 @@
     import IsThisSocialism from '$lib/components/content/faqs/IsThisSocialism.svelte';
     import IsThisCapitalism from '$lib/components/content/faqs/IsThisCapitalism.svelte';
     import WhoCouldImplementThis from '$lib/components/content/faqs/WhoCouldImplementThis.svelte';
+    import IsThisAPoliticalParty from '$lib/components/content/faqs/IsThisAPoliticalParty.svelte';
+    import CanISupportSome from '$lib/components/content/faqs/CanISupportSome.svelte';
 
     const faqs = [
         { question: 'Is this socialism?', Answer: IsThisSocialism },
         { question: 'Is this capitalism?', Answer: IsThisCapitalism },
-        { question: 'Who could implement this?', Answer: WhoCouldImplementThis }
+        { question: 'Who could implement this?', Answer: WhoCouldImplementThis },
+        { question: 'Is TITFUL a political party?', Answer: IsThisAPoliticalParty },
+        { question: 'Can I support some of these and not others?', Answer: CanISupportSome }
     ];
 </script>
 
