@@ -48,23 +48,20 @@ test.describe('navigation', () => {
 		});
 	}
 
-	test('the menu opens the page of left-out topics, and closes', async ({ page }) => {
-		const menu = await openHeaderMenu(page);
-		await menu.getByRole('link', { name: doesntInclude.title, exact: true }).click();
-		await expect(page).toHaveURL(new RegExp(`/${doesntInclude.path}$`));
-		await expect(page.getByRole('heading', { level: 1 })).toHaveText(doesntInclude.title);
-		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
-		await expect(menu).toBeHidden();
-	});
-
-	test('the menu opens the Contact page, and closes', async ({ page }) => {
-		const menu = await openHeaderMenu(page);
-		await menu.getByRole('link', { name: 'Contact', exact: true }).click();
-		await expect(page).toHaveURL(/\/contact$/);
-		await expect(page.getByRole('heading', { level: 1 })).toHaveText('Contact');
-		await expect.poll(() => scrollTop(page)).toBeLessThan(100);
-		await expect(menu).toBeHidden();
-	});
+	for (const [name, url] of [
+		['Blog', /\/blog$/],
+		['Contact', /\/contact$/],
+		[doesntInclude.title, new RegExp(`/${doesntInclude.path}$`)]
+	] as const) {
+		test(`the menu opens the ${name} page, and closes`, async ({ page }) => {
+			const menu = await openHeaderMenu(page);
+			await menu.getByRole('link', { name, exact: true }).click();
+			await expect(page).toHaveURL(url);
+			await expect(page.getByRole('heading', { level: 1 })).toHaveText(name);
+			await expect.poll(() => scrollTop(page)).toBeLessThan(100);
+			await expect(menu).toBeHidden();
+		});
+	}
 
 	test('Back and Forward close the menu', async ({ page }) => {
 		await (await openHeaderMenu(page)).getByRole('link', { name: doesntInclude.title, exact: true }).click();
@@ -96,12 +93,13 @@ test.describe('navigation', () => {
 		});
 	}
 
-	test('the home page has four sections, in order', async ({ page }) => {
+	test('the home page has five sections, in order', async ({ page }) => {
 		await expect(page.locator('main > div > section > div > h2')).toHaveText([
 			'What is TITFUL?',
 			doesntInclude.title,
 			'How to pursue it',
-			'FAQs'
+			'FAQs',
+			'Blog'
 		]);
 	});
 
@@ -161,6 +159,7 @@ for (const javaScriptEnabled of [false, true]) {
 					doesntInclude.title,
 					'How to pursue it',
 					'FAQs',
+					'Blog',
 					'Contact'
 				]);
 				for (const link of await menu.getByRole('link').all()) await expect(link).toBeVisible();
@@ -201,6 +200,7 @@ test.describe('with JavaScript off', () => {
 				[doesntInclude.title, new RegExp(`/${doesntInclude.path}$`), 'h1'],
 				['How to pursue it', /\/#how-to-pursue$/, '#how-to-pursue'],
 				['FAQs', /\/#faqs$/, '#faqs'],
+				['Blog', /\/blog$/, 'h1'],
 				['Contact', /\/contact$/, 'h1']
 			] as const) {
 				await page.goto(route);

@@ -1,6 +1,7 @@
 <script lang="ts">
     import './layout.css';
     import emblem from '$lib/assets/emblem.svg';
+    import { blog } from '$lib/posts';
 
     import HeaderBar from '$lib/components/ui-custom/HeaderBar.svelte';
     import FooterBar from '$lib/components/ui-custom/FooterBar.svelte';
@@ -11,6 +12,7 @@
 
 <svelte:head>
     <link rel="icon" href={emblem} />
+    <link rel="alternate" type="application/rss+xml" title={blog.feedTitle} href={blog.feedPath} />
 </svelte:head>
 <div class="min-h-screen bg-background text-foreground">
     <HeaderBar />

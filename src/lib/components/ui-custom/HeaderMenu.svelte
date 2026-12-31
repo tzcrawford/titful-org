@@ -11,6 +11,7 @@
         { href: resolve('/what-titful-doesnt-include'), text: doesntInclude.title },
         { href: "/#how-to-pursue", text: "How to pursue it" },
         { href: "/#faqs", text: "FAQs" },
+        { href: resolve('/blog'), text: "Blog" },
         { href: resolve('/contact'), text: "Contact" }
     ];
 
