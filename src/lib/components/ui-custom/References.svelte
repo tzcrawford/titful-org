@@ -4,7 +4,7 @@
 
     // The References section at the end of an article (CAP-16): every source the article cited, numbered by
     // first citation, in ACS order. Renders nothing when the article cites nothing, or outside an article route.
-    // The route renders this after the article, so every `Cite` has already numbered its sources.
+    // CitedArticle renders this after the body, so every `Cite` has already numbered its sources.
     const citations = getCitations();
     const entries = (citations?.ids ?? []).map((id, index) => ({
         n: index + 1,

@@ -1,9 +1,9 @@
 import { getContext, setContext } from 'svelte';
 import type { SourceId } from './sources';
 
-// An article's citations, numbered in the order of first citation (CAP-16). The article route makes one
-// per request; server rendering runs top-down, so every `Cite` has numbered its sources before
-// `References` reads the list.
+// An article's citations, numbered in the order of first citation (CAP-16). CitedArticle.svelte makes one
+// for each article shown, on the server or, when the reader follows a link from a page with JavaScript, in
+// the browser. Both render top-down, so every `Cite` has numbered its sources before `References` reads the list.
 export class CitationList {
 	/** Cited sources in order of first citation: the source of reference n is at index n - 1. */
 	readonly ids: SourceId[] = [];
@@ -31,7 +31,7 @@ export function setCitations(list: CitationList): CitationList {
 	return setContext(citationsKey, list);
 }
 
-/** The article route's citation list, or undefined in embedded content. */
+/** The article's citation list, or undefined in embedded content. */
 export function getCitations(): CitationList | undefined {
 	return getContext<CitationList | undefined>(citationsKey);
 }
