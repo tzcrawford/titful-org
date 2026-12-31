@@ -15,7 +15,7 @@
         <li>How data is sourced and used in systems like artificial intelligence, surveillance, and social media.</li>
     </ul>
     <p>
-        We think this is a very popular political position among most people, so it does not require as much argument here.
+        This appears to be a very popular political position among most people, so it does not require as much argument here.
         But it is not in the interest of our politicians to implement such policy.
     </p>
     <p>
