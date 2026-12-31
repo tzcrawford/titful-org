@@ -33,17 +33,19 @@ test('the list holds the email address and every platform, the ones enabled firs
 		'X',
 		'Instagram',
 		'TikTok',
+		'GitHub',
 		'Bluesky',
 		'Facebook',
 		'YouTube',
 		'Threads',
 		'Mastodon'
 	]);
-	expect(expected.slice(0, 4)).toEqual([
+	expect(expected.slice(0, 5)).toEqual([
 		{ name: 'contact@titful.org', address: 'mailto:contact@titful.org' },
 		{ name: 'X', address: 'https://x.com/TITFUL_org' },
 		{ name: 'Instagram', address: 'https://www.instagram.com/titful_org/' },
-		{ name: 'TikTok', address: 'https://www.tiktok.com/@titful' }
+		{ name: 'TikTok', address: 'https://www.tiktok.com/@titful' },
+		{ name: 'GitHub', address: 'https://github.com/tzcrawford/titful-org' }
 	]);
 });
 
@@ -100,11 +102,15 @@ for (const route of routes) {
 	});
 }
 
+// The footer's GitHub link is the one exception: its address holds Zack's handle. Only that exact link is ignored.
+const githubLink = 'href="https://github.com/tzcrawford/titful-org"';
+
 for (const route of routes.filter((route) => route !== '/contact')) {
 	test(`${route} doesn't name Zack or show the photo`, async ({ request }) => {
 		const response = await request.get(route);
 		expect(response.ok()).toBe(true);
-		expect(await response.text()).not.toMatch(/Zack|Crawford|zack-photo/i);
+		const html = (await response.text()).replaceAll(githubLink, '');
+		expect(html).not.toMatch(/Zack|Crawford|zack-photo/i);
 	});
 }
 
@@ -192,7 +198,7 @@ test('the home page says how to pursue TITFUL', async ({ page }) => {
 	);
 });
 
-// Today's list has three accounts, so the other platforms are added in the test page only.
+// Not every platform has an account today, so the others are added in the test page only.
 for (const route of ['/', '/contact']) {
 	test(`the footer of ${route} wraps at 320px with every platform enabled`, async ({ page }) => {
 		await page.setViewportSize({ width: 320, height: 800 });
@@ -211,8 +217,8 @@ for (const route of ['/', '/contact']) {
 			},
 			withoutAccount.map((contact) => contact.name)
 		);
-		await expect(list.locator('a:has(svg)')).toHaveCount(8);
-		expect(await sideways(page), 'sideways scroll with eight icons').toBeLessThanOrEqual(0);
+		await expect(list.locator('a:has(svg)')).toHaveCount(platforms.length);
+		expect(await sideways(page), 'sideways scroll with every icon').toBeLessThanOrEqual(0);
 
 		const boxes = [];
 		for (const link of await footer(page).getByRole('link').all()) boxes.push((await link.boundingBox())!);
