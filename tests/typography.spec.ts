@@ -108,7 +108,7 @@ const copyLinks = (page: Page) =>
 for (const route of routes) {
 	test(`${route} sets links to other pages apart from references`, async ({ page }) => {
 		await openRoute(page, route);
-		const [blue, navy, ivory] = await rgbaOf(page, ['#034af3', '#142638', '#f5f1e7']);
+		const [blue, navy, ivory] = await rgbaOf(page, ['#1f4b99', '#142638', '#f5f1e7']);
 		expect(contrast(blue, ivory), 'contrast of page links').toBeGreaterThanOrEqual(4.5);
 
 		for (const link of await copyLinks(page)) {

@@ -4,6 +4,7 @@
     import { resolve } from '$app/paths';
     import { CitationList, setCitations } from '$lib/citations';
     import { formatDate, type Post } from '$lib/posts';
+    import ArticleButton from '$lib/components/ui-custom/ArticleButton.svelte';
     import References from '$lib/components/ui-custom/References.svelte';
 
     let { post, components }: { post: Post; components: Record<string, Component> } = $props();
@@ -21,6 +22,6 @@
         <p class="text-sm text-muted-foreground"><time datetime={post.date}>{formatDate(post.date)}</time></p>
         <Body />
         <References />
-        <p><a href={resolve('/blog')}>All posts</a></p>
+        <p><ArticleButton href={resolve('/blog')}>All posts</ArticleButton></p>
     </div>
 </article>

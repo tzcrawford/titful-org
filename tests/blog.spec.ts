@@ -163,7 +163,9 @@ test.describe('with JavaScript off', () => {
 			const entry = listed.nth(i);
 			await expect(entry.locator(`time[datetime="${date}"]`)).toHaveText(formatDate(date));
 			await expect(entry.locator('p').last()).toHaveText(summary);
-			expect(await pathOf(entry.getByRole('link', { name: title, exact: true }))).toBe(`/${path}`);
+			// The title is only a title. The button is the entry's one link.
+			await expect(entry.getByRole('link')).toHaveText('Read the full article');
+			expect(await pathOf(entry.getByRole('link', { name: `Read the full article: ${title}`, exact: true }))).toBe(`/${path}`);
 		}
 
 		await listed.first().getByRole('link').click();
@@ -272,16 +274,17 @@ test.describe('the home page', () => {
 		const article = section.locator('article');
 		await expect(article).toHaveCount(1);
 		await expect(article.getByRole('heading', { level: 3 })).toHaveText(newest.title);
-		expect(await pathOf(article.getByRole('link', { name: newest.title, exact: true }))).toBe(`/${newest.path}`);
+		await expect(article.getByRole('heading', { level: 3 }).getByRole('link')).toHaveCount(0);
 		await expect(article.locator(`time[datetime="${newest.date}"]`)).toHaveText(formatDate(newest.date));
-		const all = article.getByRole('link').last();
+		const all = section.getByRole('link').last();
 		await expect(all).toHaveText('All posts');
 		expect(await pathOf(all)).toBe('/blog');
 
 		const shown = (await article.locator('p').allTextContents()).map(squash);
 		await page.goto(`/${newest.path}`);
 		const copy = page.getByTestId('post').locator('.article-copy');
-		const own = (await copy.locator('p').allTextContents()).map(squash);
+		// The route's last paragraph is its "All posts" button, which the home page has below the post.
+		const own = (await copy.locator('p').allTextContents()).map(squash).slice(0, -1);
 		expect(shown.length, 'every paragraph of the post').toBe(own.length);
 		// A post that cites differs only in how: numbers on its route, inline links here.
 		if ((await copy.locator('sup').count()) === 0) expect(shown).toEqual(own);
@@ -293,16 +296,11 @@ test.describe('the home page', () => {
 		expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
 	});
 
-	for (const [name, url] of [
-		[newest.title, new RegExp(`/${newest.path}$`)],
-		['All posts', /\/blog$/]
-	] as const) {
-		test(`"${name}" opens its page`, async ({ page }) => {
-			await page.locator('#blog').getByRole('link', { name, exact: true }).click();
-			await expect(page).toHaveURL(url);
-			await expect(page.getByRole('heading', { level: 1 })).toHaveText(name === 'All posts' ? 'Blog' : name);
-		});
-	}
+	test('"All posts" opens the Blog page', async ({ page }) => {
+		await page.locator('#blog').getByRole('link', { name: 'All posts', exact: true }).click();
+		await expect(page).toHaveURL(/\/blog$/);
+		await expect(page.getByRole('heading', { level: 1 })).toHaveText('Blog');
+	});
 
 	// With JavaScript, the client router takes over links to pages. The feed isn't one: it has to come from the server.
 	test('a link to the feed opens the feed', async ({ page }) => {
@@ -360,7 +358,7 @@ test.describe('loaded through Vite', () => {
 		await page.setContent(render(PostList, { props: { posts: madeUp } }).body);
 		await expect(page.getByRole('heading', { level: 2 })).toHaveText(madeUpOrder);
 		await expect(page.locator('time')).toHaveText(['January 5, 2027', 'November 30, 2026', 'February 1, 2026']);
-		await expect(page.locator('article p:last-child')).toHaveText([
+		await expect(page.locator('article p:last-of-type')).toHaveText([
 			'The newest summary.',
 			'The middle summary.',
 			'The older summary.'
