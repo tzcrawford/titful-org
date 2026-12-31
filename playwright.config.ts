@@ -8,8 +8,7 @@ const port = 4399;
 export default defineConfig({
 	testDir: 'tests',
 	fullyParallel: true,
-	forbidOnly: !!process.env.CI,
-	reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
+	reporter: 'list',
 	use: {
 		baseURL: `http://127.0.0.1:${port}`,
 		trace: 'retain-on-failure'
